@@ -1,0 +1,105 @@
+
+"Claimant count by sex and age"
+"ONS Crown Copyright Reserved [from Nomis on 29 November 2026]"
+"Analysis   :","standard"
+"Date       :","March 2022"
+"Gender     :","Total"
+"Age        :","All categories: Age 16+"
+
+"local authority: district / unitary (as of April 2023)","mnemonic","Claimant count","Claimants as a proportion of residents aged 16-64"
+
+"Aberdeen City","S12000033",6050,4.0
+"Aberdeenshire","S12000034",3865,2.4
+"Angus","S12000041",2195,3.2
+"Argyll and Bute","S12000035",1755,3.4
+"City of Edinburgh","S12000036",10040,2.8
+"Clackmannanshire","S12000005",1270,3.9
+"Dumfries and Galloway","S12000006",2930,3.5
+"Dundee City","S12000042",4595,4.7
+"East Ayrshire","S12000008",3755,5.1
+"East Dunbartonshire","S12000045",1475,2.3
+"East Lothian","S12000010",1875,2.7
+"East Renfrewshire","S12000011",1110,2.0
+"Falkirk","S12000014",3560,3.5
+"Fife","S12000047",9380,4.1
+"Glasgow City","S12000049",24300,5.5
+"Highland","S12000017",4155,2.9
+"Inverclyde","S12000018",2105,4.3
+"Midlothian","S12000019",1530,2.5
+"Moray","S12000020",1740,3.0
+"Na h-Eileanan Siar","S12000013",450,3.0
+"North Ayrshire","S12000021",4280,5.3
+"North Lanarkshire","S12000050",8905,4.1
+"Orkney Islands","S12000023",245,1.9
+"Perth and Kinross","S12000048",2470,2.8
+"Renfrewshire","S12000038",4130,3.5
+"Scottish Borders","S12000026",2225,3.3
+"Shetland Islands","S12000027",300,2.2
+"South Ayrshire","S12000028",2940,4.5
+"South Lanarkshire","S12000029",7660,3.7
+"Stirling","S12000030",1510,2.6
+"West Dunbartonshire","S12000039",2970,5.4
+"West Lothian","S12000040",3405,2.9
+"Blaenau Gwent","W06000019",2010,4.8
+"Bridgend","W06000013",3195,3.6
+"Caerphilly","W06000018",4395,4.1
+"Cardiff","W06000015",10595,4.2
+"Carmarthenshire","W06000010",3530,3.2
+"Ceredigion","W06000008",1325,3.1
+"Conwy","W06000003",2740,4.2
+"Denbighshire","W06000004",2245,4.0
+"Flintshire","W06000005",3240,3.4
+"Gwynedd","W06000002",2420,3.4
+"Isle of Anglesey","W06000001",1550,4.0
+"Merthyr Tydfil","W06000024",1635,4.5
+"Monmouthshire","W06000021",1410,2.6
+"Neath Port Talbot","W06000012",3155,3.6
+"Newport","W06000022",5290,5.2
+"Pembrokeshire","W06000009",2770,3.9
+"Powys","W06000023",2005,2.7
+"Rhondda Cynon Taf","W06000016",5705,3.8
+"Swansea","W06000011",5850,3.9
+"Torfaen","W06000020",2460,4.4
+"Vale of Glamorgan","W06000014",2640,3.3
+"Wrexham","W06000006",3000,3.6
+"Antrim and Newtownabbey","N09000001",2285,2.5
+"Ards and North Down","N09000011",2735,2.8
+"Armagh City, Banbridge and Craigavon","N09000002",3530,2.6
+"Belfast","N09000003",9820,4.3
+"Causeway Coast and Glens","N09000004",2860,3.3
+"Derry City and Strabane","N09000005",4745,5.0
+"Fermanagh and Omagh","N09000006",1755,2.5
+"Lisburn and Castlereagh","N09000007",1920,2.1
+"Mid Ulster","N09000009",2070,2.2
+"Mid and East Antrim","N09000008",2800,3.3
+"Newry, Mourne and Down","N09000010",3350,3.0
+"Bolton","E08000001",10720,5.8
+"Bury","E08000002",5575,4.6
+"Manchester","E08000003",25515,6.4
+"Oldham","E08000004",10375,6.9
+"Rochdale","E08000005",9060,6.4
+"Salford","E08000006",9980,5.3
+"Stockport","E08000007",6785,3.8
+"Tameside","E08000008",7280,5.0
+"Trafford","E08000009",4895,3.4
+"Wigan","E08000010",8955,4.3
+"Column Total","Column Total",339355,4.0
+
+
+"","Under Universal Credit a broader span of claimants are required to look for"
+"","work than under Jobseeker's Allowance. Therefore, as Universal Credit has been"
+"","rolled out, the number of people recorded as being on the Claimant Count rose."
+"",""
+
+"","This dataset only includes claimant records with information to sufficiently"
+"","classify them within the dataset. Totals from this dataset may not tally with"
+"","the total number of claim records shown elsewhere as a small number of records"
+"","do not have this information."
+"",""
+
+"","All data are rounded to the nearest 5 and may not precisely add to the sum of"
+"","the number of people claiming JSA, published on Nomis, and the number of"
+"","people claiming Universal Credit required to seek work, published by DWP, due to"
+"","independent rounding."
+"",""
+
