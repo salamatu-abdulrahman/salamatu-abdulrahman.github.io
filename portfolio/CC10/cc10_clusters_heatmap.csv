@@ -1,161 +1,129 @@
 pair,role,order,row_label,sector,place,capital,collaboration,factor,z,value,distance
 1,High-growth benchmark,1,Professional and Business Services 3: South Cambridgeshire,Professional and Business Services,South Cambridgeshire,,Yes,Jobs,1.06,"28,380",3.2
 1,High-growth benchmark,1,Professional and Business Services 3: South Cambridgeshire,Professional and Business Services,South Cambridgeshire,,Yes,Turnover per job,1.97,£509k,3.2
-1,High-growth benchmark,1,Professional and Business Services 3: South Cambridgeshire,Professional and Business Services,South Cambridgeshire,,Yes,Innovation-active firms,1.42,0%,3.2
-1,High-growth benchmark,1,Professional and Business Services 3: South Cambridgeshire,Professional and Business Services,South Cambridgeshire,,Yes,Firms linked to UKRI / Innovate UK,1.46,0%,3.2
+1,High-growth benchmark,1,Professional and Business Services 3: South Cambridgeshire,Professional and Business Services,South Cambridgeshire,,Yes,Innovation-active firms,1.42,33%,3.2
+1,High-growth benchmark,1,Professional and Business Services 3: South Cambridgeshire,Professional and Business Services,South Cambridgeshire,,Yes,Firms linked to UKRI / Innovate UK,1.46,21%,3.2
 1,High-growth benchmark,1,Professional and Business Services 3: South Cambridgeshire,Professional and Business Services,South Cambridgeshire,,Yes,Firms with patents,1.41,6%,3.2
 1,High-growth benchmark,1,Professional and Business Services 3: South Cambridgeshire,Professional and Business Services,South Cambridgeshire,,Yes,Public R&D funding per job,0.42,"£5,199",3.2
 1,High-growth benchmark,1,Professional and Business Services 3: South Cambridgeshire,Professional and Business Services,South Cambridgeshire,,Yes,Private R&D per job,1.06,"£70,075",3.2
 1,High-growth benchmark,1,Professional and Business Services 3: South Cambridgeshire,Professional and Business Services,South Cambridgeshire,,Yes,"R&D growth, 2019-20 to 2021-22",1.52,+29%,3.2
 1,Most similar outside capitals,2,   ↳ Professional and Business Services 14: Vale of White Horse,Professional and Business Services,Vale of White Horse,,Yes,Jobs,0.01,"19,310",3.2
 1,Most similar outside capitals,2,   ↳ Professional and Business Services 14: Vale of White Horse,Professional and Business Services,Vale of White Horse,,Yes,Turnover per job,-0.45,£191k,3.2
-1,Most similar outside capitals,2,   ↳ Professional and Business Services 14: Vale of White Horse,Professional and Business Services,Vale of White Horse,,Yes,Innovation-active firms,0.96,0%,3.2
-1,Most similar outside capitals,2,   ↳ Professional and Business Services 14: Vale of White Horse,Professional and Business Services,Vale of White Horse,,Yes,Firms linked to UKRI / Innovate UK,0.95,0%,3.2
+1,Most similar outside capitals,2,   ↳ Professional and Business Services 14: Vale of White Horse,Professional and Business Services,Vale of White Horse,,Yes,Innovation-active firms,0.96,29%,3.2
+1,Most similar outside capitals,2,   ↳ Professional and Business Services 14: Vale of White Horse,Professional and Business Services,Vale of White Horse,,Yes,Firms linked to UKRI / Innovate UK,0.95,18%,3.2
 1,Most similar outside capitals,2,   ↳ Professional and Business Services 14: Vale of White Horse,Professional and Business Services,Vale of White Horse,,Yes,Firms with patents,0.0,4%,3.2
 1,Most similar outside capitals,2,   ↳ Professional and Business Services 14: Vale of White Horse,Professional and Business Services,Vale of White Horse,,Yes,Public R&D funding per job,0.26,"£4,705",3.2
 1,Most similar outside capitals,2,   ↳ Professional and Business Services 14: Vale of White Horse,Professional and Business Services,Vale of White Horse,,Yes,Private R&D per job,0.59,"£49,053",3.2
 1,Most similar outside capitals,2,   ↳ Professional and Business Services 14: Vale of White Horse,Professional and Business Services,Vale of White Horse,,Yes,"R&D growth, 2019-20 to 2021-22",0.76,+17%,3.2
 2,High-growth benchmark,3,Life Sciences 11: Cambridge,Life Sciences,Cambridge,,Yes,Jobs,1.0,"20,190",2.39
 2,High-growth benchmark,3,Life Sciences 11: Cambridge,Life Sciences,Cambridge,,Yes,Turnover per job,2.3,£732k,2.39
-2,High-growth benchmark,3,Life Sciences 11: Cambridge,Life Sciences,Cambridge,,Yes,Innovation-active firms,0.03,1%,2.39
-2,High-growth benchmark,3,Life Sciences 11: Cambridge,Life Sciences,Cambridge,,Yes,Firms linked to UKRI / Innovate UK,-0.45,1%,2.39
+2,High-growth benchmark,3,Life Sciences 11: Cambridge,Life Sciences,Cambridge,,Yes,Innovation-active firms,0.03,83%,2.39
+2,High-growth benchmark,3,Life Sciences 11: Cambridge,Life Sciences,Cambridge,,Yes,Firms linked to UKRI / Innovate UK,-0.45,62%,2.39
 2,High-growth benchmark,3,Life Sciences 11: Cambridge,Life Sciences,Cambridge,,Yes,Firms with patents,1.16,19%,2.39
 2,High-growth benchmark,3,Life Sciences 11: Cambridge,Life Sciences,Cambridge,,Yes,Public R&D funding per job,0.52,"£3,687",2.39
 2,High-growth benchmark,3,Life Sciences 11: Cambridge,Life Sciences,Cambridge,,Yes,Private R&D per job,1.4,"£95,117",2.39
 2,High-growth benchmark,3,Life Sciences 11: Cambridge,Life Sciences,Cambridge,,Yes,"R&D growth, 2019-20 to 2021-22",1.11,+28%,2.39
 2,Most similar outside capitals,4,   ↳ Life Sciences 17: Glasgow City,Life Sciences,Glasgow City,,Yes,Jobs,0.37,"10,140",2.39
 2,Most similar outside capitals,4,   ↳ Life Sciences 17: Glasgow City,Life Sciences,Glasgow City,,Yes,Turnover per job,0.83,£430k,2.39
-2,Most similar outside capitals,4,   ↳ Life Sciences 17: Glasgow City,Life Sciences,Glasgow City,,Yes,Innovation-active firms,1.01,1%,2.39
-2,Most similar outside capitals,4,   ↳ Life Sciences 17: Glasgow City,Life Sciences,Glasgow City,,Yes,Firms linked to UKRI / Innovate UK,0.65,1%,2.39
+2,Most similar outside capitals,4,   ↳ Life Sciences 17: Glasgow City,Life Sciences,Glasgow City,,Yes,Innovation-active firms,1.01,88%,2.39
+2,Most similar outside capitals,4,   ↳ Life Sciences 17: Glasgow City,Life Sciences,Glasgow City,,Yes,Firms linked to UKRI / Innovate UK,0.65,71%,2.39
 2,Most similar outside capitals,4,   ↳ Life Sciences 17: Glasgow City,Life Sciences,Glasgow City,,Yes,Firms with patents,0.48,17%,2.39
 2,Most similar outside capitals,4,   ↳ Life Sciences 17: Glasgow City,Life Sciences,Glasgow City,,Yes,Public R&D funding per job,0.05,"£2,524",2.39
 2,Most similar outside capitals,4,   ↳ Life Sciences 17: Glasgow City,Life Sciences,Glasgow City,,Yes,Private R&D per job,0.91,"£70,912",2.39
 2,Most similar outside capitals,4,   ↳ Life Sciences 17: Glasgow City,Life Sciences,Glasgow City,,Yes,"R&D growth, 2019-20 to 2021-22",1.36,+32%,2.39
 3,High-growth benchmark,5,Digital and Technologies 22: South Cambridgeshire,Digital and Technologies,South Cambridgeshire,,Yes,Jobs,1.52,"49,430",3.61
 3,High-growth benchmark,5,Digital and Technologies 22: South Cambridgeshire,Digital and Technologies,South Cambridgeshire,,Yes,Turnover per job,1.46,£367k,3.61
-3,High-growth benchmark,5,Digital and Technologies 22: South Cambridgeshire,Digital and Technologies,South Cambridgeshire,,Yes,Innovation-active firms,3.5,0%,3.61
-3,High-growth benchmark,5,Digital and Technologies 22: South Cambridgeshire,Digital and Technologies,South Cambridgeshire,,Yes,Firms linked to UKRI / Innovate UK,3.05,0%,3.61
+3,High-growth benchmark,5,Digital and Technologies 22: South Cambridgeshire,Digital and Technologies,South Cambridgeshire,,Yes,Innovation-active firms,3.5,38%,3.61
+3,High-growth benchmark,5,Digital and Technologies 22: South Cambridgeshire,Digital and Technologies,South Cambridgeshire,,Yes,Firms linked to UKRI / Innovate UK,3.05,20%,3.61
 3,High-growth benchmark,5,Digital and Technologies 22: South Cambridgeshire,Digital and Technologies,South Cambridgeshire,,Yes,Firms with patents,2.16,6%,3.61
 3,High-growth benchmark,5,Digital and Technologies 22: South Cambridgeshire,Digital and Technologies,South Cambridgeshire,,Yes,Public R&D funding per job,1.0,"£4,355",3.61
 3,High-growth benchmark,5,Digital and Technologies 22: South Cambridgeshire,Digital and Technologies,South Cambridgeshire,,Yes,Private R&D per job,0.25,"£68,451",3.61
 3,High-growth benchmark,5,Digital and Technologies 22: South Cambridgeshire,Digital and Technologies,South Cambridgeshire,,Yes,"R&D growth, 2019-20 to 2021-22",2.29,+22%,3.61
 3,Most similar outside capitals,6,   ↳ Digital and Technologies 40: Oxford,Digital and Technologies,Oxford,,Yes,Jobs,1.29,"40,460",3.61
 3,Most similar outside capitals,6,   ↳ Digital and Technologies 40: Oxford,Digital and Technologies,Oxford,,Yes,Turnover per job,-0.7,£173k,3.61
-3,Most similar outside capitals,6,   ↳ Digital and Technologies 40: Oxford,Digital and Technologies,Oxford,,Yes,Innovation-active firms,2.41,0%,3.61
-3,Most similar outside capitals,6,   ↳ Digital and Technologies 40: Oxford,Digital and Technologies,Oxford,,Yes,Firms linked to UKRI / Innovate UK,2.53,0%,3.61
+3,Most similar outside capitals,6,   ↳ Digital and Technologies 40: Oxford,Digital and Technologies,Oxford,,Yes,Innovation-active firms,2.41,33%,3.61
+3,Most similar outside capitals,6,   ↳ Digital and Technologies 40: Oxford,Digital and Technologies,Oxford,,Yes,Firms linked to UKRI / Innovate UK,2.53,18%,3.61
 3,Most similar outside capitals,6,   ↳ Digital and Technologies 40: Oxford,Digital and Technologies,Oxford,,Yes,Firms with patents,1.36,5%,3.61
 3,Most similar outside capitals,6,   ↳ Digital and Technologies 40: Oxford,Digital and Technologies,Oxford,,Yes,Public R&D funding per job,1.47,"£6,941",3.61
 3,Most similar outside capitals,6,   ↳ Digital and Technologies 40: Oxford,Digital and Technologies,Oxford,,Yes,Private R&D per job,-0.66,"£48,061",3.61
 3,Most similar outside capitals,6,   ↳ Digital and Technologies 40: Oxford,Digital and Technologies,Oxford,,Yes,"R&D growth, 2019-20 to 2021-22",0.02,+3%,3.61
-4,High-growth benchmark,7,Digital and Technologies 6: Salford,Digital and Technologies,Salford,,Yes,Jobs,2.19,"87,740",2.74
-4,High-growth benchmark,7,Digital and Technologies 6: Salford,Digital and Technologies,Salford,,Yes,Turnover per job,0.29,£244k,2.74
-4,High-growth benchmark,7,Digital and Technologies 6: Salford,Digital and Technologies,Salford,,Yes,Innovation-active firms,-0.75,0%,2.74
-4,High-growth benchmark,7,Digital and Technologies 6: Salford,Digital and Technologies,Salford,,Yes,Firms linked to UKRI / Innovate UK,-0.75,0%,2.74
-4,High-growth benchmark,7,Digital and Technologies 6: Salford,Digital and Technologies,Salford,,Yes,Firms with patents,-1.03,2%,2.74
-4,High-growth benchmark,7,Digital and Technologies 6: Salford,Digital and Technologies,Salford,,Yes,Public R&D funding per job,-0.53,£941,2.74
-4,High-growth benchmark,7,Digital and Technologies 6: Salford,Digital and Technologies,Salford,,Yes,Private R&D per job,-1.76,"£31,349",2.74
-4,High-growth benchmark,7,Digital and Technologies 6: Salford,Digital and Technologies,Salford,,Yes,"R&D growth, 2019-20 to 2021-22",1.5,+15%,2.74
-4,Most similar outside capitals,8,   ↳ Digital and Technologies 18: Gateshead,Digital and Technologies,Gateshead,,Yes,Jobs,0.99,"31,130",2.74
-4,Most similar outside capitals,8,   ↳ Digital and Technologies 18: Gateshead,Digital and Technologies,Gateshead,,Yes,Turnover per job,-0.29,£199k,2.74
-4,Most similar outside capitals,8,   ↳ Digital and Technologies 18: Gateshead,Digital and Technologies,Gateshead,,Yes,Innovation-active firms,-0.28,0%,2.74
-4,Most similar outside capitals,8,   ↳ Digital and Technologies 18: Gateshead,Digital and Technologies,Gateshead,,Yes,Firms linked to UKRI / Innovate UK,0.18,0%,2.74
-4,Most similar outside capitals,8,   ↳ Digital and Technologies 18: Gateshead,Digital and Technologies,Gateshead,,Yes,Firms with patents,-0.23,3%,2.74
-4,Most similar outside capitals,8,   ↳ Digital and Technologies 18: Gateshead,Digital and Technologies,Gateshead,,Yes,Public R&D funding per job,0.31,"£2,171",2.74
-4,Most similar outside capitals,8,   ↳ Digital and Technologies 18: Gateshead,Digital and Technologies,Gateshead,,Yes,Private R&D per job,-0.6,"£49,244",2.74
-4,Most similar outside capitals,8,   ↳ Digital and Technologies 18: Gateshead,Digital and Technologies,Gateshead,,Yes,"R&D growth, 2019-20 to 2021-22",0.09,+4%,2.74
-5,High-growth benchmark,9,Digital and Technologies 13: Glasgow City,Digital and Technologies,Glasgow City,,Yes,Jobs,1.47,"47,180",1.41
-5,High-growth benchmark,9,Digital and Technologies 13: Glasgow City,Digital and Technologies,Glasgow City,,Yes,Turnover per job,-0.09,£214k,1.41
-5,High-growth benchmark,9,Digital and Technologies 13: Glasgow City,Digital and Technologies,Glasgow City,,Yes,Innovation-active firms,-0.02,0%,1.41
-5,High-growth benchmark,9,Digital and Technologies 13: Glasgow City,Digital and Technologies,Glasgow City,,Yes,Firms linked to UKRI / Innovate UK,0.33,0%,1.41
-5,High-growth benchmark,9,Digital and Technologies 13: Glasgow City,Digital and Technologies,Glasgow City,,Yes,Firms with patents,-0.23,3%,1.41
-5,High-growth benchmark,9,Digital and Technologies 13: Glasgow City,Digital and Technologies,Glasgow City,,Yes,Public R&D funding per job,0.59,"£2,883",1.41
-5,High-growth benchmark,9,Digital and Technologies 13: Glasgow City,Digital and Technologies,Glasgow City,,Yes,Private R&D per job,-0.59,"£49,341",1.41
-5,High-growth benchmark,9,Digital and Technologies 13: Glasgow City,Digital and Technologies,Glasgow City,,Yes,"R&D growth, 2019-20 to 2021-22",0.81,+10%,1.41
-5,Most similar outside capitals,10,   ↳ Digital and Technologies 24: Nottingham,Digital and Technologies,Nottingham,,No,Jobs,0.46,"19,690",1.41
-5,Most similar outside capitals,10,   ↳ Digital and Technologies 24: Nottingham,Digital and Technologies,Nottingham,,No,Turnover per job,-0.09,£214k,1.41
-5,Most similar outside capitals,10,   ↳ Digital and Technologies 24: Nottingham,Digital and Technologies,Nottingham,,No,Innovation-active firms,0.21,0%,1.41
-5,Most similar outside capitals,10,   ↳ Digital and Technologies 24: Nottingham,Digital and Technologies,Nottingham,,No,Firms linked to UKRI / Innovate UK,-0.0,0%,1.41
-5,Most similar outside capitals,10,   ↳ Digital and Technologies 24: Nottingham,Digital and Technologies,Nottingham,,No,Firms with patents,-0.23,3%,1.41
-5,Most similar outside capitals,10,   ↳ Digital and Technologies 24: Nottingham,Digital and Technologies,Nottingham,,No,Public R&D funding per job,-0.08,"£1,478",1.41
-5,Most similar outside capitals,10,   ↳ Digital and Technologies 24: Nottingham,Digital and Technologies,Nottingham,,No,Private R&D per job,-0.87,"£44,350",1.41
-5,Most similar outside capitals,10,   ↳ Digital and Technologies 24: Nottingham,Digital and Technologies,Nottingham,,No,"R&D growth, 2019-20 to 2021-22",0.26,+5%,1.41
-6,High-growth benchmark,11,Digital and Technologies 67: Belfast,Digital and Technologies,Belfast,Belfast,Yes,Jobs,0.74,"25,130",1.9
-6,High-growth benchmark,11,Digital and Technologies 67: Belfast,Digital and Technologies,Belfast,Belfast,Yes,Turnover per job,0.01,£221k,1.9
-6,High-growth benchmark,11,Digital and Technologies 67: Belfast,Digital and Technologies,Belfast,Belfast,Yes,Innovation-active firms,1.48,0%,1.9
-6,High-growth benchmark,11,Digital and Technologies 67: Belfast,Digital and Technologies,Belfast,Belfast,Yes,Firms linked to UKRI / Innovate UK,1.29,0%,1.9
-6,High-growth benchmark,11,Digital and Technologies 67: Belfast,Digital and Technologies,Belfast,Belfast,Yes,Firms with patents,-0.23,3%,1.9
-6,High-growth benchmark,11,Digital and Technologies 67: Belfast,Digital and Technologies,Belfast,Belfast,Yes,Public R&D funding per job,0.24,"£2,040",1.9
-6,High-growth benchmark,11,Digital and Technologies 67: Belfast,Digital and Technologies,Belfast,Belfast,Yes,Private R&D per job,-1.04,"£41,508",1.9
-6,High-growth benchmark,11,Digital and Technologies 67: Belfast,Digital and Technologies,Belfast,Belfast,Yes,"R&D growth, 2019-20 to 2021-22",0.53,+7%,1.9
-6,Most similar outside capitals,12,"   ↳ Digital and Technologies 3: Bristol, City of",Digital and Technologies,"Bristol, City of",,Yes,Jobs,1.4,"44,380",1.9
-6,Most similar outside capitals,12,"   ↳ Digital and Technologies 3: Bristol, City of",Digital and Technologies,"Bristol, City of",,Yes,Turnover per job,-0.08,£214k,1.9
-6,Most similar outside capitals,12,"   ↳ Digital and Technologies 3: Bristol, City of",Digital and Technologies,"Bristol, City of",,Yes,Innovation-active firms,0.5,0%,1.9
-6,Most similar outside capitals,12,"   ↳ Digital and Technologies 3: Bristol, City of",Digital and Technologies,"Bristol, City of",,Yes,Firms linked to UKRI / Innovate UK,0.95,0%,1.9
-6,Most similar outside capitals,12,"   ↳ Digital and Technologies 3: Bristol, City of",Digital and Technologies,"Bristol, City of",,Yes,Firms with patents,-0.23,3%,1.9
-6,Most similar outside capitals,12,"   ↳ Digital and Technologies 3: Bristol, City of",Digital and Technologies,"Bristol, City of",,Yes,Public R&D funding per job,0.69,"£3,191",1.9
-6,Most similar outside capitals,12,"   ↳ Digital and Technologies 3: Bristol, City of",Digital and Technologies,"Bristol, City of",,Yes,Private R&D per job,-0.14,"£58,913",1.9
-6,Most similar outside capitals,12,"   ↳ Digital and Technologies 3: Bristol, City of",Digital and Technologies,"Bristol, City of",,Yes,"R&D growth, 2019-20 to 2021-22",-0.51,-1%,1.9
-7,High-growth benchmark,13,Digital and Technologies 23: Leeds,Digital and Technologies,Leeds,,Yes,Jobs,1.75,"60,150",2.54
-7,High-growth benchmark,13,Digital and Technologies 23: Leeds,Digital and Technologies,Leeds,,Yes,Turnover per job,-0.05,£217k,2.54
-7,High-growth benchmark,13,Digital and Technologies 23: Leeds,Digital and Technologies,Leeds,,Yes,Innovation-active firms,-0.67,0%,2.54
-7,High-growth benchmark,13,Digital and Technologies 23: Leeds,Digital and Technologies,Leeds,,Yes,Firms linked to UKRI / Innovate UK,-0.7,0%,2.54
-7,High-growth benchmark,13,Digital and Technologies 23: Leeds,Digital and Technologies,Leeds,,Yes,Firms with patents,-1.03,2%,2.54
-7,High-growth benchmark,13,Digital and Technologies 23: Leeds,Digital and Technologies,Leeds,,Yes,Public R&D funding per job,-0.95,£618,2.54
-7,High-growth benchmark,13,Digital and Technologies 23: Leeds,Digital and Technologies,Leeds,,Yes,Private R&D per job,-2.04,"£28,102",2.54
-7,High-growth benchmark,13,Digital and Technologies 23: Leeds,Digital and Technologies,Leeds,,Yes,"R&D growth, 2019-20 to 2021-22",0.48,+7%,2.54
-7,Most similar outside capitals,14,   ↳ Digital and Technologies 19: Tewkesbury,Digital and Technologies,Tewkesbury,,Yes,Jobs,0.11,"14,470",2.54
-7,Most similar outside capitals,14,   ↳ Digital and Technologies 19: Tewkesbury,Digital and Technologies,Tewkesbury,,Yes,Turnover per job,-0.68,£174k,2.54
-7,Most similar outside capitals,14,   ↳ Digital and Technologies 19: Tewkesbury,Digital and Technologies,Tewkesbury,,Yes,Innovation-active firms,-0.59,0%,2.54
-7,Most similar outside capitals,14,   ↳ Digital and Technologies 19: Tewkesbury,Digital and Technologies,Tewkesbury,,Yes,Firms linked to UKRI / Innovate UK,-1.03,0%,2.54
-7,Most similar outside capitals,14,   ↳ Digital and Technologies 19: Tewkesbury,Digital and Technologies,Tewkesbury,,Yes,Firms with patents,-1.03,2%,2.54
-7,Most similar outside capitals,14,   ↳ Digital and Technologies 19: Tewkesbury,Digital and Technologies,Tewkesbury,,Yes,Public R&D funding per job,-0.74,£762,2.54
-7,Most similar outside capitals,14,   ↳ Digital and Technologies 19: Tewkesbury,Digital and Technologies,Tewkesbury,,Yes,Private R&D per job,-0.44,"£52,423",2.54
-7,Most similar outside capitals,14,   ↳ Digital and Technologies 19: Tewkesbury,Digital and Technologies,Tewkesbury,,Yes,"R&D growth, 2019-20 to 2021-22",-0.31,+0%,2.54
-8,High-growth benchmark,15,Digital and Technologies 11: Winchester,Digital and Technologies,Winchester,,Yes,Jobs,1.27,"39,780",1.71
-8,High-growth benchmark,15,Digital and Technologies 11: Winchester,Digital and Technologies,Winchester,,Yes,Turnover per job,0.22,£238k,1.71
-8,High-growth benchmark,15,Digital and Technologies 11: Winchester,Digital and Technologies,Winchester,,Yes,Innovation-active firms,-0.4,0%,1.71
-8,High-growth benchmark,15,Digital and Technologies 11: Winchester,Digital and Technologies,Winchester,,Yes,Firms linked to UKRI / Innovate UK,-0.38,0%,1.71
-8,High-growth benchmark,15,Digital and Technologies 11: Winchester,Digital and Technologies,Winchester,,Yes,Firms with patents,-0.23,3%,1.71
-8,High-growth benchmark,15,Digital and Technologies 11: Winchester,Digital and Technologies,Winchester,,Yes,Public R&D funding per job,0.08,"£1,735",1.71
-8,High-growth benchmark,15,Digital and Technologies 11: Winchester,Digital and Technologies,Winchester,,Yes,Private R&D per job,-0.75,"£46,473",1.71
-8,High-growth benchmark,15,Digital and Technologies 11: Winchester,Digital and Technologies,Winchester,,Yes,"R&D growth, 2019-20 to 2021-22",0.46,+7%,1.71
-8,Most similar outside capitals,16,   ↳ Digital and Technologies 28: Liverpool,Digital and Technologies,Liverpool,,Yes,Jobs,0.25,"16,310",1.71
-8,Most similar outside capitals,16,   ↳ Digital and Technologies 28: Liverpool,Digital and Technologies,Liverpool,,Yes,Turnover per job,0.73,£285k,1.71
-8,Most similar outside capitals,16,   ↳ Digital and Technologies 28: Liverpool,Digital and Technologies,Liverpool,,Yes,Innovation-active firms,-1.01,0%,1.71
-8,Most similar outside capitals,16,   ↳ Digital and Technologies 28: Liverpool,Digital and Technologies,Liverpool,,Yes,Firms linked to UKRI / Innovate UK,-0.33,0%,1.71
-8,Most similar outside capitals,16,   ↳ Digital and Technologies 28: Liverpool,Digital and Technologies,Liverpool,,Yes,Firms with patents,-1.03,2%,1.71
-8,Most similar outside capitals,16,   ↳ Digital and Technologies 28: Liverpool,Digital and Technologies,Liverpool,,Yes,Public R&D funding per job,0.11,"£1,790",1.71
-8,Most similar outside capitals,16,   ↳ Digital and Technologies 28: Liverpool,Digital and Technologies,Liverpool,,Yes,Private R&D per job,-0.48,"£51,552",1.71
-8,Most similar outside capitals,16,   ↳ Digital and Technologies 28: Liverpool,Digital and Technologies,Liverpool,,Yes,"R&D growth, 2019-20 to 2021-22",-0.25,+1%,1.71
-9,High-growth benchmark,17,Life Sciences 7: Warrington,Life Sciences,Warrington,,Yes,Jobs,1.3,"27,790",2.06
-9,High-growth benchmark,17,Life Sciences 7: Warrington,Life Sciences,Warrington,,Yes,Turnover per job,0.95,£448k,2.06
-9,High-growth benchmark,17,Life Sciences 7: Warrington,Life Sciences,Warrington,,Yes,Innovation-active firms,-0.54,1%,2.06
-9,High-growth benchmark,17,Life Sciences 7: Warrington,Life Sciences,Warrington,,Yes,Firms linked to UKRI / Innovate UK,-0.32,1%,2.06
-9,High-growth benchmark,17,Life Sciences 7: Warrington,Life Sciences,Warrington,,Yes,Firms with patents,-0.88,13%,2.06
-9,High-growth benchmark,17,Life Sciences 7: Warrington,Life Sciences,Warrington,,Yes,Public R&D funding per job,-0.08,"£2,274",2.06
-9,High-growth benchmark,17,Life Sciences 7: Warrington,Life Sciences,Warrington,,Yes,Private R&D per job,0.2,"£46,470",2.06
-9,High-growth benchmark,17,Life Sciences 7: Warrington,Life Sciences,Warrington,,Yes,"R&D growth, 2019-20 to 2021-22",-0.29,+7%,2.06
-9,Most similar outside capitals,18,   ↳ Life Sciences 4: County Durham,Life Sciences,County Durham,,Yes,Jobs,0.54,"12,160",2.06
-9,Most similar outside capitals,18,   ↳ Life Sciences 4: County Durham,Life Sciences,County Durham,,Yes,Turnover per job,1.28,£504k,2.06
-9,Most similar outside capitals,18,   ↳ Life Sciences 4: County Durham,Life Sciences,County Durham,,Yes,Innovation-active firms,0.06,1%,2.06
-9,Most similar outside capitals,18,   ↳ Life Sciences 4: County Durham,Life Sciences,County Durham,,Yes,Firms linked to UKRI / Innovate UK,0.13,1%,2.06
-9,Most similar outside capitals,18,   ↳ Life Sciences 4: County Durham,Life Sciences,County Durham,,Yes,Firms with patents,0.82,18%,2.06
-9,Most similar outside capitals,18,   ↳ Life Sciences 4: County Durham,Life Sciences,County Durham,,Yes,Public R&D funding per job,0.16,"£2,758",2.06
-9,Most similar outside capitals,18,   ↳ Life Sciences 4: County Durham,Life Sciences,County Durham,,Yes,Private R&D per job,0.01,"£41,557",2.06
-9,Most similar outside capitals,18,   ↳ Life Sciences 4: County Durham,Life Sciences,County Durham,,Yes,"R&D growth, 2019-20 to 2021-22",-0.41,+5%,2.06
-10,High-growth benchmark,19,Digital and Technologies 16: Cardiff,Digital and Technologies,Cardiff,Cardiff,Yes,Jobs,0.85,"27,600",2.06
-10,High-growth benchmark,19,Digital and Technologies 16: Cardiff,Digital and Technologies,Cardiff,Cardiff,Yes,Turnover per job,-0.71,£172k,2.06
-10,High-growth benchmark,19,Digital and Technologies 16: Cardiff,Digital and Technologies,Cardiff,Cardiff,Yes,Innovation-active firms,-0.07,0%,2.06
-10,High-growth benchmark,19,Digital and Technologies 16: Cardiff,Digital and Technologies,Cardiff,Cardiff,Yes,Firms linked to UKRI / Innovate UK,0.23,0%,2.06
-10,High-growth benchmark,19,Digital and Technologies 16: Cardiff,Digital and Technologies,Cardiff,Cardiff,Yes,Firms with patents,-0.23,3%,2.06
-10,High-growth benchmark,19,Digital and Technologies 16: Cardiff,Digital and Technologies,Cardiff,Cardiff,Yes,Public R&D funding per job,0.92,"£4,025",2.06
-10,High-growth benchmark,19,Digital and Technologies 16: Cardiff,Digital and Technologies,Cardiff,Cardiff,Yes,Private R&D per job,-0.96,"£42,758",2.06
-10,High-growth benchmark,19,Digital and Technologies 16: Cardiff,Digital and Technologies,Cardiff,Cardiff,Yes,"R&D growth, 2019-20 to 2021-22",0.43,+6%,2.06
-10,Most similar outside capitals,20,   ↳ Digital and Technologies 14: Rotherham,Digital and Technologies,Rotherham,,Yes,Jobs,0.56,"21,450",2.06
-10,Most similar outside capitals,20,   ↳ Digital and Technologies 14: Rotherham,Digital and Technologies,Rotherham,,Yes,Turnover per job,-0.73,£171k,2.06
-10,Most similar outside capitals,20,   ↳ Digital and Technologies 14: Rotherham,Digital and Technologies,Rotherham,,Yes,Innovation-active firms,-0.1,0%,2.06
-10,Most similar outside capitals,20,   ↳ Digital and Technologies 14: Rotherham,Digital and Technologies,Rotherham,,Yes,Firms linked to UKRI / Innovate UK,0.07,0%,2.06
-10,Most similar outside capitals,20,   ↳ Digital and Technologies 14: Rotherham,Digital and Technologies,Rotherham,,Yes,Firms with patents,-0.23,3%,2.06
-10,Most similar outside capitals,20,   ↳ Digital and Technologies 14: Rotherham,Digital and Technologies,Rotherham,,Yes,Public R&D funding per job,0.32,"£2,192",2.06
-10,Most similar outside capitals,20,   ↳ Digital and Technologies 14: Rotherham,Digital and Technologies,Rotherham,,Yes,Private R&D per job,0.33,"£70,622",2.06
-10,Most similar outside capitals,20,   ↳ Digital and Technologies 14: Rotherham,Digital and Technologies,Rotherham,,Yes,"R&D growth, 2019-20 to 2021-22",-1.01,-5%,2.06
+4,High-growth benchmark,7,Digital and Technologies 6: Salford,Digital and Technologies,Salford,,Yes,Jobs,2.19,"87,740",1.26
+4,High-growth benchmark,7,Digital and Technologies 6: Salford,Digital and Technologies,Salford,,Yes,Turnover per job,0.29,£244k,1.26
+4,High-growth benchmark,7,Digital and Technologies 6: Salford,Digital and Technologies,Salford,,Yes,Innovation-active firms,-0.75,18%,1.26
+4,High-growth benchmark,7,Digital and Technologies 6: Salford,Digital and Technologies,Salford,,Yes,Firms linked to UKRI / Innovate UK,-0.75,8%,1.26
+4,High-growth benchmark,7,Digital and Technologies 6: Salford,Digital and Technologies,Salford,,Yes,Firms with patents,-1.03,2%,1.26
+4,High-growth benchmark,7,Digital and Technologies 6: Salford,Digital and Technologies,Salford,,Yes,Public R&D funding per job,-0.53,£941,1.26
+4,High-growth benchmark,7,Digital and Technologies 6: Salford,Digital and Technologies,Salford,,Yes,Private R&D per job,-1.76,"£31,349",1.26
+4,High-growth benchmark,7,Digital and Technologies 6: Salford,Digital and Technologies,Salford,,Yes,"R&D growth, 2019-20 to 2021-22",1.5,+15%,1.26
+4,Most similar outside capitals,8,   ↳ Digital and Technologies 23: Leeds,Digital and Technologies,Leeds,,Yes,Jobs,1.75,"60,150",1.26
+4,Most similar outside capitals,8,   ↳ Digital and Technologies 23: Leeds,Digital and Technologies,Leeds,,Yes,Turnover per job,-0.05,£217k,1.26
+4,Most similar outside capitals,8,   ↳ Digital and Technologies 23: Leeds,Digital and Technologies,Leeds,,Yes,Innovation-active firms,-0.67,19%,1.26
+4,Most similar outside capitals,8,   ↳ Digital and Technologies 23: Leeds,Digital and Technologies,Leeds,,Yes,Firms linked to UKRI / Innovate UK,-0.7,8%,1.26
+4,Most similar outside capitals,8,   ↳ Digital and Technologies 23: Leeds,Digital and Technologies,Leeds,,Yes,Firms with patents,-1.03,2%,1.26
+4,Most similar outside capitals,8,   ↳ Digital and Technologies 23: Leeds,Digital and Technologies,Leeds,,Yes,Public R&D funding per job,-0.95,£618,1.26
+4,Most similar outside capitals,8,   ↳ Digital and Technologies 23: Leeds,Digital and Technologies,Leeds,,Yes,Private R&D per job,-2.04,"£28,102",1.26
+4,Most similar outside capitals,8,   ↳ Digital and Technologies 23: Leeds,Digital and Technologies,Leeds,,Yes,"R&D growth, 2019-20 to 2021-22",0.48,+7%,1.26
+5,High-growth benchmark,9,Life Sciences 7: Warrington,Life Sciences,Warrington,,Yes,Jobs,1.3,"27,790",2.06
+5,High-growth benchmark,9,Life Sciences 7: Warrington,Life Sciences,Warrington,,Yes,Turnover per job,0.95,£448k,2.06
+5,High-growth benchmark,9,Life Sciences 7: Warrington,Life Sciences,Warrington,,Yes,Innovation-active firms,-0.54,80%,2.06
+5,High-growth benchmark,9,Life Sciences 7: Warrington,Life Sciences,Warrington,,Yes,Firms linked to UKRI / Innovate UK,-0.32,63%,2.06
+5,High-growth benchmark,9,Life Sciences 7: Warrington,Life Sciences,Warrington,,Yes,Firms with patents,-0.88,13%,2.06
+5,High-growth benchmark,9,Life Sciences 7: Warrington,Life Sciences,Warrington,,Yes,Public R&D funding per job,-0.08,"£2,274",2.06
+5,High-growth benchmark,9,Life Sciences 7: Warrington,Life Sciences,Warrington,,Yes,Private R&D per job,0.2,"£46,470",2.06
+5,High-growth benchmark,9,Life Sciences 7: Warrington,Life Sciences,Warrington,,Yes,"R&D growth, 2019-20 to 2021-22",-0.29,+7%,2.06
+5,Most similar outside capitals,10,   ↳ Life Sciences 4: County Durham,Life Sciences,County Durham,,Yes,Jobs,0.54,"12,160",2.06
+5,Most similar outside capitals,10,   ↳ Life Sciences 4: County Durham,Life Sciences,County Durham,,Yes,Turnover per job,1.28,£504k,2.06
+5,Most similar outside capitals,10,   ↳ Life Sciences 4: County Durham,Life Sciences,County Durham,,Yes,Innovation-active firms,0.06,83%,2.06
+5,Most similar outside capitals,10,   ↳ Life Sciences 4: County Durham,Life Sciences,County Durham,,Yes,Firms linked to UKRI / Innovate UK,0.13,67%,2.06
+5,Most similar outside capitals,10,   ↳ Life Sciences 4: County Durham,Life Sciences,County Durham,,Yes,Firms with patents,0.82,18%,2.06
+5,Most similar outside capitals,10,   ↳ Life Sciences 4: County Durham,Life Sciences,County Durham,,Yes,Public R&D funding per job,0.16,"£2,758",2.06
+5,Most similar outside capitals,10,   ↳ Life Sciences 4: County Durham,Life Sciences,County Durham,,Yes,Private R&D per job,0.01,"£41,557",2.06
+5,Most similar outside capitals,10,   ↳ Life Sciences 4: County Durham,Life Sciences,County Durham,,Yes,"R&D growth, 2019-20 to 2021-22",-0.41,+5%,2.06
+6,High-growth benchmark,11,Professional and Business Services 27: City of Edinburgh (capital),Professional and Business Services,City of Edinburgh,Edinburgh,Yes,Jobs,1.03,"28,050",3.22
+6,High-growth benchmark,11,Professional and Business Services 27: City of Edinburgh (capital),Professional and Business Services,City of Edinburgh,Edinburgh,Yes,Turnover per job,-0.81,£165k,3.22
+6,High-growth benchmark,11,Professional and Business Services 27: City of Edinburgh (capital),Professional and Business Services,City of Edinburgh,Edinburgh,Yes,Innovation-active firms,-0.51,17%,3.22
+6,High-growth benchmark,11,Professional and Business Services 27: City of Edinburgh (capital),Professional and Business Services,City of Edinburgh,Edinburgh,Yes,Firms linked to UKRI / Innovate UK,-0.69,9%,3.22
+6,High-growth benchmark,11,Professional and Business Services 27: City of Edinburgh (capital),Professional and Business Services,City of Edinburgh,Edinburgh,Yes,Firms with patents,-1.41,2%,3.22
+6,High-growth benchmark,11,Professional and Business Services 27: City of Edinburgh (capital),Professional and Business Services,City of Edinburgh,Edinburgh,Yes,Public R&D funding per job,-0.81,"£2,392",3.22
+6,High-growth benchmark,11,Professional and Business Services 27: City of Edinburgh (capital),Professional and Business Services,City of Edinburgh,Edinburgh,Yes,Private R&D per job,-0.32,"£24,589",3.22
+6,High-growth benchmark,11,Professional and Business Services 27: City of Edinburgh (capital),Professional and Business Services,City of Edinburgh,Edinburgh,Yes,"R&D growth, 2019-20 to 2021-22",-0.37,-2%,3.22
+6,Most similar outside capitals,12,   ↳ Professional and Business Services 10: Aberdeenshire,Professional and Business Services,Aberdeenshire,,No,Jobs,-0.49,"16,050",3.22
+6,Most similar outside capitals,12,   ↳ Professional and Business Services 10: Aberdeenshire,Professional and Business Services,Aberdeenshire,,No,Turnover per job,-0.33,£199k,3.22
+6,Most similar outside capitals,12,   ↳ Professional and Business Services 10: Aberdeenshire,Professional and Business Services,Aberdeenshire,,No,Innovation-active firms,-0.75,16%,3.22
+6,Most similar outside capitals,12,   ↳ Professional and Business Services 10: Aberdeenshire,Professional and Business Services,Aberdeenshire,,No,Firms linked to UKRI / Innovate UK,-0.85,8%,3.22
+6,Most similar outside capitals,12,   ↳ Professional and Business Services 10: Aberdeenshire,Professional and Business Services,Aberdeenshire,,No,Firms with patents,0.71,5%,3.22
+6,Most similar outside capitals,12,   ↳ Professional and Business Services 10: Aberdeenshire,Professional and Business Services,Aberdeenshire,,No,Public R&D funding per job,-1.37,"£1,689",3.22
+6,Most similar outside capitals,12,   ↳ Professional and Business Services 10: Aberdeenshire,Professional and Business Services,Aberdeenshire,,No,Private R&D per job,-1.79,"£8,073",3.22
+6,Most similar outside capitals,12,   ↳ Professional and Business Services 10: Aberdeenshire,Professional and Business Services,Aberdeenshire,,No,"R&D growth, 2019-20 to 2021-22",-1.25,-16%,3.22
+7,High-growth benchmark,13,Advanced Manufacturing 15: Sandwell,Advanced Manufacturing,Sandwell,,No,Jobs,1.65,"29,420",1.76
+7,High-growth benchmark,13,Advanced Manufacturing 15: Sandwell,Advanced Manufacturing,Sandwell,,No,Turnover per job,0.97,£389k,1.76
+7,High-growth benchmark,13,Advanced Manufacturing 15: Sandwell,Advanced Manufacturing,Sandwell,,No,Innovation-active firms,-0.71,28%,1.76
+7,High-growth benchmark,13,Advanced Manufacturing 15: Sandwell,Advanced Manufacturing,Sandwell,,No,Firms linked to UKRI / Innovate UK,-0.89,11%,1.76
+7,High-growth benchmark,13,Advanced Manufacturing 15: Sandwell,Advanced Manufacturing,Sandwell,,No,Firms with patents,-0.74,6%,1.76
+7,High-growth benchmark,13,Advanced Manufacturing 15: Sandwell,Advanced Manufacturing,Sandwell,,No,Public R&D funding per job,-0.13,"£1,057",1.76
+7,High-growth benchmark,13,Advanced Manufacturing 15: Sandwell,Advanced Manufacturing,Sandwell,,No,Private R&D per job,0.33,"£29,561",1.76
+7,High-growth benchmark,13,Advanced Manufacturing 15: Sandwell,Advanced Manufacturing,Sandwell,,No,"R&D growth, 2019-20 to 2021-22",0.38,-5%,1.76
+7,Most similar outside capitals,14,   ↳ Advanced Manufacturing 10: Salford,Advanced Manufacturing,Salford,,Yes,Jobs,0.9,"15,360",1.76
+7,Most similar outside capitals,14,   ↳ Advanced Manufacturing 10: Salford,Advanced Manufacturing,Salford,,Yes,Turnover per job,0.35,£309k,1.76
+7,Most similar outside capitals,14,   ↳ Advanced Manufacturing 10: Salford,Advanced Manufacturing,Salford,,Yes,Innovation-active firms,-0.18,31%,1.76
+7,Most similar outside capitals,14,   ↳ Advanced Manufacturing 10: Salford,Advanced Manufacturing,Salford,,Yes,Firms linked to UKRI / Innovate UK,-0.51,12%,1.76
+7,Most similar outside capitals,14,   ↳ Advanced Manufacturing 10: Salford,Advanced Manufacturing,Salford,,Yes,Firms with patents,-0.74,6%,1.76
+7,Most similar outside capitals,14,   ↳ Advanced Manufacturing 10: Salford,Advanced Manufacturing,Salford,,Yes,Public R&D funding per job,-0.17,"£1,010",1.76
+7,Most similar outside capitals,14,   ↳ Advanced Manufacturing 10: Salford,Advanced Manufacturing,Salford,,Yes,Private R&D per job,1.61,"£91,330",1.76
+7,Most similar outside capitals,14,   ↳ Advanced Manufacturing 10: Salford,Advanced Manufacturing,Salford,,Yes,"R&D growth, 2019-20 to 2021-22",0.09,-12%,1.76
+8,High-growth benchmark,15,Advanced Manufacturing 4: Hounslow (capital),Advanced Manufacturing,Hounslow,London,Yes,Jobs,1.61,"28,530",2.12
+8,High-growth benchmark,15,Advanced Manufacturing 4: Hounslow (capital),Advanced Manufacturing,Hounslow,London,Yes,Turnover per job,1.19,£423k,2.12
+8,High-growth benchmark,15,Advanced Manufacturing 4: Hounslow (capital),Advanced Manufacturing,Hounslow,London,Yes,Innovation-active firms,-1.91,21%,2.12
+8,High-growth benchmark,15,Advanced Manufacturing 4: Hounslow (capital),Advanced Manufacturing,Hounslow,London,Yes,Firms linked to UKRI / Innovate UK,-1.18,10%,2.12
+8,High-growth benchmark,15,Advanced Manufacturing 4: Hounslow (capital),Advanced Manufacturing,Hounslow,London,Yes,Firms with patents,-1.0,5%,2.12
+8,High-growth benchmark,15,Advanced Manufacturing 4: Hounslow (capital),Advanced Manufacturing,Hounslow,London,Yes,Public R&D funding per job,0.72,"£2,780",2.12
+8,High-growth benchmark,15,Advanced Manufacturing 4: Hounslow (capital),Advanced Manufacturing,Hounslow,London,Yes,Private R&D per job,1.17,"£62,174",2.12
+8,High-growth benchmark,15,Advanced Manufacturing 4: Hounslow (capital),Advanced Manufacturing,Hounslow,London,Yes,"R&D growth, 2019-20 to 2021-22",-0.22,-18%,2.12
+8,Most similar outside capitals,16,   ↳ Advanced Manufacturing 1: Erewash,Advanced Manufacturing,Erewash,,No,Jobs,0.78,"13,890",2.12
+8,Most similar outside capitals,16,   ↳ Advanced Manufacturing 1: Erewash,Advanced Manufacturing,Erewash,,No,Turnover per job,0.32,£306k,2.12
+8,Most similar outside capitals,16,   ↳ Advanced Manufacturing 1: Erewash,Advanced Manufacturing,Erewash,,No,Innovation-active firms,-0.83,27%,2.12
+8,Most similar outside capitals,16,   ↳ Advanced Manufacturing 1: Erewash,Advanced Manufacturing,Erewash,,No,Firms linked to UKRI / Innovate UK,-0.38,13%,2.12
+8,Most similar outside capitals,16,   ↳ Advanced Manufacturing 1: Erewash,Advanced Manufacturing,Erewash,,No,Firms with patents,-0.49,7%,2.12
+8,Most similar outside capitals,16,   ↳ Advanced Manufacturing 1: Erewash,Advanced Manufacturing,Erewash,,No,Public R&D funding per job,1.17,"£4,631",2.12
+8,Most similar outside capitals,16,   ↳ Advanced Manufacturing 1: Erewash,Advanced Manufacturing,Erewash,,No,Private R&D per job,0.44,"£32,708",2.12
+8,Most similar outside capitals,16,   ↳ Advanced Manufacturing 1: Erewash,Advanced Manufacturing,Erewash,,No,"R&D growth, 2019-20 to 2021-22",-0.72,-29%,2.12
