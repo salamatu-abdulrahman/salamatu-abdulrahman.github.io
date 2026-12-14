@@ -1,0 +1,158 @@
+iso3,year,national_rate,country,region,rate_300,rate_420,rate_830
+TUV,2010,26.3,Tuvalu,East Asia & Pacific,9.0,21.2,60.6
+COG,2011,40.9,"Congo, Rep.",Sub-Saharan Africa,43.7,59.8,85.2
+DZA,2011,5.5,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",0.1,4.9,42.3
+IND,2011,21.9,India,South Asia,28.5,59.4,93.1
+KHM,2012,17.7,Cambodia,East Asia & Pacific,21.7,42.3,84.0
+LBN,2012,27.4,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",0.1,0.5,6.1
+AZE,2012,6.0,Azerbaijan,Europe & Central Asia,0.0,0.0,2.7
+SLB,2012,12.7,Solomon Islands,East Asia & Pacific,42.4,64.6,90.8
+HTI,2012,58.5,Haiti,Latin America & Caribbean,40.4,59.2,88.2
+FSM,2013,41.2,"Micronesia, Fed. Sts.",East Asia & Pacific,26.1,43.8,78.1
+TLS,2014,41.8,Timor-Leste,East Asia & Pacific,44.1,71.4,96.0
+YEM,2014,48.6,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",33.3,57.7,88.0
+NAM,2015,17.4,Namibia,Sub-Saharan Africa,24.3,36.4,62.5
+LCA,2015,25.0,St. Lucia,Latin America & Caribbean,0.1,0.4,7.8
+BWA,2015,16.1,Botswana,Sub-Saharan Africa,21.0,35.0,62.4
+BIH,2015,16.9,Bosnia and Herzegovina,Europe & Central Asia,1.2,3.0,17.2
+XKX,2015,17.6,Kosovo,Europe & Central Asia,2.4,7.6,54.1
+VEN,2015,33.1,"Venezuela, RB",Latin America & Caribbean,4.2,7.9,25.1
+GHA,2016,23.4,Ghana,Sub-Saharan Africa,40.5,58.1,86.2
+NIC,2016,24.9,Nicaragua,Latin America & Caribbean,5.8,13.8,43.9
+SSD,2016,82.3,South Sudan,Sub-Saharan Africa,75.1,86.9,97.3
+LBR,2016,50.9,Liberia,Sub-Saharan Africa,33.6,55.0,88.3
+BRB,2016,25.7,Barbados,Latin America & Caribbean,1.7,3.2,15.8
+STP,2017,55.5,São Tomé and Príncipe,Sub-Saharan Africa,13.0,30.5,70.0
+ISL,2017,8.8,Iceland,Europe & Central Asia,0.0,0.0,0.1
+LSO,2017,49.7,Lesotho,Sub-Saharan Africa,41.9,56.8,83.9
+DJI,2017,21.1,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",25.4,43.7,80.8
+GAB,2017,33.4,Gabon,Sub-Saharan Africa,3.8,8.0,32.9
+MMR,2017,24.8,Myanmar,East Asia & Pacific,10.3,29.1,79.8
+GBR,2017,18.6,United Kingdom,Europe & Central Asia,0.3,0.4,0.7
+WSM,2018,21.9,Samoa,East Asia & Pacific,3.2,10.5,45.9
+GIN,2018,43.7,Guinea,Sub-Saharan Africa,12.2,29.9,77.1
+SYC,2018,25.3,Seychelles,Sub-Saharan Africa,0.7,1.4,8.4
+SLE,2018,56.8,Sierra Leone,Sub-Saharan Africa,41.5,65.0,91.5
+TZA,2018,26.4,Tanzania,Sub-Saharan Africa,51.2,70.0,91.5
+JOR,2018,15.7,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",0.2,1.5,21.8
+GRD,2018,25.0,Grenada,Latin America & Caribbean,0.8,2.9,19.6
+BLZ,2018,52.0,Belize,Latin America & Caribbean,1.6,5.3,24.1
+AGO,2018,32.3,Angola,Sub-Saharan Africa,38.5,52.6,79.4
+ZWE,2019,38.3,Zimbabwe,Sub-Saharan Africa,49.2,64.6,86.2
+VUT,2019,15.9,Vanuatu,East Asia & Pacific,19.2,36.5,80.8
+LKA,2019,14.3,Sri Lanka,South Asia,2.7,11.5,53.3
+MHL,2019,7.2,Marshall Islands,East Asia & Pacific,2.1,6.7,36.5
+MRT,2019,31.8,Mauritania,Sub-Saharan Africa,9.9,24.8,70.2
+MDV,2019,5.4,Maldives,South Asia,0.0,0.1,8.3
+FJI,2019,24.1,Fiji,East Asia & Pacific,4.2,14.0,59.4
+AFG,2019,47.1,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",40.1,63.9,92.7
+UKR,2020,23.2,Ukraine,Europe & Central Asia,0.0,0.2,11.3
+BDI,2020,51.0,Burundi,Sub-Saharan Africa,74.2,87.2,97.4
+CHN,2020,0.0,China,East Asia & Pacific,0.0,1.7,29.0
+COD,2020,56.2,"Congo, Dem. Rep.",Sub-Saharan Africa,85.3,92.5,98.0
+GMB,2020,53.4,"Gambia, The",Sub-Saharan Africa,21.9,40.2,78.2
+MDG,2021,75.2,Madagascar,Sub-Saharan Africa,69.5,83.9,96.5
+CMR,2021,37.7,Cameroon,Sub-Saharan Africa,26.9,41.5,73.9
+MLI,2021,45.5,Mali,Sub-Saharan Africa,35.4,58.5,88.0
+MLT,2021,16.7,Malta,"Middle East, North Africa, Afghanistan & Pakistan",0.1,0.2,0.5
+FRA,2021,15.6,France,Europe & Central Asia,0.1,0.2,0.6
+GNB,2021,50.5,Guinea-Bissau,Sub-Saharan Africa,39.6,61.6,91.1
+DEU,2021,14.8,Germany,Europe & Central Asia,0.6,0.7,1.2
+HUN,2021,12.1,Hungary,Europe & Central Asia,0.8,1.3,4.2
+CYP,2021,13.9,Cyprus,Europe & Central Asia,0.0,0.1,0.1
+CIV,2021,37.5,Côte d'Ivoire,Sub-Saharan Africa,21.3,42.3,80.8
+SVK,2021,13.7,Slovak Republic,Europe & Central Asia,0.3,0.8,2.8
+GRC,2021,18.8,Greece,Europe & Central Asia,0.7,1.2,3.6
+TUN,2021,16.6,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",0.7,2.5,21.0
+CAF,2021,68.8,Central African Republic,Sub-Saharan Africa,71.6,83.9,96.1
+IRL,2021,14.0,Ireland,Europe & Central Asia,0.1,0.2,0.3
+ITA,2021,20.1,Italy,Europe & Central Asia,0.9,1.0,1.7
+SEN,2021,37.5,Senegal,Sub-Saharan Africa,18.1,37.6,78.5
+TGO,2021,43.8,Togo,Sub-Saharan Africa,35.4,56.2,86.6
+TON,2021,20.6,Tonga,East Asia & Pacific,0.4,1.8,26.7
+ETH,2021,33.1,Ethiopia,Sub-Saharan Africa,38.6,63.7,93.5
+AUT,2021,14.8,Austria,Europe & Central Asia,0.5,0.5,1.1
+DNK,2021,12.4,Denmark,Europe & Central Asia,0.2,0.2,0.3
+CHE,2021,15.8,Switzerland,Europe & Central Asia,0.0,0.1,0.1
+CZE,2021,10.2,Czechia,Europe & Central Asia,0.1,0.1,0.3
+EGY,2021,33.5,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",1.6,8.1,59.8
+LUX,2021,17.3,Luxembourg,Europe & Central Asia,0.1,0.1,0.4
+LTU,2021,20.9,Lithuania,Europe & Central Asia,0.3,0.4,1.4
+BFA,2021,43.2,Burkina Faso,Sub-Saharan Africa,42.6,64.3,89.9
+PRT,2021,16.4,Portugal,Europe & Central Asia,0.3,0.4,1.9
+BEN,2021,36.2,Benin,Sub-Saharan Africa,29.7,52.3,87.0
+NLD,2021,14.5,Netherlands,Europe & Central Asia,0.1,0.1,0.3
+NER,2021,41.2,Niger,Sub-Saharan Africa,62.1,80.6,96.0
+NOR,2021,12.2,Norway,Europe & Central Asia,0.2,0.2,0.4
+THA,2022,5.4,Thailand,East Asia & Pacific,0.0,0.2,10.0
+KEN,2022,39.8,Kenya,Sub-Saharan Africa,45.9,66.4,90.6
+LVA,2022,22.5,Latvia,Europe & Central Asia,0.4,0.7,2.9
+NGA,2022,56.2,Nigeria,Sub-Saharan Africa,41.4,63.4,92.6
+ALB,2022,19.7,Albania,Europe & Central Asia,0.2,1.4,15.5
+NPL,2022,20.3,Nepal,South Asia,2.6,9.6,54.2
+BTN,2022,12.4,Bhutan,South Asia,0.0,0.4,9.0
+MAR,2022,3.9,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",2.8,9.3,44.4
+MOZ,2022,65.0,Mozambique,Sub-Saharan Africa,81.4,89.1,96.3
+MNG,2022,27.1,Mongolia,East Asia & Pacific,0.4,2.3,24.4
+CHL,2022,6.5,Chile,Latin America & Caribbean,0.6,1.0,6.1
+TCD,2022,44.8,Chad,Sub-Saharan Africa,39.5,61.4,89.5
+ZMB,2022,60.0,Zambia,Sub-Saharan Africa,71.7,81.4,94.0
+SVN,2022,12.7,Slovenia,Europe & Central Asia,0.0,0.0,0.2
+SUR,2022,17.6,Suriname,Latin America & Caribbean,2.2,4.6,20.9
+SWE,2022,16.1,Sweden,Europe & Central Asia,1.3,1.4,1.7
+EST,2022,22.5,Estonia,Europe & Central Asia,0.5,0.7,2.0
+GNQ,2022,50.7,Equatorial Guinea,Sub-Saharan Africa,9.0,21.8,58.8
+ZAF,2022,37.9,South Africa,Sub-Saharan Africa,18.4,31.2,60.0
+ESP,2022,20.2,Spain,Europe & Central Asia,0.8,1.0,2.4
+SOM,2022,55.4,Federal Republic of Somalia,Sub-Saharan Africa,70.7,84.6,96.7
+FIN,2022,12.2,Finland,Europe & Central Asia,0.1,0.1,0.3
+VNM,2022,4.2,Viet Nam,East Asia & Pacific,1.6,4.2,21.5
+BGD,2022,18.7,Bangladesh,South Asia,5.9,20.5,71.5
+BEL,2022,12.3,Belgium,Europe & Central Asia,0.0,0.1,0.2
+MKD,2023,21.9,North Macedonia,Europe & Central Asia,3.1,5.8,16.0
+PAN,2023,21.7,Panama,Latin America & Caribbean,3.7,7.2,19.8
+GTM,2023,56.0,Guatemala,Latin America & Caribbean,9.7,17.6,47.3
+SWZ,2023,53.5,Eswatini,Sub-Saharan Africa,42.5,56.2,78.2
+SLV,2023,27.2,El Salvador,Latin America & Caribbean,4.6,8.6,29.9
+MYS,2023,5.1,Malaysia,East Asia & Pacific,0.0,0.1,2.1
+CPV,2023,24.8,Cabo Verde,Sub-Saharan Africa,10.6,22.8,57.8
+MUS,2023,8.4,Mauritius,Sub-Saharan Africa,0.5,2.2,18.5
+KIR,2023,5.5,Kiribati,East Asia & Pacific,1.4,6.8,56.9
+SRB,2023,19.7,Serbia,Europe & Central Asia,1.1,2.1,9.0
+RWA,2023,27.4,Rwanda,Sub-Saharan Africa,42.8,65.5,90.4
+IRQ,2023,17.5,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",0.5,2.4,28.0
+UGA,2023,16.1,Uganda,Sub-Saharan Africa,54.6,72.5,93.6
+PSE,2023,32.8,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",2.1,6.1,28.6
+MNE,2023,20.0,Montenegro,Europe & Central Asia,2.1,2.6,9.7
+KAZ,2024,5.0,Kazakhstan,Europe & Central Asia,0.0,0.2,9.1
+COM,2024,46.1,Comoros,Sub-Saharan Africa,5.1,18.0,68.2
+TUR,2024,13.0,Türkiye,Europe & Central Asia,0.2,0.4,3.7
+COL,2024,31.8,Colombia,Latin America & Caribbean,8.5,14.7,37.0
+TJK,2024,19.8,Tajikistan,Europe & Central Asia,6.1,16.9,55.4
+ROU,2024,18.4,Romania,Europe & Central Asia,0.7,1.2,4.6
+MWI,2024,47.3,Malawi,Sub-Saharan Africa,76.1,87.8,97.2
+LAO,2024,15.0,Lao PDR,East Asia & Pacific,7.1,22.5,70.3
+RUS,2024,7.2,Russian Federation,Europe & Central Asia,0.1,0.2,0.8
+MDA,2024,33.6,Moldova,Europe & Central Asia,0.0,0.6,21.4
+MEX,2024,29.6,Mexico,Latin America & Caribbean,1.6,4.1,21.4
+JAM,2024,7.8,Jamaica,Latin America & Caribbean,1.2,3.9,20.0
+PAK,2024,28.9,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",22.3,47.6,87.2
+GEO,2024,9.4,Georgia,Europe & Central Asia,4.2,11.0,45.6
+HRV,2024,20.3,Croatia,Europe & Central Asia,0.3,0.5,1.9
+BLR,2024,3.5,Belarus,Europe & Central Asia,0.0,0.1,0.7
+BGR,2024,21.2,Bulgaria,Europe & Central Asia,1.0,1.5,4.1
+ARM,2024,21.7,Armenia,Europe & Central Asia,0.8,5.7,47.4
+URY,2024,17.3,Uruguay,Latin America & Caribbean,0.2,0.5,5.9
+IDN,2025,8.5,Indonesia,East Asia & Pacific,3.7,15.5,64.1
+KGZ,2025,24.0,Kyrgyz Republic,Europe & Central Asia,1.6,10.7,62.0
+CRI,2025,17.1,Costa Rica,Latin America & Caribbean,0.8,1.7,9.7
+PRY,2025,16.0,Paraguay,Latin America & Caribbean,1.9,4.2,19.2
+ARG,2025,28.2,Argentina,Latin America & Caribbean,0.9,2.4,14.2
+ECU,2025,21.4,Ecuador,Latin America & Caribbean,3.4,8.4,30.1
+DOM,2025,17.3,Dominican Republic,Latin America & Caribbean,0.7,2.0,13.4
+HND,2025,60.1,Honduras,Latin America & Caribbean,15.4,22.9,48.7
+PHL,2025,9.7,Philippines,East Asia & Pacific,9.2,25.3,70.5
+PER,2025,25.7,Peru,Latin America & Caribbean,4.9,10.2,35.3
+BOL,2025,44.7,Bolivia,Latin America & Caribbean,2.1,4.9,17.6
+POL,2025,13.5,Poland,Europe & Central Asia,0.2,0.3,0.9
+UZB,2025,5.8,Uzbekistan,Europe & Central Asia,2.3,4.0,12.4
