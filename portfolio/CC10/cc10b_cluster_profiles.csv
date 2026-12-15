@@ -17,3 +17,9 @@ type,indicator,z,type_label,indicator_name,average
 1,youth_nwr_share,-0.89,"Type 1: high youth claims, claims rising, fewer young claimants without work requirements",Young claimants with no work requirements,35.3
 2,youth_nwr_share,0.8,"Type 2: claims steady, few businesses, more retail & hospitality, more young claimants without work requirements",Young claimants with no work requirements,43.3
 3,youth_nwr_share,0.0,"Type 3: low youth claims, many businesses, less retail & hospitality",Young claimants with no work requirements,39.4
+0,youth_claim_rate,0.0,UK average (all 361 councils),Youth claimant rate,4.5
+0,youth_claim_change,0.0,UK average (all 361 councils),Change since 2019,1.4
+0,median_pay,0.0,UK average (all 361 councils),Median weekly pay,781.0
+0,sites_per_1000,0.0,UK average (all 361 councils),"Business sites per 1,000 residents",81.2
+0,youth_sector_share,0.0,UK average (all 361 councils),Share of sites in retail & hospitality,16.5
+0,youth_nwr_share,0.0,UK average (all 361 councils),Young claimants with no work requirements,39.4
