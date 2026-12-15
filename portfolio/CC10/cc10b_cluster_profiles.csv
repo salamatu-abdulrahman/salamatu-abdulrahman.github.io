@@ -1,25 +1,25 @@
-type,indicator,z,type_label,indicator_name,average
-1,youth_claim_rate,0.79,"Type 1: high youth claims, claims rising, fewer young claimants without work requirements",Youth claimant rate,5.8
-2,youth_claim_rate,0.21,"Type 2: claims steady, few businesses, more retail & hospitality, more young claimants without work requirements",Youth claimant rate,4.9
-3,youth_claim_rate,-0.83,"Type 3: low youth claims, many businesses, less retail & hospitality",Youth claimant rate,3.2
-1,youth_claim_change,1.01,"Type 1: high youth claims, claims rising, fewer young claimants without work requirements",Change since 2019,2.3
-2,youth_claim_change,-0.74,"Type 2: claims steady, few businesses, more retail & hospitality, more young claimants without work requirements",Change since 2019,0.7
-3,youth_claim_change,-0.15,"Type 3: low youth claims, many businesses, less retail & hospitality",Change since 2019,1.2
-1,median_pay,0.09,"Type 1: high youth claims, claims rising, fewer young claimants without work requirements",Median weekly pay,788.5
-2,median_pay,-0.42,"Type 2: claims steady, few businesses, more retail & hospitality, more young claimants without work requirements",Median weekly pay,742.5
-3,median_pay,0.3,"Type 3: low youth claims, many businesses, less retail & hospitality",Median weekly pay,810.3
-1,sites_per_1000,-0.42,"Type 1: high youth claims, claims rising, fewer young claimants without work requirements","Business sites per 1,000 residents",65.9
-2,sites_per_1000,-0.56,"Type 2: claims steady, few businesses, more retail & hospitality, more young claimants without work requirements","Business sites per 1,000 residents",62.8
-3,sites_per_1000,0.84,"Type 3: low youth claims, many businesses, less retail & hospitality","Business sites per 1,000 residents",110.1
-1,youth_sector_share,0.19,"Type 1: high youth claims, claims rising, fewer young claimants without work requirements",Share of sites in retail & hospitality,17.1
-2,youth_sector_share,0.76,"Type 2: claims steady, few businesses, more retail & hospitality, more young claimants without work requirements",Share of sites in retail & hospitality,19.0
-3,youth_sector_share,-0.83,"Type 3: low youth claims, many businesses, less retail & hospitality",Share of sites in retail & hospitality,13.7
-1,youth_nwr_share,-0.89,"Type 1: high youth claims, claims rising, fewer young claimants without work requirements",Young claimants with no work requirements,35.3
-2,youth_nwr_share,0.8,"Type 2: claims steady, few businesses, more retail & hospitality, more young claimants without work requirements",Young claimants with no work requirements,43.3
-3,youth_nwr_share,0.0,"Type 3: low youth claims, many businesses, less retail & hospitality",Young claimants with no work requirements,39.4
-0,youth_claim_rate,0.0,UK average (all 361 councils),Youth claimant rate,4.5
-0,youth_claim_change,0.0,UK average (all 361 councils),Change since 2019,1.4
-0,median_pay,0.0,UK average (all 361 councils),Median weekly pay,781.0
-0,sites_per_1000,0.0,UK average (all 361 councils),"Business sites per 1,000 residents",81.2
-0,youth_sector_share,0.0,UK average (all 361 councils),Share of sites in retail & hospitality,16.5
-0,youth_nwr_share,0.0,UK average (all 361 councils),Young claimants with no work requirements,39.4
+type,indicator,z,type_label,type_features,indicator_name,average
+1,youth_claim_rate,0.79,Type 1: Jobseekers area,"high youth claims, claims rising, fewer young claimants without work requirements",Youth claimant rate,5.8
+2,youth_claim_rate,0.21,Type 2: Low-opportunities area,"claims steady, few businesses, more retail & hospitality, more young claimants without work requirements",Youth claimant rate,4.9
+3,youth_claim_rate,-0.83,Type 3: High-opportunities area,"low youth claims, many businesses, less retail & hospitality",Youth claimant rate,3.2
+1,youth_claim_change,1.01,Type 1: Jobseekers area,"high youth claims, claims rising, fewer young claimants without work requirements",Change since 2019,2.3
+2,youth_claim_change,-0.74,Type 2: Low-opportunities area,"claims steady, few businesses, more retail & hospitality, more young claimants without work requirements",Change since 2019,0.7
+3,youth_claim_change,-0.15,Type 3: High-opportunities area,"low youth claims, many businesses, less retail & hospitality",Change since 2019,1.2
+1,median_pay,0.09,Type 1: Jobseekers area,"high youth claims, claims rising, fewer young claimants without work requirements",Median weekly pay,788.5
+2,median_pay,-0.42,Type 2: Low-opportunities area,"claims steady, few businesses, more retail & hospitality, more young claimants without work requirements",Median weekly pay,742.5
+3,median_pay,0.3,Type 3: High-opportunities area,"low youth claims, many businesses, less retail & hospitality",Median weekly pay,810.3
+1,sites_per_1000,-0.42,Type 1: Jobseekers area,"high youth claims, claims rising, fewer young claimants without work requirements","Business sites per 1,000 residents",65.9
+2,sites_per_1000,-0.56,Type 2: Low-opportunities area,"claims steady, few businesses, more retail & hospitality, more young claimants without work requirements","Business sites per 1,000 residents",62.8
+3,sites_per_1000,0.84,Type 3: High-opportunities area,"low youth claims, many businesses, less retail & hospitality","Business sites per 1,000 residents",110.1
+1,youth_sector_share,0.19,Type 1: Jobseekers area,"high youth claims, claims rising, fewer young claimants without work requirements",Share of sites in retail & hospitality,17.1
+2,youth_sector_share,0.76,Type 2: Low-opportunities area,"claims steady, few businesses, more retail & hospitality, more young claimants without work requirements",Share of sites in retail & hospitality,19.0
+3,youth_sector_share,-0.83,Type 3: High-opportunities area,"low youth claims, many businesses, less retail & hospitality",Share of sites in retail & hospitality,13.7
+1,youth_nwr_share,-0.89,Type 1: Jobseekers area,"high youth claims, claims rising, fewer young claimants without work requirements",Young claimants with no work requirements,35.3
+2,youth_nwr_share,0.8,Type 2: Low-opportunities area,"claims steady, few businesses, more retail & hospitality, more young claimants without work requirements",Young claimants with no work requirements,43.3
+3,youth_nwr_share,0.0,Type 3: High-opportunities area,"low youth claims, many businesses, less retail & hospitality",Young claimants with no work requirements,39.4
+0,youth_claim_rate,0.0,UK average (all 361 councils),,Youth claimant rate,4.5
+0,youth_claim_change,0.0,UK average (all 361 councils),,Change since 2019,1.4
+0,median_pay,0.0,UK average (all 361 councils),,Median weekly pay,781.0
+0,sites_per_1000,0.0,UK average (all 361 councils),,"Business sites per 1,000 residents",81.2
+0,youth_sector_share,0.0,UK average (all 361 councils),,Share of sites in retail & hospitality,16.5
+0,youth_nwr_share,0.0,UK average (all 361 councils),,Young claimants with no work requirements,39.4
