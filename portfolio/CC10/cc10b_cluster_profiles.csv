@@ -1,0 +1,31 @@
+type,indicator,z,type_label,indicator_name,average
+1,youth_claim_rate,2.81,"Type 1: high youth claims, claims rising, more retail & hospitality",Youth claimant rate,6.7
+2,youth_claim_rate,-0.1,"Type 2: more retail & hospitality, more young claimants without work requirements",Youth claimant rate,4.1
+3,youth_claim_rate,-0.86,"Type 3: low youth claims, claims steady, more young claimants without work requirements",Youth claimant rate,3.7
+4,youth_claim_rate,-0.25,"Type 4: higher pay, less retail & hospitality, fewer young claimants without work requirements",Youth claimant rate,3.6
+5,youth_claim_rate,-1.06,"Type 5: low youth claims, higher pay, many businesses, less retail & hospitality, fewer young claimants without work requirements",Youth claimant rate,1.1
+1,youth_claim_change,1.01,"Type 1: high youth claims, claims rising, more retail & hospitality",Change since 2019,2.3
+2,youth_claim_change,-0.0,"Type 2: more retail & hospitality, more young claimants without work requirements",Change since 2019,1.3
+3,youth_claim_change,-6.01,"Type 3: low youth claims, claims steady, more young claimants without work requirements",Change since 2019,-0.0
+4,youth_claim_change,0.04,"Type 4: higher pay, less retail & hospitality, fewer young claimants without work requirements",Change since 2019,1.6
+5,youth_claim_change,-0.18,"Type 5: low youth claims, higher pay, many businesses, less retail & hospitality, fewer young claimants without work requirements",Change since 2019,0.7
+1,median_pay,-0.3,"Type 1: high youth claims, claims rising, more retail & hospitality",Median weekly pay,752.9
+2,median_pay,-0.47,"Type 2: more retail & hospitality, more young claimants without work requirements",Median weekly pay,736.2
+3,median_pay,-0.14,"Type 3: low youth claims, claims steady, more young claimants without work requirements",Median weekly pay,767.7
+4,median_pay,0.51,"Type 4: higher pay, less retail & hospitality, fewer young claimants without work requirements",Median weekly pay,831.1
+5,median_pay,7.06,"Type 5: low youth claims, higher pay, many businesses, less retail & hospitality, fewer young claimants without work requirements",Median weekly pay,1437.4
+1,sites_per_1000,-0.19,"Type 1: high youth claims, claims rising, more retail & hospitality","Business sites per 1,000 residents",60.9
+2,sites_per_1000,-0.11,"Type 2: more retail & hospitality, more young claimants without work requirements","Business sites per 1,000 residents",69.4
+3,sites_per_1000,-0.08,"Type 3: low youth claims, claims steady, more young claimants without work requirements","Business sites per 1,000 residents",72.2
+4,sites_per_1000,0.04,"Type 4: higher pay, less retail & hospitality, fewer young claimants without work requirements","Business sites per 1,000 residents",85.0
+5,sites_per_1000,18.28,"Type 5: low youth claims, higher pay, many businesses, less retail & hospitality, fewer young claimants without work requirements","Business sites per 1,000 residents",2012.3
+1,youth_sector_share,0.6,"Type 1: high youth claims, claims rising, more retail & hospitality",Share of sites in retail & hospitality,18.5
+2,youth_sector_share,0.57,"Type 2: more retail & hospitality, more young claimants without work requirements",Share of sites in retail & hospitality,18.4
+3,youth_sector_share,0.47,"Type 3: low youth claims, claims steady, more young claimants without work requirements",Share of sites in retail & hospitality,18.1
+4,youth_sector_share,-0.7,"Type 4: higher pay, less retail & hospitality, fewer young claimants without work requirements",Share of sites in retail & hospitality,14.1
+5,youth_sector_share,-2.66,"Type 5: low youth claims, higher pay, many businesses, less retail & hospitality, fewer young claimants without work requirements",Share of sites in retail & hospitality,7.4
+1,youth_nwr_share,-0.21,"Type 1: high youth claims, claims rising, more retail & hospitality",Young claimants with no work requirements,38.4
+2,youth_nwr_share,0.51,"Type 2: more retail & hospitality, more young claimants without work requirements",Young claimants with no work requirements,41.9
+3,youth_nwr_share,0.83,"Type 3: low youth claims, claims steady, more young claimants without work requirements",Young claimants with no work requirements,44.0
+4,youth_nwr_share,-0.52,"Type 4: higher pay, less retail & hospitality, fewer young claimants without work requirements",Young claimants with no work requirements,36.8
+5,youth_nwr_share,-5.69,"Type 5: low youth claims, higher pay, many businesses, less retail & hospitality, fewer young claimants without work requirements",Young claimants with no work requirements,12.2
