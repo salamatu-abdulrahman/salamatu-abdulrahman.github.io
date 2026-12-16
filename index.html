@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Salamatu Abdulrahman | Home</title>
+    <title>Salmah Abdulrahman | Home</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;600&display=swap" rel="stylesheet">
 
@@ -19,7 +19,7 @@
     <!-- Top bar: name with icon links underneath, page links on the right -->
     <header class="site-header">
         <div class="brand">
-            <a class="site-name" href="home.html">Salamatu Abdulrahman</a>
+            <a class="site-name" href="/">Salmah Abdulrahman</a>
 
             <ul class="social">
                 <li>
@@ -41,61 +41,130 @@
         </div>
 
         <nav aria-label="Main">
-            <a href="home.html" aria-current="page">Home</a>
-            <a href="portfolio.html">Portfolio</a>
-            <a href="project.html">Main Project</a>
+            <a href="/" aria-current="page">Home</a>
+            <a href="/portfolio/portfolio.html">Portfolio</a>
+            <a href="/portfolio/CC6/devolution.html">Devolution Dashboard</a>
+            <a href="/project/project.html">Main Project</a>
         </nav>
     </header>
 
     <main class="home">
 
-        <!-- LEFT COLUMN -->
-        <section class="block portfolio">
-            <h2>Portfolio</h2>
-            <p>
-                Showcasing my coursework tasks on coding and data visualizations:
-                getting data → analyzing → policy implication.
-            </p>
-            <a class="button" href="portfolio.html">View my portfolio</a>
+        <!-- ===== Welcome: about me ===== -->
+        <section class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">LSE Master of Public Policy · PP434 Automated Data Visualisation for Policymaking</p>
+                <h1>Salmah Abdulrahman</h1>
+                <h5>LSE Candidate number: 88601</h5>
+                <p class="role">Public Policy Researcher and Analyst</p>
+                <p class="about">
+                    I am Salmah, a Public Policy Researcher and Analyst with over six years of experience in research, evaluation, policy analysis,
+                    and public sector advisory across Africa. My policy focus is on social protection, labour market, and urban development.
+                    My interests in data visualisation aims to use data analytics to make policy
+                    communication more effective and accessible to the public and policymakers.
+                    I am currently pursuing a Master of Public Policy (MPP) at the London School of Economics and Political Science (LSE).
+                </p>
+            </div>
+
+            <!-- Decorative chart graphic (no data) -->
+            <div class="hero-art" aria-hidden="true">
+                <svg viewBox="0 0 320 240" role="presentation">
+                    <line x1="20" y1="210" x2="300" y2="210" class="art-axis"/>
+                    <rect x="34"  y="150" width="26" height="60"  class="art-bar"/>
+                    <rect x="74"  y="120" width="26" height="90"  class="art-bar"/>
+                    <rect x="114" y="135" width="26" height="75"  class="art-bar"/>
+                    <rect x="154" y="95"  width="26" height="115" class="art-bar"/>
+                    <rect x="194" y="70"  width="26" height="140" class="art-bar"/>
+                    <rect x="234" y="85"  width="26" height="125" class="art-bar art-bar-accent"/>
+                    <polyline points="47,128 87,96 127,108 167,70 207,44 247,58 287,30" class="art-line"/>
+                    <circle cx="287" cy="30" r="6" class="art-dot"/>
+                </svg>
+            </div>
         </section>
 
-        <section class="block main-project">
-            <h2>Main Project</h2>
-            <p>
-                An in-depth project that takes one public policy question from raw data
-                to evidence-based recommendation, with the data, method, findings and charts in one place.
-            </p>
-            <a class="button" href="project.html">View my main project</a>
+        <!-- ===== My work ===== -->
+        <section class="work" aria-labelledby="work-heading">
+            <h2 id="work-heading" class="section-title">My work</h2>
+
+            <div class="cards">
+                <article class="card">
+                    <div class="card-icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></div>
+                    <h3>Portfolio</h3>
+                    <p>
+                        Showcasing ten coursework challenges on coding and data visualisations:
+                        Accessing data → Analysing → Interactivity → Interpretation of Policy Implication.
+                    </p>
+                    <a class="button" href="/portfolio/portfolio.html">View my portfolio</a>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i></div>
+                    <h3>Devolution Dashboard</h3>
+                    <!-- Your own words: a short description of the dashboard -->
+                    <p>
+                        An interactive dashboard of unemployment in the UK's devolved nations and regions with mayors,
+                        built with loops over ONS data (coursework challenge 6).
+                    </p>
+                    <a class="button" href="/portfolio/CC6/devolution.html">View the dashboard</a>
+                </article>
+
+                <article class="card card-feature">
+                    <div class="card-icon"><i class="fa-solid fa-chart-area" aria-hidden="true"></i></div>
+                    <h3>Main Project</h3>
+                    <p>
+                        An in-depth interactive project that examines welfare benefits and unemployment among youths in the UK.
+                        Explores the relationship between unemployment rate and the number of welfare benefits claims, the conditions of claimants, and the
+                        sectors and places that leave youths most exposed.
+                    </p>
+                    <a class="button" href="/project/project.html">View my project</a>
+                </article>
+            </div>
         </section>
 
-        <section class="block stack">
-            <h2>Stack</h2>
+        <!-- ===== Stack ===== -->
+        <section class="stack" aria-labelledby="stack-heading">
+            <h2 id="stack-heading" class="section-title">Stack</h2>
             <ul class="stack-list">
-                <li>
-                    <i class="fa-brands fa-python" aria-hidden="true"></i>
-                    <span>Python</span>
-                </li>
-                <li>
-                    <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
-                    <span>Vega-Lite</span>
-                </li>
-                <li>
-                    <i class="fa-solid fa-chart-column" aria-hidden="true"></i>
-                    <span>Altair</span>
-                </li>
+                <li><i class="fa-brands fa-python" aria-hidden="true"></i><span>Python</span></li>
+                <li><i class="fa-solid fa-table" aria-hidden="true"></i><span>pandas</span></li>
+                <li><i class="fa-solid fa-diagram-project" aria-hidden="true"></i><span>scikit-learn</span></li>
+                <li><i class="fa-solid fa-chart-line" aria-hidden="true"></i><span>Vega-Lite</span></li>
+                <li><i class="fa-solid fa-chart-column" aria-hidden="true"></i><span>Altair</span></li>
+                <li><i class="fa-solid fa-plug" aria-hidden="true"></i><span>APIs</span></li>
+                <li><i class="fa-brands fa-html5" aria-hidden="true"></i><span>HTML &amp; CSS</span></li>
+                <li><i class="fa-brands fa-github" aria-hidden="true"></i><span>GitHub</span></li>
             </ul>
         </section>
 
-        <!-- RIGHT COLUMN -->
-        <section class="block about">
-            <h2>About me</h2>
-            <p>
-                Write two or three sentences about yourself here: your background,
-                what you are studying, and the kind of public policy questions you like to explore with data.
-            </p>
+        <!-- ===== AI usage disclaimer (click to open) ===== -->
+        <section class="disclaimer" aria-label="AI usage disclaimer">
+            <details>
+                <summary>
+                    <i class="fa-solid fa-robot" aria-hidden="true"></i>
+                    <span>AI Usage Disclaimer</span>
+                </summary>
+                <div class="disclaimer-body">
+                    <!-- Your declaration: check and edit this wording -->
+                    <p>
+                        I used an AI assistant (Claude, by Anthropic) to support the technical side of this website and its projects:
+                    </p>
+                    <ul>
+                        <li>web development and design (HTML, CSS and page layout)</li>
+                        <li>writing and debugging more complex code, including code to download data from APIs</li>
+                    </ul>
+                    <p>
+                        The research questions, the choices about what to analyse and show, and all interpretation of the data
+                        and its policy implications are my own.
+                    </p>
+                </div>
+            </details>
         </section>
 
     </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Salmah Abdulrahman · Built with HTML and CSS, hosted on GitHub Pages</p>
+    </footer>
 
 </body>
 

@@ -5,10 +5,14 @@
   --text: #26406b;
   --muted: #4d6485;
   --bg: #f0f3f8;
+  --card: #ffffff;
   --line: #c9d5e5;
   --link: #2f5ea8;
   --accent: #c0341d;
   --accent-dark: #9e2a17;
+  --soft: #e3eaf4;
+  --shadow: 0 1px 2px rgba(29, 61, 99, 0.06), 0 6px 18px rgba(29, 61, 99, 0.08);
+  --shadow-hover: 0 2px 4px rgba(29, 61, 99, 0.08), 0 14px 32px rgba(29, 61, 99, 0.14);
 }
 
 * {
@@ -22,14 +26,15 @@ body {
   color: var(--text);
   background-color: var(--bg);
   margin: 0 auto;
-  max-width: 1300px;
-  padding: 24px 40px 60px;
+  max-width: 1200px;
+  padding: 24px 40px 32px;
 }
 
 h1, h2, h3 {
   color: var(--navy);
   font-weight: 600;
   margin: 0 0 12px;
+  line-height: 1.2;
 }
 
 p {
@@ -59,11 +64,10 @@ a:focus-visible,
   justify-content: space-between;
   align-items: flex-start;
   padding-bottom: 16px;
-  margin-bottom: 48px;
+  margin-bottom: 56px;
   border-bottom: 1px solid var(--line);
 }
 
-/* Name with the icon links underneath */
 .brand {
   display: flex;
   flex-direction: column;
@@ -99,7 +103,13 @@ a:focus-visible,
 
 .site-header nav {
   display: flex;
-  gap: 24px;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
+.site-header nav a {
+  color: var(--navy);
+  font-weight: 400;
 }
 
 .site-header nav a[aria-current="page"] {
@@ -110,59 +120,142 @@ a:focus-visible,
   text-decoration-thickness: 2px;
 }
 
-/* ---------- Home layout ----------
-   Portfolio     |  About me
-   Main Project  |
-   Stack         |
-*/
+/* ---------- Welcome (hero) ---------- */
 
-.home {
+.hero {
   display: grid;
-  grid-template-columns: 1fr 1.4fr;
-  grid-template-areas:
-    "portfolio about"
-    "project   about"
-    "stack     about";
-  gap: 40px 64px;
-  align-items: start;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 48px;
+  align-items: center;
+  margin-bottom: 72px;
 }
 
-.portfolio    { grid-area: portfolio; }
-.main-project { grid-area: project; }
-.stack        { grid-area: stack; }
-.about        { grid-area: about; }
-
-/* ---------- Blocks (no backgrounds or outlines) ---------- */
-
-.block h2 {
-  font-size: 2em;
-  line-height: 1.2;
+.eyebrow {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 14px;
 }
 
-.portfolio p {
-  font-size: 1.15em;
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 6px;
 }
 
-.main-project p {
+.role {
+  font-size: 1.35rem;
+  font-weight: 400;
   color: var(--muted);
+  margin-bottom: 22px;
+}
+
+.about {
+  font-size: 1.15rem;
+  max-width: 62ch;
   margin-bottom: 0;
 }
 
-.about p {
-  font-size: 1.25em;
-  max-width: 60ch;
+/* Decorative chart graphic */
+.hero-art {
+  background: var(--card);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 28px;
+}
+
+.hero-art svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.art-axis { stroke: var(--line); stroke-width: 2; }
+.art-bar { fill: var(--soft); }
+.art-bar-accent { fill: #f3d6d0; }
+.art-line { fill: none; stroke: var(--navy); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.art-dot { fill: var(--accent); }
+
+/* ---------- Section titles ---------- */
+
+.section-title {
+  font-size: 1.6rem;
+  margin-bottom: 24px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--line);
+}
+
+/* ---------- Cards: Portfolio, Dashboard, Project ---------- */
+
+.work {
+  margin-bottom: 64px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--card);
+  border-radius: 14px;
+  padding: 28px 26px 26px;
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--navy);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.card-feature {
+  border-top-color: var(--accent);
+}
+
+.card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: var(--soft);
+  color: var(--navy);
+  font-size: 1.3rem;
+  margin-bottom: 18px;
+}
+
+.card-feature .card-icon {
+  background: #f8e3df;
+  color: var(--accent);
+}
+
+.card h3 {
+  font-size: 1.4rem;
+}
+
+.card p {
+  color: var(--muted);
+  flex-grow: 1;              /* keeps the buttons lined up at the bottom */
+  margin-bottom: 22px;
 }
 
 /* ---------- Button ---------- */
 
 .button {
+  align-self: flex-start;
   display: inline-block;
   background: var(--accent);
   color: #fff;
   font-weight: 600;
   padding: 10px 20px;
-  border-radius: 0;
-  transition: background 0.15s ease;
+  border-radius: 6px;
+  transition: background 0.15s ease, transform 0.15s ease;
 }
 
 .button:hover {
@@ -170,25 +263,38 @@ a:focus-visible,
   text-decoration: none;
 }
 
+.button::after {
+  content: " →";
+}
+
 /* ---------- Stack: icons with small names underneath ---------- */
+
+.stack {
+  margin-bottom: 56px;
+}
 
 .stack-list {
   list-style: none;
   margin: 0;
   padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 28px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 16px;
 }
 
 .stack-list li {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 6px;
-  font-size: 0.8rem;
+  gap: 8px;
+  padding: 18px 8px;
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  font-size: 0.85rem;
   font-weight: 600;
   color: var(--muted);
+  text-align: center;
 }
 
 .stack-list i {
@@ -196,26 +302,151 @@ a:focus-visible,
   color: var(--navy);
 }
 
+/* ---------- Footer ---------- */
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  text-align: center;
+}
+
+.site-footer p {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ---------- AI usage disclaimer (click to open) ---------- */
+
+.disclaimer {
+  margin-bottom: 40px;
+}
+
+.disclaimer details {
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  border-left: 4px solid var(--navy);
+}
+
+.disclaimer summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 22px;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--navy);
+  list-style: none;            /* hide the default triangle */
+}
+
+.disclaimer summary::-webkit-details-marker {
+  display: none;
+}
+
+.disclaimer summary i {
+  font-size: 1.1rem;
+  color: var(--accent);
+}
+
+/* Chevron that turns when opened */
+.disclaimer summary::after {
+  content: "";
+  margin-left: auto;
+  width: 9px;
+  height: 9px;
+  border-right: 2px solid var(--navy);
+  border-bottom: 2px solid var(--navy);
+  transform: rotate(45deg);
+  transition: transform 0.2s ease;
+}
+
+.disclaimer details[open] summary::after {
+  transform: rotate(-135deg);
+}
+
+.disclaimer summary:hover span {
+  text-decoration: underline;
+}
+
+.disclaimer summary:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 3px;
+  border-radius: 12px;
+}
+
+.disclaimer-body {
+  padding: 0 22px 18px 50px;
+  color: var(--muted);
+}
+
+.disclaimer-body p,
+.disclaimer-body li {
+  font-weight: 300;
+}
+
+.disclaimer-body ul {
+  margin: 0 0 1em;
+  padding-left: 20px;
+}
+
+.disclaimer-body p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 800px) {
+  .disclaimer-body {
+    padding-left: 22px;
+  }
+}
+
+/* ---------- Tablets: cards in two columns ---------- */
+
+@media (max-width: 1000px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 /* ---------- Phones and small tablets: one column ---------- */
 
 @media (max-width: 800px) {
   body {
-    padding: 20px 20px 40px;
+    padding: 20px 20px 28px;
   }
 
   .site-header {
-    margin-bottom: 32px;
+    margin-bottom: 36px;
     flex-direction: column;
     gap: 16px;
   }
 
-  .home {
+  .hero {
     grid-template-columns: 1fr;
-    grid-template-areas:
-      "about"
-      "portfolio"
-      "project"
-      "stack";
-    gap: 32px;
+    gap: 28px;
+    margin-bottom: 48px;
+  }
+
+  .hero h1 {
+    font-size: 2.3rem;
+  }
+
+  .hero-art {
+    max-width: 380px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Respect people who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .button {
+    transition: none;
+  }
+  .card:hover {
+    transform: none;
   }
 }
