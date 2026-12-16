@@ -1,0 +1,364 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Interactive coordinates map: councils in Scotland, Wales, Northern Ireland and Greater Manchester, coloured by whether they have more production or more tech business sites, sized by all business sites; year slider and clickable legend.",
+  "title": {
+    "anchor": "start",
+    "fontSize": 17,
+    "color": "#1d3d63",
+    "subtitleColor": "#4d6485",
+    "subtitleFontSize": 12,
+    "text": "Old economy or new economy?",
+    "subtitle": {
+      "expr": "['Move the slider to change the year; click the legend to highlight', 'Source: ONS, UK Business Counts (via Nomis).']"
+    }
+  },
+  "params": [
+    {
+      "name": "year",
+      "value": 2025,
+      "bind": {
+        "input": "range",
+        "min": 2010,
+        "max": 2025,
+        "step": 1,
+        "name": "Year "
+      }
+    }
+  ],
+  "width": 380,
+  "height": 580,
+  "projection": {"type": "mercator"},
+  "layer": [
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/LAD_UK_2026_05.json",
+        "format": {"type": "topojson", "feature": "geog"}
+      },
+      "mark": {
+        "type": "geoshape",
+        "fill": "#f1f3f6",
+        "stroke": "white",
+        "strokeWidth": 0.3
+      }
+    },
+    {
+      "data": {
+        "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/LAD_UK_2026_05.json",
+        "format": {"type": "topojson", "feature": "geog"}
+      },
+      "transform": [
+        {
+          "filter": "test(/^[SWN]/, datum.properties.id) || indexof([\"E08000001\", \"E08000002\", \"E08000003\", \"E08000004\", \"E08000005\", \"E08000006\", \"E08000007\", \"E08000008\", \"E08000009\", \"E08000010\"], datum.properties.id) >= 0"
+        }
+      ],
+      "mark": {
+        "type": "geoshape",
+        "fill": "#dfe5ed",
+        "stroke": "white",
+        "strokeWidth": 0.5
+      },
+      "encoding": {
+        "tooltip": [{"field": "properties.name", "title": "Council"}]
+      }
+    },
+    {
+      "description": "One circle per council at its centre (longitude, latitude)",
+      "data": {
+        "url": "https://raw.githubusercontent.com/salamatu-abdulrahman/salamatu-abdulrahman.github.io/main/portfolio/CC9/cc9_councils_by_year.csv"
+      },
+      "transform": [
+        {"filter": "datum.year == year"},
+        {
+          "calculate": "datum.info_comm_share > datum.production_share ? 'More new economy (tech)' : 'More old economy (production)'",
+          "as": "economy"
+        }
+      ],
+      "mark": {"type": "circle", "stroke": "white", "strokeWidth": 1},
+      "encoding": {
+        "longitude": {"field": "longitude", "type": "quantitative"},
+        "latitude": {"field": "latitude", "type": "quantitative"},
+        "size": {
+          "field": "total",
+          "type": "quantitative",
+          "title": null,
+          "scale": {"domain": [0, 40000], "range": [20, 600]},
+          "legend": {"values": [2000, 10000, 25000], "format": ",.0f"}
+        },
+        "color": {
+          "field": "economy",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "More old economy (production)",
+              "More new economy (tech)"
+            ],
+            "range": ["#c0341d", "#2f5ea8"]
+          },
+          "legend": {
+            "symbolType": "circle",
+            "symbolSize": 120,
+            "labelFontSize": 12
+          }
+        },
+        "order": {
+          "field": "total",
+          "type": "quantitative",
+          "sort": "descending"
+        },
+        "tooltip": [
+          {"field": "name", "title": "Council"},
+          {"field": "area", "title": "Area"},
+          {"field": "year", "title": "Year"},
+          {"field": "economy", "title": "Leans towards"},
+          {
+            "field": "production_share",
+            "type": "quantitative",
+            "title": "Production share of businesses (%)",
+            "format": ".1f"
+          },
+          {
+            "field": "info_comm_share",
+            "type": "quantitative",
+            "title": "Tech share of businesses (%)",
+            "format": ".1f"
+          },
+          {"field": "total", "type": "quantitative", "title": "", "format": ","}
+        ],
+        "opacity": {
+          "condition": {"param": "pick", "value": 0.85, "empty": true},
+          "value": 0.1
+        }
+      },
+      "params": [
+        {
+          "name": "pick",
+          "select": {"type": "point", "fields": ["economy"]},
+          "bind": "legend"
+        }
+      ]
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "label": "SCOTLAND",
+            "longitude": -7.9,
+            "latitude": 57.6,
+            "align": "right"
+          },
+          {
+            "label": "NORTHERN IRELAND",
+            "longitude": -8.25,
+            "latitude": 54.35,
+            "align": "right"
+          },
+          {
+            "label": "WALES",
+            "longitude": -5,
+            "latitude": 52.5,
+            "align": "right"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "baseline": "middle",
+        "fontSize": 11,
+        "fontWeight": 700,
+        "color": "#1d3d63",
+        "letterSpacing": 0.5,
+        "stroke": "white",
+        "strokeWidth": 3,
+        "strokeJoin": "round",
+        "strokeOpacity": 0.9
+      },
+      "encoding": {
+        "longitude": {"field": "longitude", "type": "quantitative"},
+        "latitude": {"field": "latitude", "type": "quantitative"},
+        "text": {"field": "label"}
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "label": "SCOTLAND",
+            "longitude": -7.9,
+            "latitude": 57.6,
+            "align": "right"
+          },
+          {
+            "label": "NORTHERN IRELAND",
+            "longitude": -8.25,
+            "latitude": 54.35,
+            "align": "right"
+          },
+          {
+            "label": "WALES",
+            "longitude": -5,
+            "latitude": 52.5,
+            "align": "right"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "baseline": "middle",
+        "fontSize": 11,
+        "fontWeight": 700,
+        "color": "#1d3d63",
+        "letterSpacing": 0.5
+      },
+      "encoding": {
+        "longitude": {"field": "longitude", "type": "quantitative"},
+        "latitude": {"field": "latitude", "type": "quantitative"},
+        "text": {"field": "label"}
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "label": "GREATER MANCHESTER",
+            "longitude": -1.85,
+            "latitude": 53.48,
+            "align": "left"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "middle",
+        "fontSize": 11,
+        "fontWeight": 700,
+        "color": "#1d3d63",
+        "letterSpacing": 0.5,
+        "stroke": "white",
+        "strokeWidth": 3,
+        "strokeJoin": "round",
+        "strokeOpacity": 0.9
+      },
+      "encoding": {
+        "longitude": {"field": "longitude", "type": "quantitative"},
+        "latitude": {"field": "latitude", "type": "quantitative"},
+        "text": {"field": "label"}
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "label": "GREATER MANCHESTER",
+            "longitude": -1.85,
+            "latitude": 53.48,
+            "align": "left"
+          }
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "middle",
+        "fontSize": 11,
+        "fontWeight": 700,
+        "color": "#1d3d63",
+        "letterSpacing": 0.5
+      },
+      "encoding": {
+        "longitude": {"field": "longitude", "type": "quantitative"},
+        "latitude": {"field": "latitude", "type": "quantitative"},
+        "text": {"field": "label"}
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {"label": "Glasgow", "longitude": -4.25, "latitude": 55.86},
+          {"label": "Edinburgh", "longitude": -3.19, "latitude": 55.95},
+          {"label": "Belfast", "longitude": -5.93, "latitude": 54.6},
+          {"label": "Cardiff", "longitude": -3.18, "latitude": 51.48}
+        ]
+      },
+      "mark": {"type": "circle", "size": 14, "color": "#26406b", "opacity": 1},
+      "encoding": {
+        "longitude": {"field": "longitude", "type": "quantitative"},
+        "latitude": {"field": "latitude", "type": "quantitative"}
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {"label": "Glasgow", "longitude": -4.25, "latitude": 55.86},
+          {"label": "Edinburgh", "longitude": -3.19, "latitude": 55.95},
+          {"label": "Belfast", "longitude": -5.93, "latitude": 54.6},
+          {"label": "Cardiff", "longitude": -3.18, "latitude": 51.48}
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 5,
+        "dy": -5,
+        "fontSize": 10,
+        "color": "#26406b",
+        "stroke": "white",
+        "strokeWidth": 3,
+        "strokeJoin": "round",
+        "strokeOpacity": 0.9
+      },
+      "encoding": {
+        "longitude": {"field": "longitude", "type": "quantitative"},
+        "latitude": {"field": "latitude", "type": "quantitative"},
+        "text": {"field": "label"}
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {"label": "Glasgow", "longitude": -4.25, "latitude": 55.86},
+          {"label": "Edinburgh", "longitude": -3.19, "latitude": 55.95},
+          {"label": "Belfast", "longitude": -5.93, "latitude": 54.6},
+          {"label": "Cardiff", "longitude": -3.18, "latitude": 51.48}
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 5,
+        "dy": -5,
+        "fontSize": 10,
+        "color": "#26406b"
+      },
+      "encoding": {
+        "longitude": {"field": "longitude", "type": "quantitative"},
+        "latitude": {"field": "latitude", "type": "quantitative"},
+        "text": {"field": "label"}
+      }
+    }
+  ],
+  "config": {
+    "font": "Helvetica Neue, Helvetica, Roboto, Arial, sans-serif",
+    "background": "transparent",
+    "view": {"stroke": null},
+    "legend": {
+      "orient": "bottom",
+      "direction": "horizontal",
+      "labelColor": "#26406b",
+      "titleColor": "#26406b",
+      "titleLimit": 0,
+      "labelLimit": 0,
+      "layout": {
+        "bottom": {
+          "anchor": "middle",
+          "direction": "vertical",
+          "center": true,
+          "margin": 10
+        }
+      }
+    }
+  }
+}

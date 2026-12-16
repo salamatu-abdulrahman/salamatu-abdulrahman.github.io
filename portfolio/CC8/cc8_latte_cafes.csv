@@ -1,0 +1,1688 @@
+venue_id,price,lat,lng,kind,chain,vtype,borough,km,ring
+v000b45f58b,3.3,51.42,-0.203,Independent,,Bakery & dessert,Merton,11.02,10 km+
+v001ba76cfd,4.2,51.532,0.056,Independent,,Cafe & coffee,Newham,13.06,10 km+
+v002a622923,3.6,51.403,-0.273,Independent,,Cafe & coffee,Kingston upon Thames,15.37,10 km+
+v00577fc602,3.3,51.509,-0.136,Independent,,Cafe & coffee,Westminster,0.6,0-3 km
+v005ec5033c,5.95,51.435,-0.162,Chain,dom:heavenlydesserts.co.uk,Bakery & dessert,Wandsworth,8.38,6-10 km
+v007d7cd5a1,4.95,51.578,0.027,Independent,,Cafe & coffee,Redbridge,13.31,10 km+
+v00c4b4fbd4,3.5,51.531,-0.122,Chain,Blank Street Coffee,Cafe & coffee,Islington,2.65,0-3 km
+v00fba3a29e,3.3,51.599,-0.123,Independent,,Bakery & dessert,Haringey,10.17,10 km+
+v012748c1e3,4.5,51.556,-0.176,Independent,,Cafe & coffee,Camden,6.35,6-10 km
+v0193ea56e8,4.15,51.488,-0.194,Independent,,Cafe & coffee,Kensington and Chelsea,5.08,3-6 km
+v01977ea4a0,4.175000000000001,51.518,-0.137,Chain,dom:thehagenproject.com,Cafe & coffee,Westminster,1.34,0-3 km
+v01ad8336c1,4.2,51.511,-0.127,Chain,dom:kissthehippo.com,Cafe & coffee,Westminster,0.4,0-3 km
+v01c77d6b48,3.6500000000000004,51.531,-0.048,Independent,,Cafe & coffee,Tower Hamlets,6.13,6-10 km
+v01cbe1d3cf,3.75,51.514,-0.139,Independent,,Cafe & coffee,Westminster,1.07,0-3 km
+v01efbdab55,3.65,51.644,-0.144,Independent,,Cafe & coffee,Enfield,15.2,10 km+
+v02228f7b13,4.0,51.492,-0.141,Independent,,Cafe & coffee,Westminster,1.94,0-3 km
+v022c33ca16,3.5,51.515,-0.096,Chain,Blank Street Coffee,Cafe & coffee,City of London,2.37,0-3 km
+v024c5736f0,3.95,51.376,-0.014,Independent,,Cafe & coffee,Bromley,16.59,10 km+
+v0255959ad1,3.9,51.455,-0.165,Independent,,Cafe & coffee,Wandsworth,6.37,6-10 km
+v02679b6148,2.95,51.549,-0.141,Independent,,Bakery & dessert,Camden,4.71,3-6 km
+v02db08f570,5.5,51.512,-0.131,Independent,,Bakery & dessert,Westminster,0.56,0-3 km
+v034309a45d,3.5,51.56,-0.28,Independent,,Bakery & dessert,Brent,12.08,10 km+
+v036642f218,3.7,51.501,-0.257,Independent,,Bakery & dessert,Ealing,9.01,6-10 km
+v03fffca6a4,4.15,51.496,-0.274,Independent,,Cafe & coffee,Hounslow,10.24,10 km+
+v0402e5bdc0,2.7,51.516,-0.076,Independent,,Cafe & coffee,City of London,3.72,3-6 km
+v0409bd2e0d,3.9,51.513,-0.138,Independent,,Bakery & dessert,Westminster,0.94,0-3 km
+v042b92e6e1,4.6,51.513,-0.113,Independent,,Cafe & coffee,Westminster,1.2,0-3 km
+v0448827c80,4.75,51.505,-0.218,Chain,Caffè Nero,Cafe & coffee,Hammersmith and Fulham,6.27,6-10 km
+v04c098010c,3.5,51.46,-0.306,Independent,,Cafe & coffee,Richmond upon Thames,13.46,10 km+
+v04d629690a,3.5,51.471,-0.191,Independent,,Bakery & dessert,Hammersmith and Fulham,5.97,3-6 km
+v04ded59dd6,3.7,51.514,-0.305,Independent,,Cafe & coffee,Ealing,12.34,10 km+
+v04e50d597c,2.95,51.508,-0.067,Independent,,Bakery & dessert,Tower Hamlets,4.23,3-6 km
+v0528f2f797,3.85,51.539,-0.124,Independent,,Cafe & coffee,Camden,3.52,3-6 km
+v0564192174,3.9,51.452,-0.302,Independent,,Cafe & coffee,Richmond upon Thames,13.58,10 km+
+v05865e4a04,4.2,51.479,-0.167,Independent,,Cafe & coffee,Wandsworth,4.17,3-6 km
+v058dd0bbab,3.725,51.501,-0.315,Independent,,Cafe & coffee,Ealing,13.03,10 km+
+v05cdc2280e,3.05,51.511,-0.374,Independent,,Cafe & coffee,Ealing,17.12,10 km+
+v05da86bd08,5.19,51.556,-0.167,Chain,Redemption Roasters,Cafe & coffee,Camden,6.04,6-10 km
+v05ebe8bb2a,3.7,51.653,-0.091,Independent,,Cafe & coffee,Enfield,16.36,10 km+
+v05f936d78f,4.7,51.471,-0.443,Chain,Caffè Nero,Cafe & coffee,Hillingdon,22.28,10 km+
+v06084b6c56,3.6,51.507,-0.249,Independent,,Cafe & coffee,Ealing,8.42,6-10 km
+v0639e36491,4.25,51.476,-0.146,Independent,,Cafe & coffee,Wandsworth,3.71,3-6 km
+v064ca67820,3.9,51.607,-0.376,Independent,,Cafe & coffee,Harrow,20.49,10 km+
+v06811c65e5,6.5,51.557,-0.282,Independent,,Bakery & dessert,Brent,12.05,10 km+
+v06986242d6,4.0,51.564,-0.103,Independent,,Cafe & coffee,Hackney,6.51,6-10 km
+v070511bf78,4.05,51.519,-0.137,Independent,,Cafe & coffee,Camden,1.44,0-3 km
+v072435aca1,3.8,51.556,-0.178,Chain,GAIL's Bakery,Bakery & dessert,Camden,6.42,6-10 km
+v07c831df0f,3.75,51.492,-0.119,Independent,,Cafe & coffee,Lambeth,1.82,0-3 km
+v080708c229,3.9,51.512,-0.138,Chain,Grind,Cafe & coffee,Westminster,0.87,0-3 km
+v0826570777,4.0,51.496,-0.135,Independent,,Cafe & coffee,Westminster,1.36,0-3 km
+v0831d3eca0,5.95,51.544,-0.006,Independent,,Bakery & dessert,Newham,9.39,6-10 km
+v088ecf5b95,3.5,51.523,-0.189,Independent,,Cafe & coffee,Westminster,4.59,3-6 km
+v08ac1bf200,3.0,51.52,0.003,Independent,,Cafe & coffee,Newham,9.2,6-10 km
+v08ad8a7eff,5.825,51.505,-0.085,Chain,Starbucks,Cafe & coffee,Southwark,2.99,0-3 km
+v08f7f05089,4.1,51.511,-0.125,Independent,,Cafe & coffee,Westminster,0.44,0-3 km
+v08f81d14e6,4.85,51.511,-0.126,Independent,,Bakery & dessert,Westminster,0.42,0-3 km
+v095ef32adc,3.8,51.502,-0.316,Independent,,Cafe & coffee,Ealing,13.09,10 km+
+v09aea656d3,3.5,51.52,-0.136,Chain,Blank Street Coffee,Cafe & coffee,Camden,1.51,0-3 km
+v09c90cb3a3,4.5,51.504,-0.095,Independent,,Cafe & coffee,Southwark,2.31,0-3 km
+v09d448b518,5.05,51.481,-0.009,Chain,Grind,Cafe & coffee,Greenwich,8.76,6-10 km
+v0a3b778173,4.2,51.505,-0.091,Chain,Costa Coffee,Cafe & coffee,Southwark,2.57,0-3 km
+v0a3cfe45e5,5.0,51.518,-0.155,Independent,,Cafe & coffee,Westminster,2.23,0-3 km
+v0a4421fe61,3.5,51.46,-0.034,Independent,,Bakery & dessert,Lewisham,8.38,6-10 km
+v0a543bfbb2,3.7,51.493,-0.247,Independent,,Bakery & dessert,Hounslow,8.44,6-10 km
+v0a670869b1,4.4,51.518,-0.106,Independent,,Cafe & coffee,City of London,1.92,0-3 km
+v0ab863d034,3.6,51.499,-0.198,Independent,,Cafe & coffee,Kensington and Chelsea,4.97,3-6 km
+v0baf7eab35,4.45,51.493,-0.149,Independent,,Bakery & dessert,Westminster,2.17,0-3 km
+v0bc401b9e4,3.6,51.492,-0.275,Independent,,Cafe & coffee,Hounslow,10.37,10 km+
+v0bd0b05997,4.0,51.4,-0.118,Independent,,Cafe & coffee,Croydon,11.94,10 km+
+v0be41c4bb8,4.8,51.518,-0.152,Independent,,Cafe & coffee,Westminster,2.05,0-3 km
+v0be8bbd44b,2.25,51.522,-0.047,Independent,,Cafe & coffee,Tower Hamlets,5.84,3-6 km
+v0bedc31017,4.3,51.47,-0.459,Chain,Caffè Nero,Cafe & coffee,Hillingdon,23.39,10 km+
+v0bf7ea5c46,4.0,51.529,-0.101,Independent,,Cafe & coffee,Islington,3.04,3-6 km
+v0c6b800652,4.0,51.558,-0.143,Independent,,Cafe & coffee,Camden,5.72,3-6 km
+v0cf17fe0b2,3.25,51.474,0.162,Independent,,Cafe & coffee,Bexley,20.48,10 km+
+v0d1b245be6,6.15,51.541,-0.023,Independent,,Cafe & coffee,Tower Hamlets,8.18,6-10 km
+v0d4aff9486,6.0,51.522,-0.072,Independent,,Cafe & coffee,Tower Hamlets,4.2,3-6 km
+v0d536874f0,3.95,51.503,-0.019,Chain,Ole & Steen,Bakery & dessert,Tower Hamlets,7.58,6-10 km
+v0d6e05574b,6.75,51.5,-0.162,Independent,,Cafe & coffee,Westminster,2.51,0-3 km
+v0dba00d2fd,4.0,51.53,-0.084,Independent,,Cafe & coffee,Hackney,3.94,3-6 km
+v0de5e38a32,3.2,51.509,-0.266,Independent,,Cafe & coffee,Ealing,9.61,6-10 km
+v0ded0c2d2d,5.300000000000001,51.524,-0.124,Independent,,Cafe & coffee,Camden,1.86,0-3 km
+v0e0a3e85d8,4.2,51.521,-0.051,Independent,,Cafe & coffee,Tower Hamlets,5.55,3-6 km
+v0e0baa541d,3.7,51.514,-0.116,Independent,,Cafe & coffee,Westminster,1.1,0-3 km
+v0e3c09d007,3.9,51.503,-0.019,Independent,,Cafe & coffee,Tower Hamlets,7.58,6-10 km
+v0e42aad05a,4.5,51.541,-0.205,Independent,,Bakery & dessert,Brent,6.53,6-10 km
+v0ec52c769e,3.75,51.45,-0.19,Independent,,Cafe & coffee,Wandsworth,7.7,6-10 km
+v0ed0ec0b1f,3.5,51.634,-0.094,Independent,,Cafe & coffee,Enfield,14.25,10 km+
+v0f10a6e779,3.95,51.552,-0.044,Independent,,Cafe & coffee,Hackney,7.64,6-10 km
+v0f1505615d,5.0,51.338,-0.115,Independent,,Cafe & coffee,Croydon,18.82,10 km+
+v0f3214fc24,3.9,51.513,-0.095,Independent,,Cafe & coffee,City of London,2.36,0-3 km
+v0f3590e4b3,3.85,51.678,-0.011,Independent,,Cafe & coffee,Enfield,20.6,10 km+
+v0f4e74020d,2.95,51.456,-0.076,Independent,,Bakery & dessert,Southwark,6.75,6-10 km
+v0f62350fa2,4.9,51.515,-0.127,Independent,,Cafe & coffee,Westminster,0.85,0-3 km
+v0fcbbd1811,3.2,51.527,-0.138,Independent,,Cafe & coffee,Camden,2.29,0-3 km
+v0fd2afec4f,3.5,51.54,-0.054,Independent,,Cafe & coffee,Hackney,6.28,6-10 km
+v0fd39bcce6,3.55,51.509,-0.196,Chain,Blank Street Coffee,Cafe & coffee,Kensington and Chelsea,4.74,3-6 km
+v0fd607807e,3.3,51.516,-0.175,Independent,,Cafe & coffee,Westminster,3.42,3-6 km
+v0fdfb815a3,4.375,51.577,-0.222,Independent,,Bakery & dessert,Barnet,10.13,10 km+
+v1004ca1646,4.15,51.415,-0.338,Chain,Colicci,Cafe & coffee,Richmond upon Thames,17.85,10 km+
+v1020d501b3,3.45,51.364,-0.299,Independent,,Cafe & coffee,Kingston upon Thames,19.87,10 km+
+v10274c4c92,4.2,51.65,-0.148,Independent,,Cafe & coffee,Enfield,15.89,10 km+
+v10984eba43,5.0,51.44,0.075,Independent,,Cafe & coffee,Greenwich,15.96,10 km+
+v10b55d9aa4,5.15,51.532,-0.094,Independent,,Cafe & coffee,Hackney,3.6,3-6 km
+v10d37906dc,2.5999999999999996,51.513,-0.057,Independent,,Cafe & coffee,Tower Hamlets,4.96,3-6 km
+v10d5f46b09,3.8,51.506,-0.016,Independent,,Cafe & coffee,Tower Hamlets,7.77,6-10 km
+v10d6e08dca,3.9,51.568,0.011,Independent,,Bakery & dessert,Waltham Forest,11.76,10 km+
+v10dcdd5c8f,4.5,51.578,0.208,Independent,,Cafe & coffee,Havering,24.62,10 km+
+v10ef25d7a0,4.25,51.358,-0.149,Independent,,Cafe & coffee,Sutton,16.65,10 km+
+v10f7764aa5,3.8,51.424,-0.172,Independent,,Cafe & coffee,Wandsworth,9.75,6-10 km
+v111b39c20d,3.4,51.525,-0.035,Independent,,Cafe & coffee,Tower Hamlets,6.74,6-10 km
+v1147303238,4.0,51.643,-0.164,Independent,,Cafe & coffee,Barnet,15.26,10 km+
+v1168ad5ec9,3.25,51.464,-0.166,Independent,,Cafe & coffee,Wandsworth,5.5,3-6 km
+v1192335b71,4.175000000000001,51.426,-0.218,Chain,dom:thehagenproject.com,Cafe & coffee,Merton,11.0,10 km+
+v11a7034d9a,4.2,51.499,-0.06,Independent,,Cafe & coffee,Southwark,4.8,3-6 km
+v11cd8073f9,5.0,51.543,-0.142,Independent,,Cafe & coffee,Camden,4.07,3-6 km
+v1201f08e10,3.85,51.433,-0.02,Independent,,Cafe & coffee,Lewisham,11.15,10 km+
+v124ece1baf,2.4,51.433,0.103,Independent,,Cafe & coffee,Bexley,18.04,10 km+
+v1263edc2ff,4.1,51.516,-0.084,Independent,,Cafe & coffee,City of London,3.19,3-6 km
+v1274d4b0f1,4.0,51.465,-0.264,Independent,,Cafe & coffee,Richmond upon Thames,10.57,10 km+
+v12780c1be7,4.25,51.612,-0.018,Independent,,Cafe & coffee,Waltham Forest,13.89,10 km+
+v12839ca640,3.05,51.578,-0.078,Independent,,Cafe & coffee,Haringey,8.57,6-10 km
+v128ea47b77,4.0,51.552,0.029,Independent,,Cafe & coffee,Newham,11.97,10 km+
+v12a14e6ce1,4.55,51.559,0.07,Independent,,Cafe & coffee,Redbridge,14.89,10 km+
+v12a4eecbe2,3.8,51.505,-0.092,Independent,,Bakery & dessert,Southwark,2.5,0-3 km
+v12b6a769b4,3.2,51.374,-0.116,Independent,,Cafe & coffee,Croydon,14.83,10 km+
+v130b586cf2,4.175000000000001,51.534,-0.171,Chain,dom:thehagenproject.com,Cafe & coffee,Westminster,4.21,3-6 km
+v13310d563d,3.3,51.565,0.188,Independent,,Cafe & coffee,Havering,22.86,10 km+
+v1337e362f3,3.3,51.54,-0.077,Independent,,Cafe & coffee,Hackney,5.06,3-6 km
+v133a9114e5,4.9,51.521,-0.11,Independent,,Cafe & coffee,Camden,1.95,0-3 km
+v134a8d6dfc,3.5999999999999996,51.501,-0.113,Independent,,Cafe & coffee,Lambeth,1.25,0-3 km
+v1397f29d60,3.95,51.415,-0.197,Independent,,Cafe & coffee,Merton,11.33,10 km+
+v13e6369622,3.8,51.45,-0.24,Independent,,Cafe & coffee,Wandsworth,10.07,10 km+
+v13f495a871,3.7,51.513,-0.307,Independent,,Cafe & coffee,Ealing,12.47,10 km+
+v13f8b2b7ac,4.5,51.53,0.146,Independent,,Cafe & coffee,Barking and Dagenham,19.19,10 km+
+v140031cf50,4.0,51.515,-0.068,Independent,,Cafe & coffee,Tower Hamlets,4.24,3-6 km
+v1409bb5128,3.85,51.529,-0.161,Independent,,Cafe & coffee,Westminster,3.33,3-6 km
+v1418043cb5,3.5,51.501,0.006,Independent,,Cafe & coffee,Greenwich,9.33,6-10 km
+v148f0aea4d,3.9,51.579,0.185,Chain,Mooboo,Bakery & dessert,Havering,23.15,10 km+
+v151bc62286,2.5,51.372,-0.132,Independent,,Cafe & coffee,Sutton,15.03,10 km+
+v152ad7a188,3.8,51.435,-0.159,Independent,,Cafe & coffee,Wandsworth,8.32,6-10 km
+v1562ec87ee,3.75,51.402,-0.304,Independent,,Cafe & coffee,Kingston upon Thames,16.94,10 km+
+v1575542724,4.5,51.488,-0.139,Independent,,Cafe & coffee,Westminster,2.29,0-3 km
+v158bd34fb8,3.85,51.42,-0.204,Independent,,Bakery & dessert,Merton,11.05,10 km+
+v15b0b1accd,3.6,51.471,0.131,Independent,,Bakery & dessert,Bexley,18.43,10 km+
+v15f6234fbe,4.6,51.516,-0.19,Independent,,Cafe & coffee,Westminster,4.43,3-6 km
+v166a5f6393,3.9,51.531,0.018,Independent,,Cafe & coffee,Newham,10.47,10 km+
+v1688d7380d,4.85,51.511,-0.126,Independent,,Cafe & coffee,Westminster,0.42,0-3 km
+v169a85fee1,6.4,51.544,-0.009,Independent,,Bakery & dessert,Newham,9.2,6-10 km
+v16a353e670,4.0,51.488,-0.15,Independent,,Cafe & coffee,Westminster,2.65,0-3 km
+v16b552ef4c,4.2,51.563,-0.118,Independent,,Cafe & coffee,Islington,6.21,6-10 km
+v1718d51b82,5.6,51.632,-0.095,Independent,,Cafe & coffee,Enfield,14.02,10 km+
+v173e55fca0,4.5,51.511,-0.135,Independent,,Cafe & coffee,Westminster,0.64,0-3 km
+v1782c49b1a,3.2,51.555,-0.115,Independent,,Cafe & coffee,Islington,5.36,3-6 km
+v17a38466e3,4.0,51.498,-0.144,Independent,,Cafe & coffee,Westminster,1.54,0-3 km
+v17c17b6ac2,3.9,51.514,-0.321,Independent,,Cafe & coffee,Ealing,13.45,10 km+
+v1808895a3d,3.75,51.587,-0.088,Independent,,Cafe & coffee,Haringey,9.26,6-10 km
+v181529bbcb,3.0,51.556,0.12,Independent,,Cafe & coffee,Barking and Dagenham,18.05,10 km+
+v1816fc8710,4.2,51.517,-0.142,Chain,dom:kissthehippo.com,Cafe & coffee,Westminster,1.45,0-3 km
+v182556fa8c,3.25,51.475,0.034,Independent,,Cafe & coffee,Greenwich,11.81,10 km+
+v18263f5a45,4.12,51.496,-0.209,Independent,,Cafe & coffee,Hammersmith and Fulham,5.78,3-6 km
+v184f64c40e,4.0,51.57,-0.088,Independent,,Cafe & coffee,Hackney,7.48,6-10 km
+v189cef6e41,3.6900000000000004,51.507,-0.222,Chain,Krispy Kreme,Bakery & dessert,Hammersmith and Fulham,6.55,6-10 km
+v18c1fb4535,3.7,51.417,-0.306,Independent,,Cafe & coffee,Kingston upon Thames,15.94,10 km+
+v190ae482fb,4.2,51.503,-0.244,Independent,,Bakery & dessert,Hammersmith and Fulham,8.09,6-10 km
+v1952b3f10e,3.9,51.513,-0.302,Independent,,Cafe & coffee,Ealing,12.12,10 km+
+v196aa0024a,4.0,51.448,-0.329,Independent,,Cafe & coffee,Richmond upon Thames,15.46,10 km+
+v19775b63b2,2.95,51.378,0.017,Independent,,Cafe & coffee,Bromley,17.54,10 km+
+v197792c57b,3.0,51.493,-0.257,Independent,,Cafe & coffee,Hounslow,9.12,6-10 km
+v1988bb1892,3.3,51.597,-0.194,Independent,,Cafe & coffee,Barnet,10.96,10 km+
+v198936efc9,4.95,51.576,-0.014,Independent,,Bakery & dessert,Waltham Forest,10.98,10 km+
+v198eb22d5e,4.5,51.496,-0.142,Independent,,Bakery & dessert,Westminster,1.6,0-3 km
+v19d3661a08,3.5,51.458,-0.305,Independent,,Cafe & coffee,Richmond upon Thames,13.48,10 km+
+v19ebb9ce97,3.75,51.515,-0.174,Independent,,Cafe & coffee,Westminster,3.32,3-6 km
+v19fbcb680c,5.5,51.518,-0.152,Independent,,Bakery & dessert,Westminster,2.05,0-3 km
+v19fd4e5934,3.5,51.524,-0.077,Chain,Blank Street Coffee,Cafe & coffee,Hackney,3.98,3-6 km
+v1a152293f0,3.7,51.496,-0.144,Independent,,Bakery & dessert,Westminster,1.69,0-3 km
+v1a17fb0d64,4.5,51.462,-0.303,Chain,Jamaica Blue,Cafe & coffee,Richmond upon Thames,13.18,10 km+
+v1a22efdbc5,6.5,51.579,-0.198,Independent,,Cafe & coffee,Barnet,9.33,6-10 km
+v1a3aad9406,3.4,51.512,-0.183,Independent,,Cafe & coffee,Westminster,3.87,3-6 km
+v1a3d3118b1,2.0,51.534,-0.109,Independent,,Cafe & coffee,Islington,3.23,3-6 km
+v1a40cd1d8b,3.0,51.542,-0.146,Independent,,Cafe & coffee,Camden,4.04,3-6 km
+v1a57255d73,2.8,51.567,-0.09,Independent,,Cafe & coffee,Hackney,7.12,6-10 km
+v1a87cc2d3f,4.3,51.503,-0.116,Chain,GAIL's Bakery,Bakery & dessert,Lambeth,0.95,0-3 km
+v1aeb83b50e,4.1,51.509,-0.223,Independent,,Cafe & coffee,Hammersmith and Fulham,6.62,6-10 km
+v1af5efd5fc,4.5,51.516,-0.128,Chain,Caffè Nero,Cafe & coffee,Westminster,0.95,0-3 km
+v1b189d360a,3.7,51.525,-0.082,Independent,,Cafe & coffee,Hackney,3.73,3-6 km
+v1b555f1167,3.2,51.426,-0.131,Independent,,Cafe & coffee,Lambeth,9.04,6-10 km
+v1bc5acfe58,3.8,51.493,-0.267,Independent,,Cafe & coffee,Hounslow,9.81,6-10 km
+v1bcee2c131,2.5,51.526,-0.208,Independent,,Bakery & dessert,Kensington and Chelsea,5.94,3-6 km
+v1c13de4086,4.45,51.511,-0.117,Chain,WatchHouse,Cafe & coffee,Westminster,0.85,0-3 km
+v1c59320f1c,2.8,51.403,-0.192,Independent,,Cafe & coffee,Merton,12.42,10 km+
+v1c6a7d1986,3.6,51.575,-0.012,Independent,,Bakery & dessert,Waltham Forest,11.0,10 km+
+v1c7d3a776a,4.4,51.514,-0.145,Chain,WatchHouse,Cafe & coffee,Westminster,1.4,0-3 km
+v1c8eb78a8c,4.4,51.494,-0.178,Independent,,Cafe & coffee,Kensington and Chelsea,3.79,3-6 km
+v1cb4d9a846,4.0,51.508,-0.127,Independent,,Cafe & coffee,Westminster,0.09,0-3 km
+v1cdd759991,4.05,51.546,-0.008,Independent,,Cafe & coffee,Newham,9.36,6-10 km
+v1cf1e28c42,3.95,51.517,-0.125,Independent,,Cafe & coffee,Camden,1.08,0-3 km
+v1cf47689e7,4.0,51.528,-0.216,Independent,,Cafe & coffee,Westminster,6.54,6-10 km
+v1d0221c1e9,4.0,51.535,-0.22,Independent,,Cafe & coffee,Brent,7.1,6-10 km
+v1d0e0a3cd2,4.35,51.461,-0.167,Independent,,Cafe & coffee,Wandsworth,5.83,3-6 km
+v1d1402581c,3.2,51.505,-0.226,Independent,,Cafe & coffee,Hammersmith and Fulham,6.83,6-10 km
+v1d3b198e46,4.1,51.514,-0.145,Chain,dom:thehagenproject.com,Cafe & coffee,Westminster,1.4,0-3 km
+v1d5dfd2ef1,2.7,51.535,-0.077,Independent,,Cafe & coffee,Hackney,4.67,3-6 km
+v1d69483da3,2.8,51.379,-0.155,Independent,,Cafe & coffee,Sutton,14.38,10 km+
+v1dbe798188,3.4,51.493,-0.159,Independent,,Bakery & dessert,Kensington and Chelsea,2.69,0-3 km
+v1df44d923d,4.25,51.502,-0.163,Independent,,Cafe & coffee,Westminster,2.52,0-3 km
+v1e09252e05,3.3,51.485,-0.183,Independent,,Bakery & dessert,Kensington and Chelsea,4.57,3-6 km
+v1e28ba543b,3.75,51.556,-0.075,Independent,,Cafe & coffee,Hackney,6.52,6-10 km
+v1eadb7bf5c,3.6,51.489,-0.164,Chain,Blank Street Coffee,Cafe & coffee,Kensington and Chelsea,3.24,3-6 km
+v1eb921abcb,3.9,51.512,-0.128,Independent,,Bakery & dessert,Westminster,0.51,0-3 km
+v1ee32960cf,4.2,51.513,-0.125,Independent,,Cafe & coffee,Westminster,0.65,0-3 km
+v1ee52b5df5,6.5,51.514,-0.127,Independent,,Cafe & coffee,Westminster,0.73,0-3 km
+v1ef091506e,4.5,51.546,-0.074,Independent,,Cafe & coffee,Hackney,5.69,3-6 km
+v1efe8aff88,4.0,51.491,0.121,Independent,,Cafe & coffee,Greenwich,17.39,10 km+
+v1f0fa0016c,4.2,51.512,-0.135,Independent,,Cafe & coffee,Westminster,0.71,0-3 km
+v1f0fb67800,2.5,51.449,-0.199,Independent,,Cafe & coffee,Wandsworth,8.16,6-10 km
+v1f42b2fb76,4.0,51.512,-0.129,Independent,,Bakery & dessert,Westminster,0.52,0-3 km
+v1f44da8d3a,4.1,51.477,-0.147,Independent,,Cafe & coffee,Wandsworth,3.63,3-6 km
+v1f70f74c31,6.0,51.482,-0.01,Chain,Starbucks,Cafe & coffee,Greenwich,8.66,6-10 km
+v1fdfd3e2f1,4.8,51.514,-0.135,Independent,,Cafe & coffee,Westminster,0.89,0-3 km
+v2008342798,4.3,51.509,-0.198,Independent,,Bakery & dessert,Kensington and Chelsea,4.88,3-6 km
+v2027586c39,3.65,51.499,-0.3,Independent,,Cafe & coffee,Hounslow,12.0,10 km+
+v2065441911,4.95,51.507,-0.104,Independent,,Bakery & dessert,Southwark,1.65,0-3 km
+v20782c3ad8,4.5,51.443,-0.189,Independent,,Cafe & coffee,Wandsworth,8.32,6-10 km
+v209c12449c,3.8,51.549,-0.077,Independent,,Cafe & coffee,Hackney,5.81,3-6 km
+v20befa843a,4.0,51.5,-0.013,Independent,,Bakery & dessert,Tower Hamlets,8.02,6-10 km
+v20d218317b,6.2,51.477,-0.286,Independent,,Cafe & coffee,Richmond upon Thames,11.5,10 km+
+v2107f7d9bc,3.75,51.514,-0.099,Chain,Paul,Bakery & dessert,City of London,2.13,0-3 km
+v217c3fbc69,4.25,51.558,-0.281,Independent,,Bakery & dessert,Brent,12.04,10 km+
+v21886a23c3,4.550000000000001,51.499,-0.138,Independent,,Cafe & coffee,Westminster,1.17,0-3 km
+v2196a5b4c7,3.6,51.506,-0.39,Independent,,Cafe & coffee,Ealing,18.22,10 km+
+v21979e844e,2.5,51.317,-0.135,Independent,,Cafe & coffee,Croydon,21.14,10 km+
+v21a2dc2d46,3.99,51.587,-0.23,Independent,,Bakery & dessert,Barnet,11.34,10 km+
+v21f35886a7,4.2,51.51,-0.194,Independent,,Cafe & coffee,Kensington and Chelsea,4.61,3-6 km
+v22007d0740,3.975,51.507,-0.092,Chain,dom:thehagenproject.com,Cafe & coffee,Southwark,2.49,0-3 km
+v221047c6a6,3.4,51.492,-0.119,Independent,,Cafe & coffee,Lambeth,1.82,0-3 km
+v2236df56dd,3.2,51.536,-0.062,Independent,,Cafe & coffee,Hackney,5.57,3-6 km
+v223d3e9676,2.0,51.534,0.054,Independent,,Cafe & coffee,Newham,12.98,10 km+
+v22811acd1b,3.995,51.501,-0.12,Independent,,Cafe & coffee,Lambeth,0.89,0-3 km
+v22a8d9984e,4.25,51.518,-0.154,Independent,,Cafe & coffee,Westminster,2.17,0-3 km
+v22ed755dbf,3.625,51.511,-0.057,Independent,,Cafe & coffee,Tower Hamlets,4.94,3-6 km
+v23007bafbb,2.8,51.469,-0.027,Independent,,Cafe & coffee,Lewisham,8.2,6-10 km
+v2322a09da3,3.6,51.49,-0.303,Independent,,Cafe & coffee,Hounslow,12.33,10 km+
+v232d64ba4b,7.25,51.483,-0.125,Independent,,Bakery & dessert,Lambeth,2.72,0-3 km
+v2368735411,3.95,51.551,-0.084,Independent,,Bakery & dessert,Islington,5.72,3-6 km
+v23944cbdc2,3.0,51.424,-0.142,Independent,,Cafe & coffee,Wandsworth,9.31,6-10 km
+v23aefec839,5.45,51.51,-0.141,Independent,,Cafe & coffee,Westminster,0.96,0-3 km
+v23b9de071b,3.9,51.464,-0.114,Independent,,Cafe & coffee,Lambeth,4.91,3-6 km
+v23bce3d278,3.9499999999999997,51.475,-0.239,Independent,,Cafe & coffee,Richmond upon Thames,8.52,6-10 km
+v23d1cc1c2b,2.6,51.425,-0.005,Independent,,Cafe & coffee,Lewisham,12.51,10 km+
+v23d6c05c10,3.1,51.493,-0.176,Independent,,Cafe & coffee,Kensington and Chelsea,3.71,3-6 km
+v23fd1dac36,3.9499999999999997,51.525,-0.071,Independent,,Cafe & coffee,Tower Hamlets,4.4,3-6 km
+v249484dc33,3.5,51.537,-0.141,Independent,,Cafe & coffee,Camden,3.41,3-6 km
+v24c09a12a0,4.975,51.479,-0.027,Independent,,Cafe & coffee,Lewisham,7.68,6-10 km
+v24d7b4f876,3.5,51.522,-0.093,Independent,,Cafe & coffee,Islington,2.91,0-3 km
+v24e130941d,4.0,51.506,-0.102,Chain,Birds,Cafe & coffee,Southwark,1.8,0-3 km
+v251cb07914,4.5,51.519,-0.155,Independent,,Cafe & coffee,Westminster,2.29,0-3 km
+v2532219c21,5.1,51.509,-0.196,Chain,Caffè Nero,Cafe & coffee,Kensington and Chelsea,4.74,3-6 km
+v2539345c49,3.5999999999999996,51.474,-0.092,Independent,,Bakery & dessert,Southwark,4.46,3-6 km
+v2549b646bb,3.9,51.507,-0.147,Chain,Blank Street Coffee,Cafe & coffee,Westminster,1.34,0-3 km
+v256cbf8a72,4.1,51.406,0.016,Independent,,Cafe & coffee,Bromley,15.05,10 km+
+v257250e70c,4.0,51.502,-0.243,Independent,,Cafe & coffee,Hammersmith and Fulham,8.03,6-10 km
+v257a45a26f,3.75,51.491,-0.161,Independent,,Cafe & coffee,Kensington and Chelsea,2.94,0-3 km
+v25b7a03d04,5.25,51.419,-0.064,Independent,,Cafe & coffee,Bromley,10.77,10 km+
+v25bad54d87,3.9,51.487,-0.16,Independent,,Cafe & coffee,Kensington and Chelsea,3.18,3-6 km
+v25c4eeb2fa,5.95,51.375,-0.095,Chain,dom:heavenlydesserts.co.uk,Bakery & dessert,Croydon,14.87,10 km+
+v25c6b10f48,4.0,51.513,-0.138,Independent,,Cafe & coffee,Westminster,0.94,0-3 km
+v25e4b01214,3.25,51.372,-0.167,Independent,,Cafe & coffee,Sutton,15.27,10 km+
+v25f4de31bd,2.5,51.533,-0.111,Independent,,Cafe & coffee,Islington,3.07,3-6 km
+v25f7ccb311,3.9,51.515,-0.135,Chain,Starbucks,Cafe & coffee,Westminster,0.98,0-3 km
+v25fa999237,4.5,51.518,-0.119,Independent,,Cafe & coffee,Camden,1.33,0-3 km
+v265913e6bc,2.625,51.518,-0.04,Independent,,Cafe & coffee,Tower Hamlets,6.21,6-10 km
+v2662f96261,4.0,51.56,-0.28,Independent,,Cafe & coffee,Brent,12.08,10 km+
+v27417741ba,3.7,51.534,-0.333,Independent,,Cafe & coffee,Ealing,14.56,10 km+
+v27443c635f,4.0,51.525,-0.102,Independent,,Cafe & coffee,Islington,2.65,0-3 km
+v274890ec40,5.45,51.504,-0.025,Independent,,Cafe & coffee,Tower Hamlets,7.15,6-10 km
+v274c14f61d,3.6,51.55,-0.064,Independent,,Cafe & coffee,Hackney,6.48,6-10 km
+v27d3216491,2.9,51.506,-0.052,Independent,,Cafe & coffee,Tower Hamlets,5.27,3-6 km
+v27daba37a1,4.25,51.547,-0.297,Independent,,Bakery & dessert,Brent,12.55,10 km+
+v27e6fcc167,4.0,51.462,-0.221,Independent,,Cafe & coffee,Wandsworth,8.21,6-10 km
+v28091befd6,3.5,51.567,-0.122,Independent,,Cafe & coffee,Islington,6.63,6-10 km
+v286fd19e17,3.7,51.498,-0.049,Independent,,Cafe & coffee,Southwark,5.58,3-6 km
+v289d3d4ce4,3.9,51.512,-0.138,Independent,,Bakery & dessert,Westminster,0.87,0-3 km
+v28b60138a6,3.5,51.543,-0.142,Independent,,Bakery & dessert,Camden,4.07,3-6 km
+v28c27238d9,3.8,51.526,-0.207,Independent,,Cafe & coffee,Kensington and Chelsea,5.88,3-6 km
+v28c5612ea5,4.4,51.491,-0.224,Independent,,Cafe & coffee,Hammersmith and Fulham,6.93,6-10 km
+v28ef15467d,4.0,51.515,-0.193,Independent,,Bakery & dessert,Westminster,4.61,3-6 km
+v290c637e27,4.2,51.532,-0.035,Independent,,Cafe & coffee,Tower Hamlets,7.0,6-10 km
+v290e2a1f37,4.1,51.496,-0.131,Independent,,Cafe & coffee,Westminster,1.28,0-3 km
+v2924544fa5,4.5,51.525,-0.093,Independent,,Cafe & coffee,Islington,3.11,3-6 km
+v298722dbed,3.7,51.584,-0.023,Independent,,Cafe & coffee,Waltham Forest,11.2,10 km+
+v29a3910315,4.15,51.376,-0.095,Independent,,Cafe & coffee,Croydon,14.76,10 km+
+v2a26ded7a1,4.0,51.477,-0.202,Independent,,Cafe & coffee,Hammersmith and Fulham,6.16,6-10 km
+v2a370226ae,3.5,51.505,-0.02,Chain,Blank Street Coffee,Cafe & coffee,Tower Hamlets,7.5,6-10 km
+v2a8dfce176,3.7,51.559,-0.12,Independent,,Cafe & coffee,Islington,5.75,3-6 km
+v2a9aedb7ed,4.175000000000001,51.491,-0.152,Chain,dom:thehagenproject.com,Cafe & coffee,Westminster,2.48,0-3 km
+v2aa4ddf022,4.65,51.504,-0.132,Independent,,Cafe & coffee,Westminster,0.48,0-3 km
+v2aeffbb572,3.95,51.399,-0.076,Independent,,Cafe & coffee,Croydon,12.56,10 km+
+v2afc5df315,4.8,51.513,-0.135,Independent,,Bakery & dessert,Westminster,0.8,0-3 km
+v2afe44db41,3.9,51.517,0.081,Independent,,Bakery & dessert,Newham,14.55,10 km+
+v2b05dc971f,3.5,51.517,-0.143,Chain,Blank Street Coffee,Cafe & coffee,Westminster,1.5,0-3 km
+v2b09a772cc,3.8,51.504,-0.019,Chain,Notes,Cafe & coffee,Tower Hamlets,7.57,6-10 km
+v2b294cc1c3,2.75,51.607,-0.068,Independent,,Cafe & coffee,Haringey,11.81,10 km+
+v2b71018332,3.7,51.626,-0.088,Independent,,Cafe & coffee,Enfield,13.45,10 km+
+v2ba98966cc,5.3,51.497,-0.135,Independent,,Bakery & dessert,Westminster,1.26,0-3 km
+v2bf68ee487,4.4,51.381,0.104,Independent,,Cafe & coffee,Bromley,21.36,10 km+
+v2bfa804dcb,2.3,51.539,-0.098,Independent,,Bakery & dessert,Islington,4.07,3-6 km
+v2c2da5dc91,3.25,51.406,0.033,Independent,,Cafe & coffee,Bromley,15.86,10 km+
+v2c308c6fda,3.5,51.597,-0.11,Independent,,Cafe & coffee,Haringey,10.02,10 km+
+v2c38df41de,3.2,51.51,-0.287,Independent,,Cafe & coffee,Ealing,11.07,10 km+
+v2c5af684f8,3.75,51.612,-0.076,Independent,,Cafe & coffee,Enfield,12.16,10 km+
+v2c71c1b003,3.05,51.611,-0.018,Independent,,Cafe & coffee,Waltham Forest,13.8,10 km+
+v2c9e724467,3.8,51.471,-0.093,Independent,,Cafe & coffee,Southwark,4.71,3-6 km
+v2cc0a59675,4.0,51.514,-0.127,Independent,,Cafe & coffee,Westminster,0.73,0-3 km
+v2cd1ebd8b5,3.0,51.468,-0.22,Independent,,Cafe & coffee,Wandsworth,7.76,6-10 km
+v2cd6acd72c,3.0,51.608,-0.001,Independent,,Cafe & coffee,Waltham Forest,14.23,10 km+
+v2ce697e1c8,2.7,51.569,-0.111,Independent,,Cafe & coffee,Haringey,6.94,6-10 km
+v2cfbb3043c,3.9,51.515,-0.119,Independent,,Cafe & coffee,Westminster,1.04,0-3 km
+v2d030f21e6,4.5,51.519,-0.153,Independent,,Cafe & coffee,Westminster,2.17,0-3 km
+v2d0bc2750d,5.5,51.494,-0.256,Independent,,Cafe & coffee,Hounslow,9.03,6-10 km
+v2d71d3fca8,4.0,51.5,-0.076,Chain,WatchHouse,Cafe & coffee,Southwark,3.69,3-6 km
+v2d7ed67c99,4.5,51.513,-0.1,Independent,,Cafe & coffee,City of London,2.03,0-3 km
+v2d8d1e62f1,4.95,51.535,-0.104,Independent,,Cafe & coffee,Islington,3.48,3-6 km
+v2db89d47b5,3.5,51.522,-0.047,Independent,,Bakery & dessert,Tower Hamlets,5.84,3-6 km
+v2dc24277cc,4.175000000000001,51.504,-0.02,Independent,,Cafe & coffee,Tower Hamlets,7.5,6-10 km
+v2dd8e96d47,6.5,51.522,-0.158,Chain,dom:heavenlydesserts.co.uk,Bakery & dessert,Westminster,2.65,0-3 km
+v2e6a654bd5,6.5,51.518,-0.143,Independent,,Cafe & coffee,Westminster,1.58,0-3 km
+v2e87d03a62,3.8,51.52,-0.118,Independent,,Cafe & coffee,Camden,1.56,0-3 km
+v2eecb02cf9,4.225,51.556,-0.139,Independent,,Cafe & coffee,Camden,5.45,3-6 km
+v2ef1d9d10c,3.5,51.505,-0.091,Independent,,Cafe & coffee,Southwark,2.57,0-3 km
+v2f255680d2,3.4000000000000004,51.526,-0.071,Independent,,Cafe & coffee,Tower Hamlets,4.45,3-6 km
+v2f57af353b,4.0,51.513,-0.139,Independent,,Bakery & dessert,Westminster,1.0,0-3 km
+v2f5deb5e6c,4.25,51.538,-0.145,Independent,,Cafe & coffee,Camden,3.6,3-6 km
+v2f85d933a4,3.5,51.614,-0.239,Independent,,Cafe & coffee,Barnet,14.13,10 km+
+v2f8e34a9fa,4.5,51.524,-0.088,Independent,,Cafe & coffee,Islington,3.32,3-6 km
+v2fcb1e4486,3.7,51.511,-0.083,Independent,,Cafe & coffee,City of London,3.14,3-6 km
+v2ff40e8337,3.65,51.597,-0.198,Independent,,Cafe & coffee,Barnet,11.08,10 km+
+v3013591298,4.75,51.516,-0.176,Independent,,Cafe & coffee,Westminster,3.48,3-6 km
+v303bd98b48,3.8,51.466,-0.066,Independent,,Cafe & coffee,Southwark,6.29,6-10 km
+v303bdac83c,2.9,51.557,-0.083,Independent,,Bakery & dessert,Hackney,6.33,6-10 km
+v305223c750,3.2,51.546,-0.151,Independent,,Cafe & coffee,Camden,4.58,3-6 km
+v30574e17fb,4.95,51.516,0.01,Independent,,Cafe & coffee,Newham,9.62,6-10 km
+v3091ab3264,3.49,51.535,0.052,Independent,,Cafe & coffee,Newham,12.87,10 km+
+v30e69694ad,3.95,51.534,-0.125,Independent,,Cafe & coffee,Camden,2.96,0-3 km
+v30eb5549c3,4.3,51.497,-0.237,Independent,,Cafe & coffee,Hammersmith and Fulham,7.68,6-10 km
+v30f7c02aea,3.8,51.468,-0.067,Independent,,Cafe & coffee,Southwark,6.08,6-10 km
+v310462e8e9,4.35,51.488,-0.097,Independent,,Cafe & coffee,Southwark,3.04,3-6 km
+v3158b0786b,4.1,51.481,-0.01,Independent,,Cafe & coffee,Greenwich,8.7,6-10 km
+v318c7e1cc1,3.5,51.453,-0.102,Independent,,Bakery & dessert,Lambeth,6.3,6-10 km
+v31caa95937,3.0,51.561,-0.113,Independent,,Cafe & coffee,Islington,6.04,6-10 km
+v31e3d06846,2.7750000000000004,51.399,-0.096,Independent,,Cafe & coffee,Croydon,12.23,10 km+
+v31e824b783,3.9,51.512,-0.189,Independent,,Cafe & coffee,Westminster,4.28,3-6 km
+v31eb795fc1,3.25,51.509,-0.335,Independent,,Cafe & coffee,Ealing,14.4,10 km+
+v31f4d961e1,4.8,51.506,-0.419,Independent,,Bakery & dessert,Hillingdon,20.24,10 km+
+v32a2719035,4.15,51.548,-0.057,Independent,,Cafe & coffee,Hackney,6.67,6-10 km
+v32a95eae1c,3.65,51.417,-0.178,Chain,Costa Coffee,Cafe & coffee,Merton,10.62,10 km+
+v32cab31e50,3.875,51.618,-0.311,Independent,,Cafe & coffee,Harrow,17.69,10 km+
+v32f95d81fc,3.4,51.495,-0.047,Independent,,Cafe & coffee,Southwark,5.78,3-6 km
+v33329b44ce,3.3,51.621,-0.217,Independent,,Cafe & coffee,Barnet,14.05,10 km+
+v3336802c2e,3.3,51.576,-0.224,Independent,,Bakery & dessert,Barnet,10.13,10 km+
+v3342546a26,2.0,51.516,-0.064,Independent,,Cafe & coffee,Tower Hamlets,4.54,3-6 km
+v337f7e74a8,5.2,51.539,-0.143,Independent,,Bakery & dessert,Camden,3.66,3-6 km
+v33a8994c71,4.0,51.51,-0.136,Independent,,Cafe & coffee,Westminster,0.64,0-3 km
+v33fab1f6aa,2.0,51.365,-0.16,Independent,,Cafe & coffee,Sutton,15.96,10 km+
+v34592fa185,3.5,51.604,-0.34,Independent,,Cafe & coffee,Harrow,18.23,10 km+
+v3470fa651e,4.300000000000001,51.404,0.015,Independent,,Cafe & coffee,Bromley,15.17,10 km+
+v3476521393,3.9,51.51,-0.123,Chain,Blank Street Coffee,Cafe & coffee,Westminster,0.44,0-3 km
+v347f1600bc,3.45,51.545,-0.076,Chain,Creams,Bakery & dessert,Hackney,5.51,3-6 km
+v3495bb4a07,3.875,51.519,-0.08,Chain,Nero Express (Caffè Nero),Cafe & coffee,City of London,3.56,3-6 km
+v34a2cd3d2e,2.8,51.434,-0.104,Independent,,Cafe & coffee,Lambeth,8.31,6-10 km
+v34a3947896,3.5,51.526,-0.109,Independent,,Cafe & coffee,Islington,2.44,0-3 km
+v34be1a3087,4.5,51.473,-0.249,Independent,,Cafe & coffee,Richmond upon Thames,9.25,6-10 km
+v34f1a29b21,4.2,51.514,-0.101,Independent,,Cafe & coffee,City of London,2.0,0-3 km
+v350b5ea57a,4.45,51.585,-0.279,Independent,,Bakery & dessert,Brent,13.59,10 km+
+v3519197a69,4.15,51.509,-0.197,Chain,Ole & Steen,Bakery & dessert,Kensington and Chelsea,4.81,3-6 km
+v354aa4f1cc,3.75,51.49,-0.317,Independent,,Cafe & coffee,Hounslow,13.29,10 km+
+v354c1dda81,3.6,51.573,-0.199,Independent,,Cafe & coffee,Barnet,8.8,6-10 km
+v3569e53509,3.95,51.544,-0.154,Independent,,Cafe & coffee,Camden,4.45,3-6 km
+v356f851a16,3.9,51.529,-0.127,Independent,,Cafe & coffee,Camden,2.4,0-3 km
+v35750853fd,4.85,51.524,-0.14,Independent,,Cafe & coffee,Camden,2.03,0-3 km
+v35769a3d55,2.4,51.62,-0.143,Independent,,Cafe & coffee,Barnet,12.54,10 km+
+v357d4c33fa,2.5,51.493,-0.15,Independent,,Bakery & dessert,Westminster,2.22,0-3 km
+v35bd7c20ba,4.0,51.517,-0.091,Independent,,Cafe & coffee,City of London,2.77,0-3 km
+v35d873a1af,3.525,51.528,-0.071,Independent,,Cafe & coffee,Tower Hamlets,4.56,3-6 km
+v35f921914e,3.6,51.39,0.051,Independent,,Cafe & coffee,Bromley,18.01,10 km+
+v3606b57480,6.0,51.495,-0.187,Independent,,Cafe & coffee,Kensington and Chelsea,4.34,3-6 km
+v3634c4663a,3.7,51.578,-0.123,Independent,,Cafe & coffee,Haringey,7.84,6-10 km
+v36373ca661,3.875,51.514,-0.126,Independent,,Bakery & dessert,Westminster,0.74,0-3 km
+v3658c43b2c,3.4,51.494,-0.176,Independent,,Bakery & dessert,Kensington and Chelsea,3.67,3-6 km
+v3689c35ed4,4.7,51.402,-0.305,Chain,Mooboo,Bakery & dessert,Kingston upon Thames,16.99,10 km+
+v36f29d9fe2,3.625,51.503,-0.192,Independent,,Bakery & dessert,Kensington and Chelsea,4.49,3-6 km
+v36f4c0afaf,3.8,51.504,-0.458,Independent,,Cafe & coffee,Hillingdon,22.95,10 km+
+v36f5434639,3.8,51.549,-0.108,Independent,,Bakery & dessert,Islington,4.82,3-6 km
+v3720c2161a,3.5,51.479,-0.2,Independent,,Cafe & coffee,Hammersmith and Fulham,5.93,3-6 km
+v37422acba7,4.1,51.471,-0.093,Independent,,Cafe & coffee,Southwark,4.71,3-6 km
+v3754e89bda,5.5,51.515,-0.15,Independent,,Cafe & coffee,Westminster,1.76,0-3 km
+v3756bee5e0,3.6999999999999997,51.52,-0.135,Independent,,Cafe & coffee,Camden,1.49,0-3 km
+v3769066c5c,3.2,51.409,-0.304,Independent,,Cafe & coffee,Kingston upon Thames,16.41,10 km+
+v3771fcc482,3.995,51.363,-0.168,Independent,,Cafe & coffee,Sutton,16.27,10 km+
+v3779c99d63,4.0,51.368,-0.306,Independent,,Cafe & coffee,Kingston upon Thames,19.82,10 km+
+v377c859fc5,4.0,51.525,-0.102,Independent,,Cafe & coffee,Islington,2.65,0-3 km
+v382f3eb87f,3.05,51.532,-0.125,Chain,Greggs,Bakery & dessert,Camden,2.74,0-3 km
+v383bc8d58b,3.55,51.487,-0.281,Independent,,Cafe & coffee,Hounslow,10.89,10 km+
+v38413d31a2,4.4,51.487,-0.227,Independent,,Bakery & dessert,Hammersmith and Fulham,7.26,6-10 km
+v3846a91f56,4.0,51.442,0.15,Independent,,Bakery & dessert,Bexley,20.63,10 km+
+v386751f3fa,4.4,51.438,-0.054,Independent,,Cafe & coffee,Lewisham,9.25,6-10 km
+v38752c072a,4.0,51.488,-0.112,Independent,,Cafe & coffee,Lambeth,2.42,0-3 km
+v38b28a87a0,4.045,51.549,-0.076,Independent,,Bakery & dessert,Hackney,5.86,3-6 km
+v38cb51cd4e,4.6,51.46,-0.306,Independent,,Cafe & coffee,Richmond upon Thames,13.46,10 km+
+v3912491d0b,4.0,51.427,-0.173,Chain,M&S Café,Cafe & coffee,Wandsworth,9.46,6-10 km
+v391dda4f31,2.0,51.44,-0.052,Independent,,Cafe & coffee,Lewisham,9.15,6-10 km
+v3965fd6bd3,3.95,51.465,-0.011,Independent,,Cafe & coffee,Lewisham,9.38,6-10 km
+v3a0d7c0934,3.7,51.565,-0.108,Independent,,Bakery & dessert,Islington,6.54,6-10 km
+v3a1e8983fc,4.7,51.559,-0.281,Chain,Mooboo,Bakery & dessert,Brent,12.09,10 km+
+v3a56b07e4a,2.5,51.376,0.099,Independent,,Cafe & coffee,Bromley,21.48,10 km+
+v3a5bbc7280,3.0,51.536,-0.394,Independent,,Cafe & coffee,Ealing,18.77,10 km+
+v3a64b75528,4.0,51.521,-0.153,Independent,,Cafe & coffee,Westminster,2.31,0-3 km
+v3a6ff074e6,3.8,51.604,0.095,Independent,,Cafe & coffee,Redbridge,18.83,10 km+
+v3b3b7bd5cb,3.56,51.5,-0.176,Independent,,Cafe & coffee,Westminster,3.45,3-6 km
+v3b436bd042,3.825,51.547,-0.012,Independent,,Bakery & dessert,Newham,9.17,6-10 km
+v3b7789801a,3.9,51.46,-0.307,Independent,,Cafe & coffee,Richmond upon Thames,13.52,10 km+
+v3bc14f492a,3.4,51.419,-0.177,Independent,,Cafe & coffee,Merton,10.39,10 km+
+v3bcf67c4da,3.65,51.426,-0.337,Independent,,Cafe & coffee,Richmond upon Thames,17.12,10 km+
+v3bda334050,4.75,51.514,-0.131,Independent,,Bakery & dessert,Westminster,0.77,0-3 km
+v3bf21d3e9d,3.75,51.557,-0.139,Independent,,Cafe & coffee,Camden,5.56,3-6 km
+v3c4440cf12,4.25,51.565,-0.131,Independent,,Cafe & coffee,Islington,6.4,6-10 km
+v3d3391e33a,4.5,51.559,-0.067,Independent,,Cafe & coffee,Hackney,7.12,6-10 km
+v3d643f107e,5.4,51.511,-0.198,Independent,,Cafe & coffee,Kensington and Chelsea,4.9,3-6 km
+v3d8d862563,4.0,51.493,-0.224,Independent,,Cafe & coffee,Hammersmith and Fulham,6.87,6-10 km
+v3d9e2739c8,4.95,51.514,-0.149,Independent,,Cafe & coffee,Westminster,1.65,0-3 km
+v3db2f0ad96,3.8,51.507,-0.254,Independent,,Cafe & coffee,Ealing,8.77,6-10 km
+v3deacd4e1a,4.8,51.492,-0.098,Independent,,Bakery & dessert,Southwark,2.69,0-3 km
+v3e5156fede,4.175000000000001,51.513,-0.084,Chain,dom:thehagenproject.com,Cafe & coffee,City of London,3.11,3-6 km
+v3e5f30bb66,4.2,51.546,-0.179,Independent,,Cafe & coffee,Camden,5.57,3-6 km
+v3e73e853c0,3.5,51.523,-0.124,Independent,,Bakery & dessert,Camden,1.75,0-3 km
+v3e9631cc71,3.35,51.451,-0.149,Independent,,Cafe & coffee,Wandsworth,6.43,6-10 km
+v3e9997c90d,3.5,51.402,-0.256,Independent,,Cafe & coffee,Kingston upon Thames,14.71,10 km+
+v3eaa9ae470,3.8,51.502,0.007,Independent,,Cafe & coffee,Greenwich,9.39,6-10 km
+v3eaf16292d,3.5,51.577,0.183,Independent,,Cafe & coffee,Havering,22.94,10 km+
+v3efca979f8,5.4,51.508,-0.079,Chain,Starbucks,Cafe & coffee,Tower Hamlets,3.39,3-6 km
+v3f3c240cc3,5.95,51.503,-0.019,Independent,,Cafe & coffee,Tower Hamlets,7.58,6-10 km
+v3f736f3642,3.9,51.619,-0.113,Independent,,Bakery & dessert,Enfield,12.43,10 km+
+v3f78582f0c,4.25,51.509,-0.415,Independent,,Cafe & coffee,Hillingdon,19.96,10 km+
+v3fe8a2b40b,5.65,51.512,-0.129,Independent,,Bakery & dessert,Westminster,0.52,0-3 km
+v3ff51b3be9,3.8,51.425,-0.217,Independent,,Cafe & coffee,Merton,11.05,10 km+
+v4000880ab0,4.4,51.419,-0.297,Independent,,Cafe & coffee,Kingston upon Thames,15.32,10 km+
+v40021bf3ff,3.0,51.448,-0.412,Independent,,Bakery & dessert,Hounslow,20.82,10 km+
+v400a015828,2.75,51.497,-0.375,Chain,dom:cakeco.co.uk,Bakery & dessert,Ealing,17.22,10 km+
+v4028818926,3.9,51.581,-0.122,Independent,,Bakery & dessert,Haringey,8.18,6-10 km
+v40b0070053,2.6,51.599,-0.096,Independent,,Cafe & coffee,Haringey,10.41,10 km+
+v40f702e4a0,4.5,51.584,0.22,Independent,,Cafe & coffee,Havering,25.62,10 km+
+v41848e80fc,4.3,51.524,-0.074,Independent,,Cafe & coffee,Tower Hamlets,4.17,3-6 km
+v41ea0778c8,3.75,51.535,-0.057,Independent,,Cafe & coffee,Hackney,5.8,3-6 km
+v42044eb4ee,4.0,51.426,-0.191,Independent,,Cafe & coffee,Merton,10.05,10 km+
+v420b67b416,3.35,51.486,0.013,Independent,,Cafe & coffee,Greenwich,10.07,10 km+
+v42216e9656,3.725,51.5,-0.211,Independent,,Cafe & coffee,Kensington and Chelsea,5.84,3-6 km
+v424935ba7f,3.9,51.533,-0.099,Independent,,Cafe & coffee,Islington,3.48,3-6 km
+v43593337e4,7.375,51.508,-0.221,Independent,,Bakery & dessert,Hammersmith and Fulham,6.48,6-10 km
+v43613a386d,4.5,51.42,-0.08,Independent,,Cafe & coffee,Lambeth,10.25,10 km+
+v437a7245fd,3.2,51.417,-0.073,Independent,,Cafe & coffee,Bromley,10.73,10 km+
+v43bcd8611e,3.5,51.537,-0.062,Independent,,Bakery & dessert,Hackney,5.63,3-6 km
+v43bd310f30,3.7,51.472,-0.204,Independent,,Cafe & coffee,Hammersmith and Fulham,6.59,6-10 km
+v43dd2e8e54,4.2,51.426,-0.339,Independent,,Cafe & coffee,Richmond upon Thames,17.24,10 km+
+v43e27c68d5,3.4,51.563,-0.073,Independent,,Cafe & coffee,Hackney,7.25,6-10 km
+v4457c8b39d,4.1,51.494,-0.175,Chain,GAIL's Bakery,Bakery & dessert,Kensington and Chelsea,3.6,3-6 km
+v44ad9f0e7e,4.4,51.516,-0.149,Independent,,Cafe & coffee,Westminster,1.76,0-3 km
+v44dbab31b4,4.3,51.49,-0.242,Independent,,Cafe & coffee,Hammersmith and Fulham,8.17,6-10 km
+v4536d146b9,4.95,51.518,-0.126,Independent,,Cafe & coffee,Camden,1.18,0-3 km
+v4548ef7ab8,3.5,51.484,-0.054,Independent,,Cafe & coffee,Southwark,5.75,3-6 km
+v454f8c98a5,4.975,51.499,-0.113,Independent,,Cafe & coffee,Lambeth,1.39,0-3 km
+v4562949480,4.85,51.482,-0.145,Independent,,Bakery & dessert,Wandsworth,3.06,3-6 km
+v45f1b8d6ad,3.0,51.513,-0.178,Independent,,Cafe & coffee,Westminster,3.54,3-6 km
+v4622ef8950,3.9,51.505,-0.091,Independent,,Cafe & coffee,Southwark,2.57,0-3 km
+v4627c04d4e,3.8,51.584,-0.1,Independent,,Cafe & coffee,Haringey,8.72,6-10 km
+v4632c6c60a,3.8,51.456,-0.306,Independent,,Cafe & coffee,Richmond upon Thames,13.64,10 km+
+v466f1ff162,4.4,51.501,-0.017,Independent,,Cafe & coffee,Tower Hamlets,7.73,6-10 km
+v46743b0110,3.9,51.497,-0.104,Independent,,Cafe & coffee,Southwark,2.02,0-3 km
+v467884211c,4.0,51.508,-0.144,Independent,,Cafe & coffee,Westminster,1.13,0-3 km
+v467bf6fa85,3.25,51.626,-0.159,Independent,,Cafe & coffee,Barnet,13.34,10 km+
+v46d74933f2,4.9,51.519,-0.072,Independent,,Cafe & coffee,Tower Hamlets,4.09,3-6 km
+v46e3829adf,4.3,51.513,-0.13,Independent,,Bakery & dessert,Westminster,0.64,0-3 km
+v4744c7dfca,4.2,51.499,-0.133,Independent,,Cafe & coffee,Westminster,1.0,0-3 km
+v4745c4b1cf,3.45,51.524,-0.094,Independent,,Cafe & coffee,Islington,2.99,0-3 km
+v475206f970,3.6,51.591,-0.02,Independent,,Cafe & coffee,Waltham Forest,11.93,10 km+
+v476c589266,3.95,51.434,0.103,Independent,,Cafe & coffee,Bexley,17.99,10 km+
+v4781d0b75b,3.5,51.587,-0.042,Independent,,Cafe & coffee,Waltham Forest,10.66,10 km+
+v479f78e4c3,4.45,51.546,-0.144,Independent,,Cafe & coffee,Camden,4.43,3-6 km
+v47a5287521,3.5,51.52,-0.087,Chain,Blank Street Coffee,Cafe & coffee,City of London,3.16,3-6 km
+v47f3a4e201,3.6,51.552,-0.053,Independent,,Cafe & coffee,Hackney,7.18,6-10 km
+v4814008572,5.95,51.542,-0.009,Chain,dom:heavenlydesserts.co.uk,Bakery & dessert,Newham,9.11,6-10 km
+v48227570c0,3.0,51.602,-0.318,Independent,,Cafe & coffee,Harrow,16.88,10 km+
+v482e15e021,4.25,51.55,-0.183,Independent,,Cafe & coffee,Camden,6.09,6-10 km
+v48324ecb25,3.4,51.453,-0.368,Independent,,Cafe & coffee,Richmond upon Thames,17.75,10 km+
+v48444946f3,3.9,51.529,-0.078,Independent,,Bakery & dessert,Hackney,4.21,3-6 km
+v48727021b3,4.65,51.51,-0.125,Independent,,Bakery & dessert,Westminster,0.35,0-3 km
+v4875710ad4,5.0,51.514,-0.134,Independent,,Bakery & dessert,Westminster,0.85,0-3 km
+v488bd55f16,3.9,51.524,-0.078,Independent,,Cafe & coffee,Hackney,3.92,3-6 km
+v489909a428,3.55,51.496,-0.325,Independent,,Cafe & coffee,Ealing,13.76,10 km+
+v48b6c467a7,4.1,51.5,-0.114,Independent,,Cafe & coffee,Lambeth,1.26,0-3 km
+v48f079b0dc,4.0,51.572,-0.339,Independent,,Cafe & coffee,Harrow,16.34,10 km+
+v494fa52345,3.8,51.379,-0.099,Independent,,Cafe & coffee,Croydon,14.39,10 km+
+v497ab9c9ca,3.5,51.609,0.0,Independent,,Cafe & coffee,Waltham Forest,14.36,10 km+
+v49a9b37cbc,3.5,51.448,-0.32,Independent,,Cafe & coffee,Richmond upon Thames,14.9,10 km+
+v49aa1705c1,4.15,51.514,-0.141,Independent,,Cafe & coffee,Westminster,1.17,0-3 km
+v4a02f24397,3.9000000000000004,51.391,-0.309,Independent,,Cafe & coffee,Kingston upon Thames,18.04,10 km+
+v4a6305a073,4.05,51.489,-0.287,Independent,,Cafe & coffee,Hounslow,11.25,10 km+
+v4a68e0aece,4.0,51.514,-0.112,Independent,,Cafe & coffee,Westminster,1.32,0-3 km
+v4a777891c0,3.75,51.38,-0.014,Independent,,Cafe & coffee,Bromley,16.2,10 km+
+v4a9053b268,4.3,51.515,0.009,Independent,,Cafe & coffee,Newham,9.54,6-10 km
+v4a91e87dbc,5.2,51.514,-0.306,Independent,,Bakery & dessert,Ealing,12.41,10 km+
+v4ac3109f0e,2.1,51.495,-0.133,Independent,,Cafe & coffee,Westminster,1.42,0-3 km
+v4ae509eccc,4.0,51.547,-0.055,Independent,,Cafe & coffee,Hackney,6.7,6-10 km
+v4b680b05a3,5.0,51.477,-0.285,Independent,,Cafe & coffee,Richmond upon Thames,11.43,10 km+
+v4bef0673a5,4.0,51.518,-0.089,Independent,,Cafe & coffee,City of London,2.94,0-3 km
+v4c1c4b650d,3.9,51.555,-0.09,Independent,,Cafe & coffee,Hackney,5.9,3-6 km
+v4c5e3b385c,4.95,51.509,-0.136,Independent,,Cafe & coffee,Westminster,0.6,0-3 km
+v4c63a61419,3.5,51.523,-0.174,Independent,,Cafe & coffee,Westminster,3.65,3-6 km
+v4c8644b781,3.9,51.504,-0.104,Independent,,Cafe & coffee,Southwark,1.7,0-3 km
+v4ca6788828,3.9499999999999997,51.54,-0.102,Independent,,Cafe & coffee,Islington,4.04,3-6 km
+v4ce7ca5d42,3.5,51.455,-0.311,Independent,,Bakery & dessert,Richmond upon Thames,14.0,10 km+
+v4d1ac2a383,4.5,51.41,-0.123,Independent,,Cafe & coffee,Croydon,10.82,10 km+
+v4d9d81b721,4.4,51.515,-0.061,Independent,,Cafe & coffee,Tower Hamlets,4.72,3-6 km
+v4dab13e610,2.8,51.618,-0.185,Independent,,Cafe & coffee,Barnet,12.9,10 km+
+v4dede06535,2.5,51.533,0.054,Independent,,Cafe & coffee,Newham,12.95,10 km+
+v4e04767df1,3.8,51.531,-0.125,Chain,Blank Street Coffee,Cafe & coffee,Camden,2.63,0-3 km
+v4e2248aec8,3.5999999999999996,51.535,-0.013,Independent,,Cafe & coffee,Newham,8.55,6-10 km
+v4e2275d07c,2.2,51.545,0.032,Chain,CoCo,Bakery & dessert,Newham,11.86,10 km+
+v4e896510d1,4.0,51.412,-0.233,Independent,,Bakery & dessert,Merton,12.87,10 km+
+v4ee0c1b2da,4.45,51.5,-0.163,Chain,Starbucks,Cafe & coffee,Westminster,2.58,0-3 km
+v4eecdc7655,4.5,51.529,-0.07,Independent,,Cafe & coffee,Tower Hamlets,4.68,3-6 km
+v4ef0db0c85,3.8,51.484,-0.084,Independent,,Cafe & coffee,Southwark,4.0,3-6 km
+v4f0db4bc3c,3.95,51.411,-0.298,Independent,,Cafe & coffee,Kingston upon Thames,15.95,10 km+
+v4f1780cf87,3.0,51.563,-0.073,Independent,,Bakery & dessert,Hackney,7.25,6-10 km
+v4f4dd7c3fa,3.8,51.548,-0.192,Independent,,Cafe & coffee,Camden,6.34,6-10 km
+v4f64416f39,3.75,51.51,-0.135,Independent,,Cafe & coffee,Westminster,0.58,0-3 km
+v4f78627085,4.5,51.651,-0.15,Independent,,Cafe & coffee,Enfield,16.01,10 km+
+v4f92566442,4.15,51.581,-0.335,Chain,Caffè Nero,Cafe & coffee,Harrow,16.56,10 km+
+v5032d81dd6,4.6,51.517,-0.177,Chain,Caffè Nero,Cafe & coffee,Westminster,3.58,3-6 km
+v5081e147f0,4.5,51.506,-0.195,Independent,,Cafe & coffee,Kensington and Chelsea,4.67,3-6 km
+v5092708650,3.7,51.556,-0.178,Independent,,Bakery & dessert,Camden,6.42,6-10 km
+v50bdf4dd47,3.7,51.572,-0.295,Independent,,Cafe & coffee,Brent,13.65,10 km+
+v50c223fe73,3.7,51.489,-0.105,Independent,,Cafe & coffee,Southwark,2.59,0-3 km
+v5114180e95,3.65,51.599,0.219,Independent,,Cafe & coffee,Havering,26.16,10 km+
+v513aa62d3c,2.7,51.492,-0.14,Independent,,Cafe & coffee,Westminster,1.91,0-3 km
+v51432d04c3,4.25,51.493,-0.224,Chain,Caffè Nero,Cafe & coffee,Hammersmith and Fulham,6.87,6-10 km
+v51794a7726,4.75,51.484,-0.177,Independent,,Bakery & dessert,Kensington and Chelsea,4.29,3-6 km
+v518f9e594b,3.0,51.495,-0.083,Independent,,Cafe & coffee,Southwark,3.4,3-6 km
+v51942b3c1e,6.2,51.516,-0.13,Chain,Starbucks,Cafe & coffee,Westminster,0.97,0-3 km
+v51ea3b155b,4.0,51.49,-0.163,Independent,,Cafe & coffee,Kensington and Chelsea,3.12,3-6 km
+v51eb6b08be,3.9,51.517,-0.13,Independent,,Cafe & coffee,Westminster,1.08,0-3 km
+v51ff3469b1,3.8,51.567,-0.123,Independent,,Cafe & coffee,Islington,6.62,6-10 km
+v5220950a0b,3.9,51.516,-0.175,Chain,Blank Street Coffee,Cafe & coffee,Westminster,3.42,3-6 km
+v52238e5ec3,5.050000000000001,51.527,-0.134,Chain,Caffè Nero,Cafe & coffee,Camden,2.22,0-3 km
+v52398fcb8f,2.3,51.488,-0.222,Independent,,Cafe & coffee,Hammersmith and Fulham,6.89,6-10 km
+v526e4cdd99,4.15,51.535,-0.104,Independent,,Cafe & coffee,Islington,3.48,3-6 km
+v52c0e98ed1,1.5,51.5,-0.131,Independent,,Cafe & coffee,Westminster,0.85,0-3 km
+v534ab7249e,4.0,51.494,-0.176,Independent,,Cafe & coffee,Kensington and Chelsea,3.67,3-6 km
+v536dfa35c2,3.99,51.474,-0.367,Independent,,Cafe & coffee,Hounslow,17.03,10 km+
+v537f5b3f33,3.6,51.517,-0.133,Independent,,Cafe & coffee,Westminster,1.13,0-3 km
+v537f6afa6a,3.5,51.547,-0.076,Independent,,Cafe & coffee,Hackney,5.68,3-6 km
+v539d872d1c,3.7,51.455,-0.32,Independent,,Cafe & coffee,Richmond upon Thames,14.57,10 km+
+v53c4555500,4.1,51.546,-0.479,Chain,Harris + Hoole,Cafe & coffee,Hillingdon,24.78,10 km+
+v541011bfe8,2.6,51.563,-0.136,Independent,,Cafe & coffee,Islington,6.2,6-10 km
+v5464094cbf,5.5,51.513,-0.124,Independent,,Cafe & coffee,Westminster,0.68,0-3 km
+v549cb3464d,4.7,51.513,-0.127,Chain,WatchHouse,Cafe & coffee,Westminster,0.62,0-3 km
+v54a9a33c99,3.95,51.482,-0.144,Chain,Grind,Cafe & coffee,Wandsworth,3.04,3-6 km
+v54df1f28ad,4.0,51.538,-0.022,Independent,,Cafe & coffee,Tower Hamlets,8.1,6-10 km
+v5504364c8b,3.6,51.417,0.068,Independent,,Cafe & coffee,Bromley,16.91,10 km+
+v5504ef7c87,3.4,51.482,0.04,Independent,,Cafe & coffee,Greenwich,12.0,10 km+
+v550565ec4e,3.5999999999999996,51.545,-0.103,Independent,,Cafe & coffee,Islington,4.52,3-6 km
+v551a3d8375,4.1,51.473,-0.191,Independent,,Cafe & coffee,Hammersmith and Fulham,5.82,3-6 km
+v5560366b3d,4.699999999999999,51.58,-0.337,Chain,Nero Express (Caffè Nero),Cafe & coffee,Harrow,16.62,10 km+
+v558297995d,5.199999999999999,51.482,-0.01,Independent,,Bakery & dessert,Greenwich,8.66,6-10 km
+v5592c8bc50,3.3,51.52,-0.163,Independent,,Cafe & coffee,Westminster,2.82,0-3 km
+v55b668beaf,5.0,51.621,-0.106,Independent,,Cafe & coffee,Enfield,12.7,10 km+
+v55c9b1aeea,3.0,51.431,-0.104,Independent,,Cafe & coffee,Lambeth,8.64,6-10 km
+v55d7cf942b,3.6,51.601,-0.194,Independent,,Cafe & coffee,Barnet,11.36,10 km+
+v56220502c0,3.85,51.492,-0.062,Independent,,Cafe & coffee,Southwark,4.88,3-6 km
+v565b69b768,3.725,51.527,-0.136,Independent,,Cafe & coffee,Camden,2.25,0-3 km
+v5663c2ad21,4.4,51.63,-0.174,Independent,,Cafe & coffee,Barnet,13.98,10 km+
+v566600f9f1,3.0,51.54,-0.309,Independent,,Cafe & coffee,Ealing,13.1,10 km+
+v566a966931,3.5,51.632,-0.129,Independent,,Cafe & coffee,Enfield,13.83,10 km+
+v567d649021,4.3,51.511,-0.175,Chain,Colicci,Cafe & coffee,Westminster,3.3,3-6 km
+v56e9b41f45,2.95,51.542,0.032,Independent,,Bakery & dessert,Newham,11.75,10 km+
+v574f5ffd3f,3.95,51.41,-0.305,Chain,Ole & Steen,Bakery & dessert,Kingston upon Thames,16.39,10 km+
+v57601cb416,3.75,51.512,-0.069,Independent,,Cafe & coffee,Tower Hamlets,4.12,3-6 km
+v57603c576c,3.1,51.568,0.07,Independent,,Cafe & coffee,Redbridge,15.3,10 km+
+v5786c327be,3.45,51.684,-0.106,Independent,,Cafe & coffee,Enfield,19.66,10 km+
+v579958a66e,3.0,51.499,-0.098,Independent,,Cafe & coffee,Southwark,2.27,0-3 km
+v57a75d263c,4.5,51.505,-0.02,Chain,WatchHouse,Cafe & coffee,Tower Hamlets,7.5,6-10 km
+v57b4fe36b2,3.2,51.459,-0.003,Independent,,Cafe & coffee,Lewisham,10.2,10 km+
+v57cb0e12c0,5.0,51.493,-0.151,Independent,,Cafe & coffee,Westminster,2.27,0-3 km
+v57d12d8e33,3.75,51.544,-0.056,Independent,,Cafe & coffee,Hackney,6.43,6-10 km
+v57da3553ce,3.95,51.517,-0.074,Independent,,Cafe & coffee,Tower Hamlets,3.89,3-6 km
+v57f7dac1ec,3.8,51.539,-0.058,Independent,,Cafe & coffee,Hackney,5.99,3-6 km
+v581e1f8b8f,5.5,51.513,-0.302,Independent,,Cafe & coffee,Ealing,12.12,10 km+
+v596568fab8,4.15,51.52,-0.164,Independent,,Cafe & coffee,Westminster,2.88,0-3 km
+v597d56b861,3.5,51.562,0.222,Independent,,Cafe & coffee,Havering,25.06,10 km+
+v5981dbfd55,4.0,51.523,-0.093,Independent,,Cafe & coffee,Islington,2.97,0-3 km
+v59a7daa84a,3.5,51.557,-0.283,Independent,,Cafe & coffee,Brent,12.11,10 km+
+v59a8fe4f0a,3.75,51.494,-0.226,Independent,,Cafe & coffee,Hammersmith and Fulham,6.99,6-10 km
+v59ec8ab9f3,3.8,51.519,-0.072,Independent,,Cafe & coffee,Tower Hamlets,4.09,3-6 km
+v5a1322a729,4.8,51.488,-0.287,Independent,,Cafe & coffee,Hounslow,11.27,10 km+
+v5a1efffe36,3.4,51.588,-0.133,Independent,,Cafe & coffee,Haringey,8.95,6-10 km
+v5a40cbd0ab,3.8,51.511,-0.141,Independent,,Cafe & coffee,Westminster,1.0,0-3 km
+v5a5d9d27dd,3.4,51.427,-0.056,Independent,,Cafe & coffee,Lewisham,10.22,10 km+
+v5a7b0901e7,5.45,51.514,-0.134,Independent,,Bakery & dessert,Westminster,0.85,0-3 km
+v5ab9a62b36,5.5,51.593,-0.259,Independent,,Cafe & coffee,Brent,13.17,10 km+
+v5b16e80a42,4.35,51.491,-0.075,Independent,,Cafe & coffee,Southwark,4.1,3-6 km
+v5b26e5697f,3.9,51.489,0.003,Independent,,Cafe & coffee,Greenwich,9.32,6-10 km
+v5b2885564f,2.5,51.521,-0.137,Independent,,Cafe & coffee,Camden,1.64,0-3 km
+v5b37c5760d,4.1,51.571,-0.115,Independent,,Cafe & coffee,Haringey,7.12,6-10 km
+v5b6023cd65,4.35,51.549,-0.181,Independent,,Bakery & dessert,Camden,5.92,3-6 km
+v5b61136e04,3.925,51.52,-0.02,Independent,,Cafe & coffee,Tower Hamlets,7.62,6-10 km
+v5b6e3d915d,4.65,51.499,-0.081,Independent,,Cafe & coffee,Southwark,3.38,3-6 km
+v5b74221cf7,3.5,51.508,-0.108,Independent,,Cafe & coffee,Southwark,1.38,0-3 km
+v5ba721b85e,4.2,51.518,-0.21,Chain,Mowgli Street Food,Cafe & coffee,Kensington and Chelsea,5.83,3-6 km
+v5ba8b0933c,4.2,51.589,-0.062,Independent,,Cafe & coffee,Haringey,10.15,10 km+
+v5bb17efa84,4.65,51.473,-0.017,Chain,Costa Coffee,Cafe & coffee,Greenwich,8.6,6-10 km
+v5bd7bd8ace,4.925,51.493,-0.149,Chain,Starbucks,Cafe & coffee,Westminster,2.17,0-3 km
+v5c7a3303ce,3.6,51.536,-0.096,Independent,,Cafe & coffee,Islington,3.87,3-6 km
+v5cd32929e6,3.0,51.582,-0.033,Independent,,Cafe & coffee,Waltham Forest,10.58,10 km+
+v5d1448717c,3.5,51.518,-0.189,Independent,,Cafe & coffee,Westminster,4.41,3-6 km
+v5d1e8b4446,3.2,51.491,-0.023,Independent,,Cafe & coffee,Tower Hamlets,7.51,6-10 km
+v5d39356f16,4.0,51.493,-0.243,Independent,,Cafe & coffee,Hammersmith and Fulham,8.16,6-10 km
+v5d65e540ff,1.5,51.475,-0.093,Independent,,Cafe & coffee,Southwark,4.33,3-6 km
+v5d6c310154,3.25,51.379,-0.103,Independent,,Cafe & coffee,Croydon,14.36,10 km+
+v5db2240c41,4.0,51.377,0.102,Independent,,Cafe & coffee,Bromley,21.55,10 km+
+v5dc0742111,3.5,51.539,-0.143,Chain,Blank Street Coffee,Cafe & coffee,Camden,3.66,3-6 km
+v5dcc7bf4cd,3.4,51.647,-0.07,Independent,,Cafe & coffee,Enfield,16.01,10 km+
+v5dd214b4eb,4.6,51.469,-0.463,Chain,Caffè Nero,Cafe & coffee,Hillingdon,23.68,10 km+
+v5de352bf6c,3.75,51.55,-0.13,Independent,,Bakery & dessert,Islington,4.73,3-6 km
+v5df5a27ae8,3.9,51.51,-0.197,Independent,,Cafe & coffee,Kensington and Chelsea,4.82,3-6 km
+v5e341c7927,4.2,51.534,-0.06,Independent,,Bakery & dessert,Hackney,5.56,3-6 km
+v5e636f69a6,4.75,51.508,-0.221,Independent,,Cafe & coffee,Hammersmith and Fulham,6.48,6-10 km
+v5e74af30bb,3.0,51.591,-0.102,Independent,,Cafe & coffee,Haringey,9.45,6-10 km
+v5e797c9cad,3.5,51.358,-0.215,Chain,Costa Coffee,Cafe & coffee,Sutton,17.66,10 km+
+v5e9fc036e4,4.2,51.463,-0.302,Independent,,Cafe & coffee,Richmond upon Thames,13.07,10 km+
+v5ea8379c74,3.2,51.435,-0.16,Independent,,Cafe & coffee,Wandsworth,8.34,6-10 km
+v5ec5725367,3.9250000000000003,51.477,0.018,Independent,,Bakery & dessert,Greenwich,10.68,10 km+
+v5ee4707719,4.35,51.523,-0.158,Independent,,Cafe & coffee,Westminster,2.72,0-3 km
+v5ee6b265aa,4.2,51.52,-0.117,Independent,,Cafe & coffee,Camden,1.59,0-3 km
+v5f111a00b0,2.8,51.483,-0.094,Independent,,Cafe & coffee,Southwark,3.59,3-6 km
+v5f15ec32ff,3.3,51.518,-0.117,Chain,Starbucks,Cafe & coffee,Camden,1.4,0-3 km
+v5f9eb653d4,3.25,51.586,-0.002,Independent,,Cafe & coffee,Waltham Forest,12.35,10 km+
+v5fc1abbbc6,3.8,51.512,-0.084,Chain,Blank Street Coffee,Cafe & coffee,City of London,3.09,3-6 km
+v5fd07e2991,3.0,51.423,-0.105,Independent,,Cafe & coffee,Lambeth,9.5,6-10 km
+v5ffdea02c3,3.9,51.494,-0.183,Independent,,Bakery & dessert,Kensington and Chelsea,4.11,3-6 km
+v6012c18d2f,4.5,51.534,-0.104,Independent,,Cafe & coffee,Islington,3.38,3-6 km
+v605e976513,3.5,51.506,-0.305,Independent,,Cafe & coffee,Ealing,12.32,10 km+
+v607d7d9d23,3.725,51.553,-0.113,Independent,,Cafe & coffee,Islington,5.17,3-6 km
+v609e93713c,3.8,51.531,-0.089,Independent,,Cafe & coffee,Hackney,3.76,3-6 km
+v60c1b9b90f,3.75,51.516,-0.062,Independent,,Cafe & coffee,Tower Hamlets,4.67,3-6 km
+v60d0aa6c79,4.25,51.546,-0.071,Independent,,Cafe & coffee,Hackney,5.83,3-6 km
+v60d94e28c2,4.2,51.549,-0.088,Independent,,Cafe & coffee,Islington,5.38,3-6 km
+v60e6dd1fc2,2.7,51.561,0.098,Independent,,Cafe & coffee,Redbridge,16.78,10 km+
+v6136fd408f,4.0,51.55,-0.113,Independent,,Bakery & dessert,Islington,4.84,3-6 km
+v617257fe8c,4.1,51.512,-0.083,Independent,,Cafe & coffee,City of London,3.16,3-6 km
+v61911441ed,3.25,51.456,-0.308,Independent,,Cafe & coffee,Richmond upon Thames,13.76,10 km+
+v61ac0e804f,3.825,51.592,-0.137,Independent,,Cafe & coffee,Haringey,9.41,6-10 km
+v61c3c1890b,3.6,51.456,-0.037,Independent,,Cafe & coffee,Lewisham,8.51,6-10 km
+v61c9f8abb0,3.6,51.577,0.012,Independent,,Cafe & coffee,Waltham Forest,12.41,10 km+
+v61f2193630,4.35,51.512,-0.14,Chain,dom:kissthehippo.com,Cafe & coffee,Westminster,0.99,0-3 km
+v62228b287d,3.45,51.511,-0.307,Independent,,Cafe & coffee,Ealing,12.46,10 km+
+v622bb105b8,3.7,51.434,-0.162,Independent,,Cafe & coffee,Wandsworth,8.49,6-10 km
+v62a18ccd9a,3.8499999999999996,51.476,-0.026,Independent,,Cafe & coffee,Lewisham,7.89,6-10 km
+v62e76d433d,3.8499999999999996,51.505,-0.092,Independent,,Cafe & coffee,Southwark,2.5,0-3 km
+v62f16be072,4.2,51.512,-0.138,Chain,dom:kissthehippo.com,Cafe & coffee,Westminster,0.87,0-3 km
+v62f277ba5e,4.25,51.587,-0.004,Independent,,Cafe & coffee,Waltham Forest,12.33,10 km+
+v630ff71a36,3.3,51.61,-0.017,Independent,,Cafe & coffee,Waltham Forest,13.75,10 km+
+v6313974e37,3.65,51.587,-0.164,Independent,,Cafe & coffee,Barnet,9.19,6-10 km
+v6327ced698,4.8,51.479,-0.141,Independent,,Cafe & coffee,Wandsworth,3.28,3-6 km
+v6341edb494,3.2,51.651,-0.176,Independent,,Cafe & coffee,Barnet,16.29,10 km+
+v63587b7d6d,5.5,51.493,-0.169,Independent,,Cafe & coffee,Kensington and Chelsea,3.28,3-6 km
+v636163b756,4.55,51.501,-0.13,Independent,,Cafe & coffee,Westminster,0.73,0-3 km
+v6364d7cef1,4.1,51.42,-0.202,Independent,,Cafe & coffee,Merton,10.99,10 km+
+v63b7fe84df,4.75,51.482,-0.145,Independent,,Cafe & coffee,Wandsworth,3.06,3-6 km
+v63c3369ab2,4.05,51.524,-0.14,Independent,,Bakery & dessert,Camden,2.03,0-3 km
+v63fc5f80d6,3.9,51.603,-0.271,Independent,,Cafe & coffee,Harrow,14.55,10 km+
+v640c6153c8,4.5,51.588,-0.084,Independent,,Cafe & coffee,Haringey,9.45,6-10 km
+v640e392c75,4.1,51.501,-0.193,Independent,,Cafe & coffee,Kensington and Chelsea,4.59,3-6 km
+v64329ec2e3,2.95,51.365,-0.195,Independent,,Cafe & coffee,Sutton,16.48,10 km+
+v6447edd027,3.2,51.502,-0.11,Independent,,Cafe & coffee,Lambeth,1.37,0-3 km
+v6455684657,4.0,51.483,-0.311,Independent,,Cafe & coffee,Hounslow,13.02,10 km+
+v64bd5a5052,3.7,51.51,-0.197,Independent,,Bakery & dessert,Kensington and Chelsea,4.82,3-6 km
+v652a7e58fe,4.300000000000001,51.517,-0.08,Independent,,Cafe & coffee,City of London,3.49,3-6 km
+v655f9f2d47,4.2,51.409,-0.227,Independent,,Cafe & coffee,Merton,12.92,10 km+
+v656da2400c,3.0,51.447,0.117,Independent,,Cafe & coffee,Bexley,18.29,10 km+
+v6583e5c615,4.0,51.532,-0.063,Independent,,Bakery & dessert,Tower Hamlets,5.27,3-6 km
+v65fc3da874,3.0,51.56,-0.122,Independent,,Cafe & coffee,Islington,5.85,3-6 km
+v663cfb696a,4.0,51.53,-0.099,Independent,,Cafe & coffee,Islington,3.21,3-6 km
+v66597804b0,5.5,51.493,-0.231,Chain,Heytea,Bakery & dessert,Hammersmith and Fulham,7.35,6-10 km
+v666dbdc954,3.8,51.558,-0.079,Independent,,Cafe & coffee,Hackney,6.56,6-10 km
+v666eea373b,4.6,51.514,-0.13,Independent,,Cafe & coffee,Westminster,0.75,0-3 km
+v667805a53e,4.25,51.518,-0.14,Independent,,Cafe & coffee,Westminster,1.45,0-3 km
+v667b71cf83,3.45,51.568,-0.139,Independent,,Cafe & coffee,Islington,6.77,6-10 km
+v66ee47d5d6,4.0,51.471,-0.173,Independent,,Cafe & coffee,Wandsworth,5.12,3-6 km
+v670776c055,4.75,51.562,-0.279,Independent,,Bakery & dessert,Brent,12.13,10 km+
+v671474f191,5.15,51.402,-0.256,Independent,,Cafe & coffee,Kingston upon Thames,14.71,10 km+
+v6715dbe654,3.75,51.554,0.021,Independent,,Bakery & dessert,Newham,11.56,10 km+
+v672138423a,4.45,51.52,-0.162,Independent,,Bakery & dessert,Westminster,2.76,0-3 km
+v67bb4d96e5,3.8,51.52,-0.132,Independent,,Cafe & coffee,Camden,1.43,0-3 km
+v67bd76a8f1,4.0,51.5,-0.211,Independent,,Cafe & coffee,Kensington and Chelsea,5.84,3-6 km
+v67e08255d6,3.5,51.402,0.017,Independent,,Cafe & coffee,Bromley,15.43,10 km+
+v6801cd82aa,3.5,51.493,-0.229,Independent,,Bakery & dessert,Hammersmith and Fulham,7.21,6-10 km
+v68153f8bbd,3.9,51.462,-0.079,Independent,,Cafe & coffee,Southwark,6.07,6-10 km
+v6821146f6e,5.300000000000001,51.507,-0.147,Independent,,Cafe & coffee,Westminster,1.34,0-3 km
+v687869821e,3.0,51.524,-0.14,Independent,,Cafe & coffee,Camden,2.03,0-3 km
+v688e2af217,2.8,51.401,0.117,Independent,,Cafe & coffee,Bromley,20.71,10 km+
+v68bfe68a70,3.7,51.524,-0.13,Independent,,Cafe & coffee,Camden,1.85,0-3 km
+v690aa8fa9a,3.8,51.521,-0.118,Independent,,Cafe & coffee,Camden,1.66,0-3 km
+v690f7238ff,3.75,51.58,-0.032,Independent,,Bakery & dessert,Waltham Forest,10.45,10 km+
+v694c0bb7df,4.2,51.464,-0.301,Independent,,Cafe & coffee,Richmond upon Thames,12.97,10 km+
+v69841e5c0d,3.5,51.437,-0.157,Independent,,Cafe & coffee,Wandsworth,8.07,6-10 km
+v69d464d3aa,3.6,51.43,-0.129,Independent,,Cafe & coffee,Lambeth,8.59,6-10 km
+v69d5ac4565,5.5,51.585,-0.278,Chain,dom:heavenlydesserts.co.uk,Bakery & dessert,Brent,13.53,10 km+
+v69d8a17d9d,3.2,51.46,-0.41,Independent,,Cafe & coffee,Hounslow,20.31,10 km+
+v6a1e0cf67f,3.5,51.432,-0.325,Independent,,Cafe & coffee,Richmond upon Thames,16.06,10 km+
+v6a368f448a,4.4,51.493,-0.138,Independent,,Cafe & coffee,Westminster,1.75,0-3 km
+v6af4649480,5.95,51.517,0.082,Chain,dom:heavenlydesserts.co.uk,Bakery & dessert,Newham,14.62,10 km+
+v6af84a6247,3.45,51.538,-0.124,Independent,,Cafe & coffee,Camden,3.41,3-6 km
+v6b0726690a,3.2,51.344,-0.061,Independent,,Bakery & dessert,Croydon,18.72,10 km+
+v6b0d49daa5,3.5,51.501,-0.307,Independent,,Cafe & coffee,Ealing,12.47,10 km+
+v6b12f5baf8,4.0,51.517,-0.172,Independent,,Cafe & coffee,Westminster,3.25,3-6 km
+v6b1f2fbc5b,4.45,51.512,-0.134,Independent,,Bakery & dessert,Westminster,0.67,0-3 km
+v6b63a3618e,2.5,51.518,0.013,Independent,,Cafe & coffee,Newham,9.86,6-10 km
+v6b7d641001,3.2,51.588,-0.252,Independent,,Cafe & coffee,Barnet,12.43,10 km+
+v6c299a4a26,3.4,51.642,-0.068,Independent,,Bakery & dessert,Enfield,15.51,10 km+
+v6c6bef7fae,3.3499999999999996,51.575,0.066,Independent,,Cafe & coffee,Redbridge,15.42,10 km+
+v6ca83b7ddb,2.9,51.449,-0.041,Independent,,Cafe & coffee,Lewisham,8.86,6-10 km
+v6cb23aa4d8,3.35,51.547,-0.18,Independent,,Cafe & coffee,Camden,5.7,3-6 km
+v6cb54de7ed,5.2,51.494,-0.175,Independent,,Bakery & dessert,Kensington and Chelsea,3.6,3-6 km
+v6d2f578ab9,4.0,51.615,-0.191,Independent,,Cafe & coffee,Barnet,12.73,10 km+
+v6d3d034e9a,3.4,51.595,-0.251,Independent,,Cafe & coffee,Barnet,12.96,10 km+
+v6d4a8cd496,4.75,51.519,-0.077,Independent,,Cafe & coffee,Tower Hamlets,3.76,3-6 km
+v6d5dacc188,4.55,51.503,-0.019,Independent,,Bakery & dessert,Tower Hamlets,7.58,6-10 km
+v6d6cf67ef9,4.0,51.513,-0.085,Independent,,Cafe & coffee,City of London,3.04,3-6 km
+v6d87c39e73,3.7,51.474,-0.069,Independent,,Cafe & coffee,Southwark,5.52,3-6 km
+v6dff6b9f75,3.0,51.555,0.247,Independent,,Cafe & coffee,Havering,26.58,10 km+
+v6e2b368d69,3.0,51.508,-0.34,Independent,,Cafe & coffee,Ealing,14.75,10 km+
+v6e41c850df,3.0,51.552,-0.298,Chain,Chaiiwala,Cafe & coffee,Brent,12.82,10 km+
+v6e5fdf02c2,4.9,51.515,-0.152,Independent,,Bakery & dessert,Westminster,1.88,0-3 km
+v6e6a921fc4,3.3499999999999996,51.457,0.118,Independent,,Cafe & coffee,Bexley,17.98,10 km+
+v6e6a92b0cf,3.0,51.488,-0.142,Independent,,Cafe & coffee,Westminster,2.37,0-3 km
+v6e8312628d,3.0,51.457,0.011,Independent,,Cafe & coffee,Lewisham,11.15,10 km+
+v6e8eea8d17,3.8,51.448,-0.149,Independent,,Cafe & coffee,Wandsworth,6.76,6-10 km
+v6ec0c52dc2,4.1,51.454,-0.301,Independent,,Cafe & coffee,Richmond upon Thames,13.42,10 km+
+v6ed3d87b63,4.0,51.466,-0.125,Independent,,Cafe & coffee,Lambeth,4.6,3-6 km
+v6ef1f37c2b,3.0,51.475,-0.156,Independent,,Cafe & coffee,Wandsworth,4.1,3-6 km
+v6f663fce18,4.25,51.538,-0.125,Chain,GAIL's Bakery,Bakery & dessert,Camden,3.4,3-6 km
+v6f8a0a41ed,3.8,51.514,-0.151,Independent,,Cafe & coffee,Westminster,1.77,0-3 km
+v6fccd06c9e,3.5,51.514,-0.18,Independent,,Cafe & coffee,Westminster,3.7,3-6 km
+v703ce8fd13,3.8,51.527,-0.061,Independent,,Cafe & coffee,Tower Hamlets,5.13,3-6 km
+v7074e8a160,3.8,51.549,-0.191,Independent,,Cafe & coffee,Camden,6.37,6-10 km
+v70a2199d2a,2.95,51.52,-0.056,Independent,,Bakery & dessert,Tower Hamlets,5.18,3-6 km
+v70af5249b9,4.9,51.547,-0.18,Independent,,Cafe & coffee,Camden,5.7,3-6 km
+v70ba0b2ceb,3.7,51.514,-0.158,Chain,Blank Street Coffee,Cafe & coffee,Westminster,2.22,0-3 km
+v70bfee3614,3.8,51.601,-0.194,Independent,,Cafe & coffee,Barnet,11.36,10 km+
+v710c76223c,2.95,51.509,-0.338,Independent,,Cafe & coffee,Ealing,14.61,10 km+
+v71243a794d,3.95,51.547,-0.479,Independent,,Bakery & dessert,Hillingdon,24.8,10 km+
+v712901fb2f,5.2,51.356,0.105,Independent,,Cafe & coffee,Bromley,23.33,10 km+
+v71382402ac,4.1,51.509,-0.13,Independent,,Cafe & coffee,Westminster,0.23,0-3 km
+v7153596e0f,3.6,51.516,-0.204,Chain,Buns From Home,Bakery & dessert,Kensington and Chelsea,5.38,3-6 km
+v71b8f89dbe,3.25,51.608,0.108,Independent,,Cafe & coffee,Redbridge,19.83,10 km+
+v7285cf31da,4.3,51.404,-0.247,Independent,,Cafe & coffee,Kingston upon Thames,14.15,10 km+
+v7286f1d2a9,3.5,51.462,-0.168,Chain,Blank Street Coffee,Cafe & coffee,Wandsworth,5.76,3-6 km
+v72af8bb05a,4.8,51.513,-0.188,Independent,,Cafe & coffee,Westminster,4.23,3-6 km
+v72b003b020,4.2,51.52,-0.131,Independent,,Cafe & coffee,Camden,1.42,0-3 km
+v72c66ba977,3.6,51.511,-0.187,Chain,Blank Street Coffee,Cafe & coffee,Westminster,4.13,3-6 km
+v72e623fc8f,3.4,51.57,0.184,Independent,,Cafe & coffee,Havering,22.76,10 km+
+v72e79b3c56,3.7,51.578,-0.123,Independent,,Cafe & coffee,Haringey,7.84,6-10 km
+v72f7d65a15,2.9,51.57,-0.039,Independent,,Cafe & coffee,Waltham Forest,9.29,6-10 km
+v72fb004f7c,3.9,51.578,-0.399,Chain,dom:esquirescoffee.co.uk,Cafe & coffee,Hillingdon,20.41,10 km+
+v734fdff299,3.8,51.527,-0.082,Independent,,Cafe & coffee,Hackney,3.86,3-6 km
+v7357ebac2d,4.2,51.489,-0.137,Independent,,Bakery & dessert,Westminster,2.14,0-3 km
+v7378f3ce25,3.05,51.651,-0.179,Independent,,Cafe & coffee,Barnet,16.33,10 km+
+v7394687a68,3.3,51.588,0.081,Independent,,Cafe & coffee,Redbridge,17.05,10 km+
+v739f9a55c7,3.5,51.572,-0.199,Independent,,Bakery & dessert,Barnet,8.71,6-10 km
+v73a808993a,3.5,51.537,-0.14,Independent,,Cafe & coffee,Camden,3.39,3-6 km
+v73b302bc3d,3.5,51.533,-0.106,Independent,,Cafe & coffee,Islington,3.22,3-6 km
+v73d669882f,3.95,51.539,-0.058,Independent,,Bakery & dessert,Hackney,5.99,3-6 km
+v73e5c2bae5,4.1,51.517,-0.12,Independent,,Cafe & coffee,Camden,1.2,0-3 km
+v741ecdefe2,3.95,51.455,-0.32,Chain,GAIL's Bakery,Bakery & dessert,Richmond upon Thames,14.57,10 km+
+v743431371d,4.1,51.512,-0.076,Independent,,Cafe & coffee,City of London,3.64,3-6 km
+v74808c35b6,2.95,51.588,-0.118,Independent,,Bakery & dessert,Haringey,8.97,6-10 km
+v74933839c6,4.2,51.521,-0.152,Chain,GAIL's Bakery,Bakery & dessert,Westminster,2.26,0-3 km
+v74ce476662,4.45,51.517,-0.131,Independent,,Cafe & coffee,Westminster,1.09,0-3 km
+v74d0ebef5b,4.5,51.497,-0.172,Independent,,Cafe & coffee,Kensington and Chelsea,3.28,3-6 km
+v74ea521572,3.8,51.55,-0.059,Independent,,Cafe & coffee,Hackney,6.72,6-10 km
+v74ef843790,4.9,51.516,-0.302,Independent,,Cafe & coffee,Ealing,12.14,10 km+
+v756e4367b3,5.05,51.535,0.052,Independent,,Cafe & coffee,Newham,12.87,10 km+
+v7571bc79e6,4.25,51.503,-0.02,Chain,Caffè Nero,Cafe & coffee,Tower Hamlets,7.51,6-10 km
+v759c63ba31,3.6,51.49,-0.207,Independent,,Cafe & coffee,Hammersmith and Fulham,5.83,3-6 km
+v759e0a6f24,3.7,51.509,-0.125,Chain,GAIL's Bakery,Bakery & dessert,Westminster,0.26,0-3 km
+v75a4c980b7,4.0,51.461,-0.137,Independent,,Cafe & coffee,Lambeth,5.19,3-6 km
+v75fd3ca57d,4.175000000000001,51.458,-0.305,Chain,dom:thehagenproject.com,Cafe & coffee,Richmond upon Thames,13.48,10 km+
+v764287aed2,4.0,51.513,-0.015,Independent,,Cafe & coffee,Tower Hamlets,7.86,6-10 km
+v766754725d,4.35,51.511,-0.119,Independent,,Cafe & coffee,Westminster,0.73,0-3 km
+v7688c11a6e,3.1,51.525,-0.034,Independent,,Cafe & coffee,Tower Hamlets,6.81,6-10 km
+v76a06a5104,4.5,51.519,-0.124,Independent,,Cafe & coffee,Camden,1.31,0-3 km
+v76b042ee03,3.6,51.59,-0.004,Independent,,Bakery & dessert,Waltham Forest,12.57,10 km+
+v76c518e5e7,3.0,51.547,-0.486,Independent,,Cafe & coffee,Hillingdon,25.28,10 km+
+v76e294c303,3.35,51.321,-0.139,Independent,,Cafe & coffee,Croydon,20.71,10 km+
+v76f5e58b9f,3.8,51.468,-0.089,Independent,,Cafe & coffee,Southwark,5.14,3-6 km
+v76f6bd08d7,3.75,51.588,-0.118,Independent,,Cafe & coffee,Haringey,8.97,6-10 km
+v771f9f3a02,4.5,51.616,-0.143,Independent,,Cafe & coffee,Enfield,12.1,10 km+
+v7721639aee,4.95,51.515,-0.188,Independent,,Cafe & coffee,Westminster,4.27,3-6 km
+v773025bc89,2.9,51.436,-0.161,Independent,,Cafe & coffee,Wandsworth,8.25,6-10 km
+v775b91242d,2.5,51.606,-0.069,Independent,,Cafe & coffee,Haringey,11.68,10 km+
+v777b40370f,4.4,51.514,-0.099,Chain,Notes,Cafe & coffee,City of London,2.13,0-3 km
+v777c3e78f6,4.5,51.521,-0.072,Independent,,Cafe & coffee,Tower Hamlets,4.16,3-6 km
+v7790d6bbba,4.5,51.487,-0.093,Independent,,Bakery & dessert,Southwark,3.31,3-6 km
+v77ab7d2618,3.5,51.582,-0.1,Independent,,Cafe & coffee,Haringey,8.5,6-10 km
+v77d7b90b90,3.8,51.511,-0.104,Independent,,Cafe & coffee,City of London,1.7,0-3 km
+v77df2f2db1,2.5,51.535,-0.296,Independent,,Cafe & coffee,Brent,12.08,10 km+
+v77e85cde7b,3.95,51.541,-0.284,Independent,,Cafe & coffee,Brent,11.48,10 km+
+v7804d42b05,3.95,51.456,-0.076,Independent,,Cafe & coffee,Southwark,6.75,6-10 km
+v7808278674,2.5,51.56,0.147,Independent,,Cafe & coffee,Barking and Dagenham,19.97,10 km+
+v78899a82a8,3.2,51.432,0.105,Independent,,Cafe & coffee,Bexley,18.22,10 km+
+v78be6b058a,3.6,51.514,-0.105,Chain,Blank Street Coffee,Cafe & coffee,City of London,1.75,0-3 km
+v78e09e01fc,5.0,51.512,-0.127,Independent,,Cafe & coffee,Westminster,0.51,0-3 km
+v7905772d63,4.3,51.51,-0.086,Independent,,Cafe & coffee,City of London,2.92,0-3 km
+v7925a71e2b,4.5,51.501,-0.112,Independent,,Cafe & coffee,Lambeth,1.31,0-3 km
+v7948a65a6b,4.4,51.519,-0.141,Independent,,Cafe & coffee,Westminster,1.58,0-3 km
+v79527fc491,4.8,51.493,-0.244,Independent,,Cafe & coffee,Hammersmith and Fulham,8.23,6-10 km
+v79bb740ca6,3.75,51.523,-0.131,Independent,,Cafe & coffee,Camden,1.75,0-3 km
+v79c59ea451,3.7,51.486,0.103,Independent,,Cafe & coffee,Greenwich,16.22,10 km+
+v79d09f29ad,4.1,51.517,-0.134,Independent,,Cafe & coffee,Westminster,1.15,0-3 km
+v7a45b11b72,4.5,51.516,-0.069,Independent,,Bakery & dessert,Tower Hamlets,4.2,3-6 km
+v7b06097fe8,4.0,51.45,0.058,Independent,,Cafe & coffee,Greenwich,14.4,10 km+
+v7b1d5487b4,5.0,51.507,-0.071,Independent,,Cafe & coffee,Tower Hamlets,3.95,3-6 km
+v7b65c0e4e5,4.35,51.52,-0.102,Independent,,Cafe & coffee,Islington,2.27,0-3 km
+v7baf770e00,3.5,51.508,-0.222,Independent,,Bakery & dessert,Hammersmith and Fulham,6.55,6-10 km
+v7bb678bd7e,3.3,51.348,0.044,Independent,,Cafe & coffee,Bromley,21.35,10 km+
+v7c0a633289,4.5,51.577,-0.398,Independent,,Cafe & coffee,Hillingdon,20.31,10 km+
+v7c0c1fd90e,3.8,51.554,-0.098,Independent,,Cafe & coffee,Islington,5.57,3-6 km
+v7c4b9c5230,4.0,51.537,-0.141,Independent,,Cafe & coffee,Camden,3.41,3-6 km
+v7c9e4e1f19,4.0,51.49,-0.163,Independent,,Cafe & coffee,Kensington and Chelsea,3.12,3-6 km
+v7cb157e346,2.5,51.514,-0.057,Independent,,Bakery & dessert,Tower Hamlets,4.97,3-6 km
+v7cb2a012d3,3.3,51.647,-0.047,Independent,,Bakery & dessert,Enfield,16.48,10 km+
+v7cc49e4481,4.0,51.49,-0.206,Independent,,Cafe & coffee,Hammersmith and Fulham,5.77,3-6 km
+v7ce8cf7e2c,4.0,51.51,-0.127,Independent,,Cafe & coffee,Westminster,0.29,0-3 km
+v7cf8b28f06,3.6,51.499,-0.045,Independent,,Cafe & coffee,Southwark,5.83,3-6 km
+v7cfada9abb,1.95,51.578,-0.398,Chain,dom:cakeco.co.uk,Bakery & dessert,Hillingdon,20.35,10 km+
+v7d1a831587,3.8,51.518,-0.224,Independent,,Cafe & coffee,Kensington and Chelsea,6.79,6-10 km
+v7d415b3187,4.0,51.561,-0.097,Independent,,Cafe & coffee,Hackney,6.32,6-10 km
+v7d6c3249c7,3.8,51.553,-0.044,Independent,,Cafe & coffee,Hackney,7.72,6-10 km
+v7db5f0a9d3,3.8,51.542,-0.199,Independent,,Cafe & coffee,Brent,6.26,6-10 km
+v7dc2a95ca9,2.5,51.624,-0.059,Independent,,Cafe & coffee,Enfield,13.8,10 km+
+v7df1c4cb36,2.3,51.52,-0.053,Independent,,Bakery & dessert,Tower Hamlets,5.38,3-6 km
+v7e00317665,3.45,51.514,-0.127,Independent,,Bakery & dessert,Westminster,0.73,0-3 km
+v7e19871728,4.5,51.535,-0.058,Independent,,Bakery & dessert,Hackney,5.74,3-6 km
+v7e3f8c81fd,4.05,51.456,-0.036,Independent,,Cafe & coffee,Lewisham,8.56,6-10 km
+v7e5d709c65,2.8,51.521,-0.122,Independent,,Cafe & coffee,Camden,1.56,0-3 km
+v7e64d78c25,3.95,51.434,-0.213,Independent,,Cafe & coffee,Merton,10.07,10 km+
+v7e6e9f31d5,3.2,51.549,-0.141,Independent,,Cafe & coffee,Camden,4.71,3-6 km
+v7e80fe0056,3.95,51.509,-0.133,Independent,,Cafe & coffee,Westminster,0.4,0-3 km
+v7e881f322e,3.4,51.409,-0.306,Independent,,Cafe & coffee,Kingston upon Thames,16.51,10 km+
+v7e9bb84c89,3.35,51.522,-0.046,Independent,,Cafe & coffee,Tower Hamlets,5.91,3-6 km
+v7ea6da2122,4.0,51.519,-0.077,Independent,,Cafe & coffee,Tower Hamlets,3.76,3-6 km
+v7f0038704e,5.5,51.499,-0.166,Independent,,Cafe & coffee,Westminster,2.81,0-3 km
+v7f209624cf,4.2,51.534,-0.173,Chain,Notes,Cafe & coffee,Westminster,4.31,3-6 km
+v7f6fe29038,3.0,51.489,-0.223,Independent,,Cafe & coffee,Hammersmith and Fulham,6.92,6-10 km
+v7f79f1cae1,3.5,51.621,-0.255,Independent,,Cafe & coffee,Barnet,15.4,10 km+
+v7f9c313114,4.75,51.511,-0.322,Independent,,Bakery & dessert,Ealing,13.5,10 km+
+v7fd23e3652,3.9499999999999997,51.514,-0.125,Independent,,Cafe & coffee,Westminster,0.76,0-3 km
+v7fd64b62e8,5.5,51.535,-0.117,Independent,,Cafe & coffee,Islington,3.15,3-6 km
+v7fe11a21c5,4.0,51.516,-0.174,Independent,,Cafe & coffee,Westminster,3.35,3-6 km
+v7feaa64f36,3.6,51.45,-0.0,Independent,,Cafe & coffee,Lewisham,10.93,10 km+
+v8009c3b6dd,3.0,51.576,-0.371,Chain,dom:scooperb.co.uk,Bakery & dessert,Harrow,18.54,10 km+
+v8019a1f172,6.75,51.512,-0.147,Independent,,Bakery & dessert,Westminster,1.43,0-3 km
+v80888f4ce7,2.95,51.537,0.027,Independent,,Cafe & coffee,Newham,11.25,10 km+
+v809fb3e623,5.95,51.493,-0.097,Chain,dom:heavenlydesserts.co.uk,Bakery & dessert,Southwark,2.67,0-3 km
+v80d456849e,4.95,51.497,-0.193,Independent,,Cafe & coffee,Kensington and Chelsea,4.68,3-6 km
+v80fe1db10c,4.25,51.516,-0.071,Independent,,Cafe & coffee,Tower Hamlets,4.06,3-6 km
+v810f119b37,4.35,51.563,-0.128,Independent,,Cafe & coffee,Islington,6.17,6-10 km
+v811525a211,3.25,51.508,0.064,Independent,,Cafe & coffee,Newham,13.33,10 km+
+v813f6e2681,3.8,51.512,-0.083,Independent,,Cafe & coffee,City of London,3.16,3-6 km
+v814af12257,3.8,51.498,-0.05,Independent,,Cafe & coffee,Southwark,5.51,3-6 km
+v814be90fe7,3.9,51.479,-0.021,Independent,,Cafe & coffee,Lewisham,8.06,6-10 km
+v8154ff389b,4.1,51.539,-0.081,Independent,,Cafe & coffee,Hackney,4.78,3-6 km
+v81628b4ed5,4.2,51.519,-0.137,Chain,dom:kissthehippo.com,Cafe & coffee,Camden,1.44,0-3 km
+v81d207249a,3.5,51.494,-0.183,Chain,Blank Street Coffee,Cafe & coffee,Kensington and Chelsea,4.11,3-6 km
+v81db0f7a1d,3.9,51.52,-0.151,Independent,,Bakery & dessert,Westminster,2.13,0-3 km
+v81eaf69609,4.8,51.511,-0.126,Independent,,Cafe & coffee,Westminster,0.42,0-3 km
+v81f5f00eb6,3.35,51.507,-0.305,Independent,,Cafe & coffee,Ealing,12.32,10 km+
+v8211744923,3.6,51.469,-0.226,Independent,,Cafe & coffee,Wandsworth,8.05,6-10 km
+v8213de00a1,3.9,51.517,-0.084,Chain,Blank Street Coffee,Cafe & coffee,City of London,3.23,3-6 km
+v82335087e9,3.0,51.544,-0.055,Independent,,Cafe & coffee,Hackney,6.49,6-10 km
+v824c3e9818,3.65,51.457,0.059,Independent,,Cafe & coffee,Greenwich,14.14,10 km+
+v8252a5db51,6.5,51.513,-0.153,Independent,,Bakery & dessert,Westminster,1.86,0-3 km
+v8260b683b8,3.75,51.476,-0.048,Independent,,Cafe & coffee,Lewisham,6.55,6-10 km
+v82dc972453,3.5,51.494,-0.237,Independent,,Cafe & coffee,Hammersmith and Fulham,7.73,6-10 km
+v832b548d3e,2.5,51.543,0.011,Independent,,Cafe & coffee,Newham,10.42,10 km+
+v83dc4159c2,3.75,51.432,-0.104,Independent,,Bakery & dessert,Lambeth,8.53,6-10 km
+v83ee0d61d4,4.7,51.519,-0.141,Independent,,Cafe & coffee,Westminster,1.58,0-3 km
+v840334e3de,4.45,51.51,-0.077,Independent,,Cafe & coffee,City of London,3.54,3-6 km
+v8405a32df5,3.4,51.522,-0.226,Independent,,Cafe & coffee,Kensington and Chelsea,7.01,6-10 km
+v84394c1bd7,3.6,51.585,-0.019,Independent,,Bakery & dessert,Waltham Forest,11.46,10 km+
+v84ae0408f8,4.0,51.581,-0.146,Independent,,Cafe & coffee,Haringey,8.27,6-10 km
+v84bee28af3,3.5,51.549,-0.222,Independent,,Cafe & coffee,Brent,8.01,6-10 km
+v84d9a69a42,3.7,51.538,-0.036,Independent,,Cafe & coffee,Tower Hamlets,7.23,6-10 km
+v84fc5893f5,4.2,51.463,-0.217,Independent,,Cafe & coffee,Wandsworth,7.92,6-10 km
+v8506b5fcb2,3.95,51.517,-0.087,Chain,Ole & Steen,Bakery & dessert,City of London,3.03,3-6 km
+v8507ea0e46,3.65,51.46,-0.306,Chain,M&S Café,Cafe & coffee,Richmond upon Thames,13.46,10 km+
+v858a54ac7d,4.55,51.461,-0.305,Chain,Ole & Steen,Bakery & dessert,Richmond upon Thames,13.35,10 km+
+v85a8797434,3.0,51.532,-0.181,Independent,,Cafe & coffee,Westminster,4.6,3-6 km
+v85b747f899,5.5,51.509,-0.008,Chain,Mooboo,Bakery & dessert,Tower Hamlets,8.33,6-10 km
+v85d984d774,3.2,51.507,-0.123,Independent,,Cafe & coffee,Westminster,0.34,0-3 km
+v85ebd8e494,3.3,51.573,-0.423,Independent,,Bakery & dessert,Hillingdon,21.77,10 km+
+v8630455561,4.2,51.523,-0.137,Independent,,Cafe & coffee,Camden,1.85,0-3 km
+v866ee23e54,4.15,51.479,0.069,Independent,,Cafe & coffee,Greenwich,14.04,10 km+
+v869a46e79d,3.05,51.655,-0.202,Independent,,Cafe & coffee,Barnet,17.18,10 km+
+v86da58d3ad,2.95,51.488,0.091,Independent,,Bakery & dessert,Greenwich,15.36,10 km+
+v86ea8876e9,4.0,51.52,-0.135,Independent,,Cafe & coffee,Camden,1.49,0-3 km
+v86ed43e3b3,2.5,51.418,-0.059,Independent,,Cafe & coffee,Bromley,11.02,10 km+
+v871e4973c2,3.5,51.457,-0.02,Independent,,Cafe & coffee,Lewisham,9.35,6-10 km
+v87747f9f86,3.2,51.653,-0.209,Independent,,Cafe & coffee,Barnet,17.12,10 km+
+v878a1af1b8,3.5,51.475,-0.338,Independent,,Cafe & coffee,Hounslow,15.05,10 km+
+v879db6fd2d,5.2,51.524,-0.141,Independent,,Cafe & coffee,Camden,2.06,0-3 km
+v880db9d1d6,3.25,51.538,-0.001,Independent,,Bakery & dessert,Newham,9.44,6-10 km
+v88297610f9,4.4,51.442,-0.188,Independent,,Cafe & coffee,Wandsworth,8.38,6-10 km
+v884a0390b2,3.5,51.535,-0.104,Independent,,Cafe & coffee,Islington,3.48,3-6 km
+v88568b6e39,2.5,51.664,-0.08,Independent,,Cafe & coffee,Enfield,17.7,10 km+
+v889bab8fe6,7.0,51.497,-0.168,Independent,,Cafe & coffee,Kensington and Chelsea,3.02,3-6 km
+v88da3a2437,4.0,51.546,-0.021,Independent,,Cafe & coffee,Hackney,8.57,6-10 km
+v88eedd91a9,2.8,51.522,-0.125,Independent,,Bakery & dessert,Camden,1.63,0-3 km
+v88fdd1729e,3.5,51.559,-0.122,Independent,,Cafe & coffee,Islington,5.74,3-6 km
+v89417f511f,3.0999999999999996,51.512,-0.111,Independent,,Cafe & coffee,City of London,1.27,0-3 km
+v896b73c3f9,4.2,51.559,0.007,Independent,,Bakery & dessert,Waltham Forest,10.98,10 km+
+v89abce7a54,3.7,51.526,-0.068,Independent,,Cafe & coffee,Tower Hamlets,4.64,3-6 km
+v89d2b2d09b,3.8,51.518,-0.121,Independent,,Cafe & coffee,Camden,1.27,0-3 km
+v8a385ec964,4.15,51.474,-0.071,Chain,dom:cuppbubbletea.co.uk,Cafe & coffee,Southwark,5.42,3-6 km
+v8a5f295764,3.0,51.367,0.082,Independent,,Cafe & coffee,Bromley,21.34,10 km+
+v8a8f9c1180,4.0,51.533,-0.138,Independent,,Cafe & coffee,Camden,2.93,0-3 km
+v8aa3dd14a4,4.95,51.499,-0.184,Independent,,Cafe & coffee,Kensington and Chelsea,4.02,3-6 km
+v8aba7bd017,3.5,51.407,-0.03,Independent,,Bakery & dessert,Bromley,13.05,10 km+
+v8acadaf120,3.2,51.527,-0.1,Independent,,Cafe & coffee,Islington,2.91,0-3 km
+v8ad55397f2,4.0,51.524,-0.067,Independent,,Cafe & coffee,Tower Hamlets,4.61,3-6 km
+v8aeae64aca,3.7,51.375,-0.102,Independent,,Cafe & coffee,Croydon,14.81,10 km+
+v8b022f8eeb,4.0,51.509,-0.338,Independent,,Cafe & coffee,Ealing,14.61,10 km+
+v8b18266eba,3.0,51.489,-0.17,Independent,,Cafe & coffee,Kensington and Chelsea,3.57,3-6 km
+v8b2d7b9c58,3.55,51.422,-0.207,Independent,,Cafe & coffee,Merton,10.96,10 km+
+v8b49fcb399,5.0,51.53,-0.077,Independent,,Cafe & coffee,Hackney,4.33,3-6 km
+v8b4d1232cb,3.75,51.554,-0.088,Independent,,Cafe & coffee,Hackney,5.87,3-6 km
+v8b636d8f08,4.5,51.613,-0.277,Chain,Mooboo,Bakery & dessert,Barnet,15.65,10 km+
+v8b9f59195e,3.3,51.441,-0.143,Independent,,Cafe & coffee,Wandsworth,7.45,6-10 km
+v8bc6cbc4af,3.75,51.55,0.025,Independent,,Cafe & coffee,Newham,11.62,10 km+
+v8bc7f1dbe6,4.35,51.516,-0.206,Independent,,Cafe & coffee,Kensington and Chelsea,5.52,3-6 km
+v8bfd46dea5,4.9,51.516,-0.073,Independent,,Cafe & coffee,Tower Hamlets,3.93,3-6 km
+v8c00dc771f,3.625,51.45,-0.316,Independent,,Cafe & coffee,Richmond upon Thames,14.55,10 km+
+v8c21163409,5.5,51.513,-0.306,Chain,dom:heavenlydesserts.co.uk,Bakery & dessert,Ealing,12.4,10 km+
+v8c37da136e,4.55,51.521,-0.209,Independent,,Bakery & dessert,Kensington and Chelsea,5.84,3-6 km
+v8c4b68e8b0,4.5,51.482,-0.146,Independent,,Bakery & dessert,Wandsworth,3.09,3-6 km
+v8c583cc4e9,4.475,51.407,-0.03,Independent,,Cafe & coffee,Bromley,13.05,10 km+
+v8c5ddf2e95,2.5999999999999996,51.489,0.067,Independent,,Cafe & coffee,Greenwich,13.69,10 km+
+v8c89aa1cee,3.75,51.566,-0.108,Independent,,Cafe & coffee,Islington,6.65,6-10 km
+v8cada6f60a,3.95,51.517,-0.088,Independent,,Cafe & coffee,City of London,2.96,0-3 km
+v8ceef24f4c,3.5,51.48,-0.143,Chain,Blank Street Coffee,Cafe & coffee,Wandsworth,3.22,3-6 km
+v8cf887913b,3.5,51.521,-0.078,Chain,Blank Street Coffee,Cafe & coffee,Tower Hamlets,3.78,3-6 km
+v8d06bf25df,3.6,51.453,-0.43,Independent,,Bakery & dessert,Hounslow,21.85,10 km+
+v8d3dbf8a25,3.0,51.616,-0.064,Independent,,Cafe & coffee,Enfield,12.84,10 km+
+v8d4c3a3ef5,3.5,51.456,0.068,Independent,,Cafe & coffee,Greenwich,14.76,10 km+
+v8da396f0e1,3.45,51.53,-0.122,Chain,Creams,Bakery & dessert,Camden,2.54,0-3 km
+v8df9de3231,4.2,51.527,-0.088,Chain,dom:kissthehippo.com,Cafe & coffee,Hackney,3.52,3-6 km
+v8e12e62b99,3.9,51.472,-0.168,Independent,,Cafe & coffee,Wandsworth,4.82,3-6 km
+v8e273151ce,3.7,51.486,-0.123,Independent,,Cafe & coffee,Lambeth,2.4,0-3 km
+v8e898ddb68,4.0,51.464,-0.216,Independent,,Cafe & coffee,Wandsworth,7.8,6-10 km
+v8f410daea1,5.95,51.555,0.073,Independent,,Bakery & dessert,Redbridge,14.92,10 km+
+v8f7ed5d06f,4.5,51.52,-0.122,Chain,Caffè Nero,Cafe & coffee,Camden,1.46,0-3 km
+v8f950fec80,3.6,51.5,-0.222,Independent,,Cafe & coffee,Hammersmith and Fulham,6.6,6-10 km
+v8fed527b6f,4.25,51.511,-0.086,Independent,,Cafe & coffee,City of London,2.93,0-3 km
+v900d92902f,3.9,51.538,-0.185,Independent,,Cafe & coffee,Westminster,5.23,3-6 km
+v9048961c45,3.7,51.511,-0.206,Independent,,Cafe & coffee,Kensington and Chelsea,5.45,3-6 km
+v90594c8206,4.0,51.507,-0.097,Independent,,Cafe & coffee,Southwark,2.14,0-3 km
+v90972e5998,3.2,51.495,-0.117,Independent,,Cafe & coffee,Lambeth,1.57,0-3 km
+v90b898132e,5.45,51.416,-0.192,Independent,,Bakery & dessert,Merton,11.08,10 km+
+v90f1353432,4.0,51.44,-0.056,Independent,,Cafe & coffee,Lewisham,8.99,6-10 km
+v910cdc1748,4.5,51.56,-0.078,Independent,,Cafe & coffee,Hackney,6.79,6-10 km
+v9116d7b271,3.5,51.526,-0.125,Independent,,Bakery & dessert,Camden,2.07,0-3 km
+v91bf9590f9,3.75,51.487,-0.009,Independent,,Cafe & coffee,Tower Hamlets,8.56,6-10 km
+v91ce319f81,2.99,51.513,-0.057,Independent,,Cafe & coffee,Tower Hamlets,4.96,3-6 km
+v91da511f93,3.9000000000000004,51.477,-0.11,Independent,,Cafe & coffee,Lambeth,3.59,3-6 km
+v91e317b1fd,2.8,51.339,-0.116,Independent,,Cafe & coffee,Croydon,18.71,10 km+
+v91f3f2cb26,3.3,51.474,-0.021,Independent,,Cafe & coffee,Greenwich,8.3,6-10 km
+v9243cb0ca6,4.25,51.496,-0.121,Independent,,Cafe & coffee,Lambeth,1.35,0-3 km
+v9245809c8c,4.25,51.55,-0.087,Independent,,Cafe & coffee,Islington,5.51,3-6 km
+v926120841a,4.3,51.516,-0.188,Independent,,Cafe & coffee,Westminster,4.29,3-6 km
+v9284ce08ec,3.4,51.414,-0.051,Independent,,Cafe & coffee,Bromley,11.66,10 km+
+v92a676f900,3.4,51.481,-0.199,Independent,,Cafe & coffee,Hammersmith and Fulham,5.75,3-6 km
+v92a7a29ca5,4.5,51.536,-0.063,Independent,,Bakery & dessert,Hackney,5.51,3-6 km
+v9314dbaa9b,2.6,51.354,0.09,Independent,,Cafe & coffee,Bromley,22.78,10 km+
+v935eb30a01,4.4,51.514,-0.139,Chain,Starbucks,Cafe & coffee,Westminster,1.07,0-3 km
+v93cb13f78b,3.5,51.567,0.11,Independent,,Bakery & dessert,Redbridge,17.8,10 km+
+v93d72a305e,4.55,51.507,-0.128,Chain,Caffè Nero,Cafe & coffee,Westminster,0.05,0-3 km
+v93f3ab2a4b,4.025,51.511,-0.198,Independent,,Bakery & dessert,Kensington and Chelsea,4.9,3-6 km
+v942d858b3b,3.5,51.533,-0.109,Independent,,Cafe & coffee,Islington,3.13,3-6 km
+v94ae2af9fc,3.5,51.608,-0.296,Independent,,Cafe & coffee,Harrow,16.17,10 km+
+v94b9389e30,3.8,51.45,-0.174,Independent,,Cafe & coffee,Wandsworth,7.13,6-10 km
+v94e781339c,3.6,51.534,-0.106,Chain,Blank Street Coffee,Cafe & coffee,Islington,3.32,3-6 km
+v94eb56b256,4.0,51.481,-0.009,Independent,,Cafe & coffee,Greenwich,8.76,6-10 km
+v950173b217,4.5,51.529,-0.291,Independent,,Cafe & coffee,Ealing,11.59,10 km+
+v95d8f0c485,5.05,51.493,-0.225,Chain,Caffè Nero,Cafe & coffee,Hammersmith and Fulham,6.94,6-10 km
+v960aa3d106,5.5,51.579,-0.099,Independent,,Bakery & dessert,Haringey,8.2,6-10 km
+v9613f7ddfd,5.5,51.53,-0.133,Independent,,Cafe & coffee,Camden,2.53,0-3 km
+v9619babc68,4.2,51.496,-0.129,Independent,,Cafe & coffee,Westminster,1.27,0-3 km
+v96291f9c7b,3.5,51.543,-0.007,Independent,,Bakery & dessert,Newham,9.28,6-10 km
+v96857cb220,3.9,51.471,-0.192,Independent,,Bakery & dessert,Hammersmith and Fulham,6.02,6-10 km
+v968b566e9b,4.35,51.358,-0.218,Independent,,Bakery & dessert,Sutton,17.73,10 km+
+v96e91eea98,3.9,51.525,-0.073,Independent,,Cafe & coffee,Tower Hamlets,4.28,3-6 km
+v973df81b73,4.25,51.4,-0.196,Independent,,Cafe & coffee,Merton,12.83,10 km+
+v976b63e434,3.7,51.536,-0.206,Independent,,Cafe & coffee,Brent,6.29,6-10 km
+v979db461f6,3.925,51.531,-0.106,Independent,,Cafe & coffee,Islington,3.03,3-6 km
+v97c8dcab7a,4.65,51.469,0.067,Independent,,Cafe & coffee,Greenwich,14.19,10 km+
+v97d954ef8d,3.5,51.507,-0.221,Chain,Blank Street Coffee,Cafe & coffee,Hammersmith and Fulham,6.48,6-10 km
+v97fed47a18,3.0,51.583,-0.029,Independent,,Cafe & coffee,Waltham Forest,10.84,10 km+
+v9843dd2264,3.625,51.608,-0.375,Independent,,Cafe & coffee,Harrow,20.49,10 km+
+v98495a9ca2,3.89,51.522,-0.164,Independent,,Cafe & coffee,Westminster,2.99,0-3 km
+v98b9c13bef,3.0,51.507,-0.267,Independent,,Cafe & coffee,Ealing,9.67,6-10 km
+v98bb8f278d,3.0,51.468,-0.255,Independent,,Cafe & coffee,Richmond upon Thames,9.86,6-10 km
+v98be768f8c,4.2,51.526,-0.125,Independent,,Cafe & coffee,Camden,2.07,0-3 km
+v98e7191d33,3.5,51.518,-0.102,Independent,,Cafe & coffee,City of London,2.14,0-3 km
+v991d836342,5.5,51.517,-0.135,Independent,,Cafe & coffee,Westminster,1.18,0-3 km
+v9981c69fad,3.3,51.451,0.18,Independent,,Cafe & coffee,Bexley,22.29,10 km+
+v999684daa3,4.0,51.514,-0.074,Independent,,Cafe & coffee,Tower Hamlets,3.81,3-6 km
+v99de440a7b,4.25,51.475,-0.201,Independent,,Cafe & coffee,Hammersmith and Fulham,6.23,6-10 km
+v99e858856a,4.5,51.52,-0.137,Independent,,Cafe & coffee,Camden,1.54,0-3 km
+v9a0dde5879,4.324999999999999,51.494,-0.054,Chain,Colicci,Cafe & coffee,Southwark,5.34,3-6 km
+v9a4ba6f3c3,4.7,51.62,-0.107,Chain,Mooboo,Bakery & dessert,Enfield,12.58,10 km+
+v9a7a6257cf,4.0,51.578,-0.124,Independent,,Cafe & coffee,Haringey,7.84,6-10 km
+v9a857472e2,3.45,51.575,0.185,Independent,,Bakery & dessert,Havering,23.0,10 km+
+v9ab5115d11,4.2,51.519,-0.078,Chain,dom:kissthehippo.com,Cafe & coffee,City of London,3.69,3-6 km
+v9abbe81307,3.25,51.563,-0.108,Independent,,Cafe & coffee,Islington,6.32,6-10 km
+v9ac99e5d7c,3.8,51.512,-0.041,Independent,,Cafe & coffee,Tower Hamlets,6.05,6-10 km
+v9af140f088,4.7,51.513,-0.126,Independent,,Bakery & dessert,Westminster,0.63,0-3 km
+v9b646155fa,3.9,51.438,-0.335,Independent,,Cafe & coffee,Richmond upon Thames,16.33,10 km+
+v9b77950f14,4.0,51.414,-0.308,Independent,,Cafe & coffee,Kingston upon Thames,16.26,10 km+
+v9bb02b89ed,4.55,51.512,-0.088,Independent,,Cafe & coffee,City of London,2.81,0-3 km
+v9c07aa097e,7.95,51.507,-0.152,Independent,,Cafe & coffee,Westminster,1.68,0-3 km
+v9c0931041d,4.5,51.508,-0.305,Independent,,Cafe & coffee,Ealing,12.32,10 km+
+v9c13880fc1,3.825,51.58,-0.336,Independent,,Cafe & coffee,Harrow,16.56,10 km+
+v9c2b337773,3.6,51.468,-0.151,Independent,,Cafe & coffee,Wandsworth,4.66,3-6 km
+v9c3e366a31,4.7,51.451,0.058,Chain,Mooboo,Bakery & dessert,Greenwich,14.35,10 km+
+v9c73b24806,4.0,51.503,-0.223,Independent,,Cafe & coffee,Hammersmith and Fulham,6.63,6-10 km
+v9c75cac0f6,2.95,51.52,-0.105,Independent,,Cafe & coffee,Islington,2.11,0-3 km
+v9c889df252,3.9,51.436,-0.16,Independent,,Cafe & coffee,Wandsworth,8.24,6-10 km
+v9c8b663568,3.0,51.514,-0.142,Independent,,Cafe & coffee,Westminster,1.23,0-3 km
+v9ca61eeaa4,3.8,51.616,-0.134,Independent,,Cafe & coffee,Enfield,12.06,10 km+
+v9caac513f3,4.5,51.58,-0.033,Independent,,Bakery & dessert,Waltham Forest,10.41,10 km+
+v9d7f7e3f8d,3.9000000000000004,51.56,-0.137,Independent,,Bakery & dessert,Islington,5.87,3-6 km
+v9df2e22009,4.0,51.48,-0.01,Independent,,Cafe & coffee,Greenwich,8.73,6-10 km
+v9e44db838b,3.25,51.582,-0.127,Independent,,Cafe & coffee,Haringey,8.28,6-10 km
+v9e4f67cae6,3.8,51.538,-0.152,Independent,,Cafe & coffee,Camden,3.79,3-6 km
+v9e54ab316e,3.75,51.633,-0.128,Independent,,Cafe & coffee,Enfield,13.94,10 km+
+v9ee0e8a850,5.0,51.519,-0.136,Independent,,Cafe & coffee,Camden,1.41,0-3 km
+v9ee834a6a3,3.8,51.507,-0.247,Independent,,Cafe & coffee,Ealing,8.28,6-10 km
+v9f108b4133,4.4,51.461,-0.111,Independent,,Cafe & coffee,Lambeth,5.28,3-6 km
+v9f5894526f,4.15,51.402,-0.256,Independent,,Cafe & coffee,Kingston upon Thames,14.71,10 km+
+v9f590cc4e7,2.9,51.548,-0.071,Independent,,Cafe & coffee,Hackney,5.99,3-6 km
+v9fa45f8116,3.85,51.521,-0.152,Chain,dom:thehagenproject.com,Cafe & coffee,Westminster,2.26,0-3 km
+v9fc6be1b76,3.9,51.463,-0.115,Independent,,Cafe & coffee,Lambeth,5.01,3-6 km
+v9fe46a370e,4.1,51.513,-0.188,Independent,,Bakery & dessert,Westminster,4.23,3-6 km
+va00b716970,3.8,51.498,-0.306,Independent,,Cafe & coffee,Ealing,12.43,10 km+
+va06a766902,3.5,51.505,-0.306,Independent,,Cafe & coffee,Ealing,12.39,10 km+
+va07360c489,3.5,51.582,-0.199,Independent,,Bakery & dessert,Barnet,9.65,6-10 km
+va079979811,3.65,51.603,-0.19,Independent,,Cafe & coffee,Barnet,11.46,10 km+
+va0f2162d6c,3.2,51.579,-0.241,Independent,,Cafe & coffee,Barnet,11.18,10 km+
+va1357633a7,4.2,51.508,-0.079,Chain,Paul,Cafe & coffee,Tower Hamlets,3.39,3-6 km
+va164298e91,3.5,51.438,-0.128,Independent,,Cafe & coffee,Lambeth,7.7,6-10 km
+va1783afb7b,4.8,51.518,-0.057,Independent,,Cafe & coffee,Tower Hamlets,5.06,3-6 km
+va18945de5e,3.95,51.573,-0.371,Independent,,Cafe & coffee,Harrow,18.4,10 km+
+va1fe1e9b74,3.0,51.509,-0.01,Independent,,Cafe & coffee,Tower Hamlets,8.19,6-10 km
+va20b03893a,4.199999999999999,51.515,-0.176,Independent,,Bakery & dessert,Westminster,3.45,3-6 km
+va22748eb81,4.0,51.431,-0.104,Independent,,Cafe & coffee,Lambeth,8.64,6-10 km
+va22f341000,3.8,51.496,-0.048,Independent,,Cafe & coffee,Southwark,5.69,3-6 km
+va2b00a52ea,5.0,51.524,-0.038,Independent,,Cafe & coffee,Tower Hamlets,6.51,6-10 km
+va2c2539d4b,2.2,51.513,-0.015,Independent,,Bakery & dessert,Tower Hamlets,7.86,6-10 km
+va2d04659a6,4.35,51.513,-0.121,Independent,,Cafe & coffee,Westminster,0.78,0-3 km
+va303e1ef1d,2.2,51.447,-0.199,Independent,,Cafe & coffee,Wandsworth,8.33,6-10 km
+va35b8b5dfc,3.9,51.492,0.071,Chain,Starbucks,Cafe & coffee,Greenwich,13.92,10 km+
+va371b9f520,3.5999999999999996,51.543,-0.056,Independent,,Cafe & coffee,Hackney,6.37,6-10 km
+va3b570f63b,4.45,51.561,0.098,Chain,Kaspa's,Bakery & dessert,Redbridge,16.78,10 km+
+va3c506f53d,3.7,51.524,-0.097,Independent,,Cafe & coffee,Islington,2.82,0-3 km
+va3c85cf83b,3.2,51.531,-0.364,Independent,,Cafe & coffee,Ealing,16.62,10 km+
+va3d660e217,3.05,51.523,-0.125,Independent,,Cafe & coffee,Camden,1.74,0-3 km
+va40099c898,4.35,51.459,-0.166,Chain,Ole & Steen,Bakery & dessert,Wandsworth,5.99,3-6 km
+va43d922e7b,3.6,51.511,-0.068,Independent,,Cafe & coffee,Tower Hamlets,4.18,3-6 km
+va4681a680e,4.6,51.55,-0.165,Chain,WatchHouse,Cafe & coffee,Camden,5.39,3-6 km
+va48f5023b9,3.9,51.558,-0.12,Independent,,Cafe & coffee,Islington,5.64,3-6 km
+va4ab19690d,8.0,51.512,-0.147,Independent,,Cafe & coffee,Westminster,1.43,0-3 km
+va4edaae6ee,3.7,51.556,-0.178,Independent,,Bakery & dessert,Camden,6.42,6-10 km
+va50b369cec,4.45,51.512,-0.125,Independent,,Bakery & dessert,Westminster,0.55,0-3 km
+va53075f292,4.1,51.482,-0.034,Independent,,Bakery & dessert,Lewisham,7.1,6-10 km
+va541f95a44,2.9,51.592,0.028,Independent,,Cafe & coffee,Redbridge,14.33,10 km+
+va56bff8b1d,3.9,51.495,-0.212,Independent,,Bakery & dessert,Hammersmith and Fulham,6.01,6-10 km
+va5765ee83b,6.75,51.512,-0.123,Independent,,Bakery & dessert,Westminster,0.61,0-3 km
+va5af2d11c3,3.8,51.46,-0.13,Independent,,Cafe & coffee,Lambeth,5.26,3-6 km
+va5b9d1f77c,3.7,51.537,-0.061,Independent,,Cafe & coffee,Hackney,5.69,3-6 km
+va5e739ab04,3.7,51.514,-0.084,Independent,,Cafe & coffee,City of London,3.13,3-6 km
+va636dff6f5,4.175000000000001,51.556,-0.177,Chain,dom:thehagenproject.com,Cafe & coffee,Camden,6.39,6-10 km
+va69106492d,3.1,51.409,-0.087,Independent,,Cafe & coffee,Croydon,11.28,10 km+
+va6a3b11d87,3.85,51.541,-0.085,Independent,,Cafe & coffee,Hackney,4.77,3-6 km
+va6bc01449b,3.85,51.509,-0.123,Independent,,Cafe & coffee,Westminster,0.38,0-3 km
+va6edf7276a,3.8,51.47,-0.172,Independent,,Bakery & dessert,Wandsworth,5.16,3-6 km
+va6fa60b72d,4.15,51.525,-0.082,Independent,,Cafe & coffee,Hackney,3.73,3-6 km
+va71d59ab19,3.5,51.517,-0.266,Independent,,Cafe & coffee,Ealing,9.66,6-10 km
+va75ba69647,4.25,51.503,-0.026,Independent,,Cafe & coffee,Tower Hamlets,7.09,6-10 km
+va76956ce6c,3.3,51.419,-0.019,Independent,,Cafe & coffee,Lewisham,12.39,10 km+
+va787d41693,3.5,51.664,-0.082,Independent,,Cafe & coffee,Enfield,17.67,10 km+
+va7ca2d49b1,3.4,51.524,-0.099,Independent,,Cafe & coffee,Islington,2.72,0-3 km
+va87f777635,3.9,51.465,-0.265,Independent,,Cafe & coffee,Richmond upon Thames,10.63,10 km+
+va88427f140,3.9,51.512,-0.135,Independent,,Bakery & dessert,Westminster,0.71,0-3 km
+va8a6434594,4.9,51.41,-0.306,Independent,,Cafe & coffee,Kingston upon Thames,16.44,10 km+
+va900e2c813,4.45,51.518,-0.081,Chain,GAIL's Bakery,Bakery & dessert,City of London,3.46,3-6 km
+va9263e79cc,4.0,51.532,-0.109,Chain,dom:hilton.com,Cafe & coffee,Islington,3.03,3-6 km
+va92f190c79,4.4,51.522,-0.136,Independent,,Cafe & coffee,Camden,1.72,0-3 km
+va9399a37ff,3.8,51.5,-0.307,Independent,,Cafe & coffee,Ealing,12.48,10 km+
+va945bff842,4.1,51.489,0.128,Independent,,Cafe & coffee,Bexley,17.9,10 km+
+va95c5f8a0e,3.97,51.537,-0.249,Independent,,Cafe & coffee,Brent,9.04,6-10 km
+va96447b8cc,3.5,51.57,0.014,Independent,,Bakery & dessert,Waltham Forest,12.06,10 km+
+va9875e4a91,5.95,51.375,-0.046,Independent,,Cafe & coffee,Croydon,15.76,10 km+
+va9e9f3b4d5,4.0,51.498,-0.135,Independent,,Cafe & coffee,Westminster,1.16,0-3 km
+vaa38b6437e,5.0,51.56,-0.399,Independent,,Bakery & dessert,Hillingdon,19.73,10 km+
+vaa49170245,3.8,51.505,-0.194,Independent,,Cafe & coffee,Kensington and Chelsea,4.61,3-6 km
+vaa60b8fed5,4.8,51.502,-0.011,Independent,,Cafe & coffee,Tower Hamlets,8.14,6-10 km
+vaa70380f8d,2.6,51.473,0.171,Independent,,Cafe & coffee,Bexley,21.11,10 km+
+vaa8186b69a,4.175,51.51,-0.222,Chain,Caffè Nero,Cafe & coffee,Hammersmith and Fulham,6.55,6-10 km
+vaa9ae53093,4.2,51.544,-0.058,Independent,,Bakery & dessert,Hackney,6.33,6-10 km
+vaab481cd12,3.4,51.526,-0.264,Independent,,Cafe & coffee,Ealing,9.69,6-10 km
+vaab946c802,3.5,51.523,-0.071,Independent,,Cafe & coffee,Tower Hamlets,4.31,3-6 km
+vab0edde2c0,4.2,51.512,-0.132,Chain,GAIL's Bakery,Bakery & dessert,Westminster,0.59,0-3 km
+vab1be95a55,3.75,51.514,-0.151,Independent,,Cafe & coffee,Westminster,1.77,0-3 km
+vab2a213a3b,2.5,51.39,0.075,Independent,,Cafe & coffee,Bromley,19.2,10 km+
+vab3e96d387,4.7,51.493,-0.234,Chain,Mooboo,Bakery & dessert,Hammersmith and Fulham,7.55,6-10 km
+vab4260d273,4.8,51.512,-0.134,Chain,CoCo,Bakery & dessert,Westminster,0.67,0-3 km
+vab8be787cb,4.0,51.532,-0.107,Independent,,Bakery & dessert,Islington,3.09,3-6 km
+vab9d0e556b,3.8499999999999996,51.588,-0.004,Independent,,Bakery & dessert,Waltham Forest,12.41,10 km+
+vabb36d3e66,3.7,51.49,-0.303,Independent,,Cafe & coffee,Hounslow,12.33,10 km+
+vac0264121a,3.5,51.524,-0.076,Independent,,Bakery & dessert,Tower Hamlets,4.04,3-6 km
+vac1c02baaf,3.6,51.512,-0.127,Independent,,Bakery & dessert,Westminster,0.51,0-3 km
+vac214b54f9,3.9,51.487,-0.112,Independent,,Cafe & coffee,Lambeth,2.52,0-3 km
+vac7eac320a,3.65,51.558,-0.276,Independent,,Cafe & coffee,Brent,11.73,10 km+
+vacb2a0ed98,3.3,51.475,-0.046,Independent,,Cafe & coffee,Lewisham,6.73,6-10 km
+vaccd200b31,2.8,51.47,-0.397,Independent,,Cafe & coffee,Hounslow,19.16,10 km+
+vacdef80a62,3.0,51.517,-0.142,Independent,,Cafe & coffee,Westminster,1.45,0-3 km
+vacf160d781,4.7,51.518,-0.139,Chain,WatchHouse,Cafe & coffee,Westminster,1.41,0-3 km
+vad1e312f40,4.3,51.499,-0.079,Independent,,Cafe & coffee,Southwark,3.52,3-6 km
+vad400b453d,4.0,51.628,0.003,Independent,,Bakery & dessert,Waltham Forest,16.18,10 km+
+vad87f0fd9f,4.3,51.531,-0.038,Independent,,Cafe & coffee,Tower Hamlets,6.77,6-10 km
+vad891beb6b,3.0,51.562,0.148,Independent,,Cafe & coffee,Barking and Dagenham,20.1,10 km+
+vad8c540cd8,3.245,51.504,-0.425,Independent,,Cafe & coffee,Hillingdon,20.66,10 km+
+vadb8bbd329,4.85,51.492,-0.256,Independent,,Bakery & dessert,Hounslow,9.07,6-10 km
+vadd9505a84,4.199999999999999,51.5,-0.13,Independent,,Cafe & coffee,Westminster,0.84,0-3 km
+vadd9838818,4.2,51.569,0.009,Independent,,Cafe & coffee,Waltham Forest,11.71,10 km+
+vae38381656,2.5,51.585,-0.021,Independent,,Cafe & coffee,Waltham Forest,11.37,10 km+
+vae55c709aa,3.625,51.524,-0.07,Independent,,Cafe & coffee,Tower Hamlets,4.42,3-6 km
+vaea9a0af85,3.8,51.378,-0.156,Independent,,Cafe & coffee,Sutton,14.5,10 km+
+vaeb2fb0c5f,3.5,51.492,-0.193,Independent,,Cafe & coffee,Kensington and Chelsea,4.84,3-6 km
+vaeeba09b18,2.0,51.537,0.037,Independent,,Cafe & coffee,Newham,11.92,10 km+
+vaf1209e66f,4.3,51.525,-0.081,Independent,,Cafe & coffee,Hackney,3.79,3-6 km
+vaf32ef80af,4.0,51.514,-0.122,Independent,,Cafe & coffee,Westminster,0.84,0-3 km
+vaf52a39624,3.85,51.409,-0.306,Independent,,Cafe & coffee,Kingston upon Thames,16.51,10 km+
+vaf6ccb4b61,4.5,51.514,-0.131,Independent,,Cafe & coffee,Westminster,0.77,0-3 km
+vaf77940eb7,3.0,51.451,0.179,Independent,,Cafe & coffee,Bexley,22.22,10 km+
+vafb41124bc,3.95,51.531,-0.191,Independent,,Cafe & coffee,Westminster,5.11,3-6 km
+vafca0732bf,3.5,51.518,0.013,Independent,,Cafe & coffee,Newham,9.86,6-10 km
+vafd794d0a9,3.85,51.404,-0.256,Independent,,Cafe & coffee,Kingston upon Thames,14.53,10 km+
+vafdf43734d,4.0,51.526,-0.315,Independent,,Cafe & coffee,Ealing,13.17,10 km+
+vb01b945acf,3.5,51.511,-0.086,Chain,Blank Street Coffee,Cafe & coffee,City of London,2.93,0-3 km
+vb03dda6388,3.0,51.531,0.118,Independent,,Cafe & coffee,Barking and Dagenham,17.28,10 km+
+vb0677d39a1,2.9,51.499,-0.143,Independent,,Cafe & coffee,Westminster,1.41,0-3 km
+vb07c79425b,2.95,51.519,-0.063,Chain,Pure,Cafe & coffee,Tower Hamlets,4.68,3-6 km
+vb07dd2e36b,4.8,51.518,-0.14,Independent,,Cafe & coffee,Westminster,1.45,0-3 km
+vb0973d478b,3.5,51.538,-0.078,Independent,,Cafe & coffee,Hackney,4.85,3-6 km
+vb10c898d8e,3.5,51.518,-0.089,Chain,Blank Street Coffee,Cafe & coffee,City of London,2.94,0-3 km
+vb14f54eb51,5.0,51.482,-0.146,Independent,,Bakery & dessert,Wandsworth,3.09,3-6 km
+vb1ba2db4fb,3.55,51.542,-0.146,Chain,Blank Street Coffee,Cafe & coffee,Camden,4.04,3-6 km
+vb1d7b133ad,4.3,51.614,-0.276,Independent,,Cafe & coffee,Barnet,15.69,10 km+
+vb20108f498,4.5,51.515,-0.127,Independent,,Cafe & coffee,Westminster,0.85,0-3 km
+vb296e113d4,3.15,51.511,-0.326,Independent,,Cafe & coffee,Ealing,13.78,10 km+
+vb2b90a4391,4.0,51.574,0.168,Independent,,Bakery & dessert,Havering,21.85,10 km+
+vb2d969485a,3.7,51.434,0.103,Independent,,Cafe & coffee,Bexley,17.99,10 km+
+vb2e8c167cc,3.25,51.569,-0.124,Independent,,Cafe & coffee,Islington,6.84,6-10 km
+vb311a1fa49,4.59,51.487,-0.197,Independent,,Cafe & coffee,Hammersmith and Fulham,5.32,3-6 km
+vb328728b12,4.575,51.566,-0.11,Independent,,Cafe & coffee,Islington,6.62,6-10 km
+vb371679c74,4.5,51.463,0.104,Independent,,Bakery & dessert,Bexley,16.85,10 km+
+vb3b5a22522,3.8,51.527,-0.214,Independent,,Cafe & coffee,Kensington and Chelsea,6.37,6-10 km
+vb3f57c3922,4.9,51.541,0.001,Independent,,Cafe & coffee,Newham,9.7,6-10 km
+vb428d27fd6,3.0,51.474,-0.109,Independent,,Cafe & coffee,Lambeth,3.93,3-6 km
+vb461d670d1,3.5,51.438,-0.232,Independent,,Cafe & coffee,Wandsworth,10.57,10 km+
+vb4f199dc18,5.45,51.553,-0.293,Independent,,Bakery & dessert,Brent,12.55,10 km+
+vb4f31bd28b,3.7,51.449,-0.04,Independent,,Cafe & coffee,Lewisham,8.9,6-10 km
+vb5020178cf,5.0,51.506,-0.144,Independent,,Cafe & coffee,Westminster,1.14,0-3 km
+vb5043a04c5,7.325,51.497,-0.169,Independent,,Cafe & coffee,Kensington and Chelsea,3.09,3-6 km
+vb51bdd7a74,3.0,51.439,-0.106,Independent,,Cafe & coffee,Lambeth,7.74,6-10 km
+vb53db3328a,2.0,51.534,-0.22,Independent,,Cafe & coffee,Brent,7.06,6-10 km
+vb57b9cc932,3.5,51.575,-0.013,Independent,,Cafe & coffee,Waltham Forest,10.95,10 km+
+vb5b0a2b03b,3.85,51.511,-0.127,Independent,,Cafe & coffee,Westminster,0.4,0-3 km
+vb5bd05c730,3.75,51.404,0.017,Independent,,Cafe & coffee,Bromley,15.26,10 km+
+vb5c232c2df,4.5,51.513,-0.179,Independent,,Cafe & coffee,Westminster,3.61,3-6 km
+vb5e8847840,5.5,51.505,-0.091,Independent,,Cafe & coffee,Southwark,2.57,0-3 km
+vb6181f85ff,4.4,51.581,-0.018,Independent,,Cafe & coffee,Waltham Forest,11.18,10 km+
+vb63a603a65,3.8,51.568,0.011,Independent,,Cafe & coffee,Waltham Forest,11.76,10 km+
+vb640e8d838,4.4,51.515,-0.177,Independent,,Cafe & coffee,Westminster,3.52,3-6 km
+vb64516dc8c,3.75,51.537,-0.141,Independent,,Bakery & dessert,Camden,3.41,3-6 km
+vb66f5ea7ac,3.8,51.481,-0.009,Independent,,Cafe & coffee,Greenwich,8.76,6-10 km
+vb687b4c67e,4.0,51.493,-0.147,Independent,,Cafe & coffee,Westminster,2.08,0-3 km
+vb692282e70,2.3,51.61,0.046,Independent,,Cafe & coffee,Redbridge,16.6,10 km+
+vb6c06f580d,3.5,51.421,-0.319,Independent,,Cafe & coffee,Richmond upon Thames,16.39,10 km+
+vb6c5487429,3.9,51.524,-0.084,Independent,,Cafe & coffee,Hackney,3.56,3-6 km
+vb6ecf57469,3.0,51.493,0.063,Independent,,Cafe & coffee,Greenwich,13.36,10 km+
+vb749745d40,2.75,51.513,-0.015,Chain,Greggs,Bakery & dessert,Tower Hamlets,7.86,6-10 km
+vb760babd5e,5.5,51.525,-0.08,Independent,,Bakery & dessert,Hackney,3.85,3-6 km
+vb770fc568a,4.5,51.539,0.081,Independent,,Bakery & dessert,Barking and Dagenham,14.93,10 km+
+vb7e269bba7,3.6,51.593,0.027,Independent,,Cafe & coffee,Redbridge,14.35,10 km+
+vb7e64f3bab,4.99,51.493,-0.195,Chain,Greene King,Cafe & coffee,Kensington and Chelsea,4.94,3-6 km
+vb81746664e,5.0,51.548,-0.141,Independent,,Bakery & dessert,Camden,4.6,3-6 km
+vb81a96bab2,3.9,51.522,-0.046,Independent,,Cafe & coffee,Tower Hamlets,5.91,3-6 km
+vb852456e4d,3.3,51.529,-0.282,Independent,,Cafe & coffee,Ealing,10.98,10 km+
+vb852f505a7,6.75,51.499,-0.163,Independent,,Cafe & coffee,Westminster,2.62,0-3 km
+vb881ecd99b,4.575,51.413,-0.125,Independent,,Cafe & coffee,Croydon,10.48,10 km+
+vb8930bd74c,3.0,51.548,-0.107,Independent,,Cafe & coffee,Islington,4.73,3-6 km
+vb8c99592a6,4.5,51.5,-0.316,Independent,,Cafe & coffee,Ealing,13.11,10 km+
+vb90fa2c4ed,3.725,51.541,-0.299,Independent,,Cafe & coffee,Brent,12.47,10 km+
+vb926ba13e0,3.0,51.44,-0.126,Independent,,Cafe & coffee,Lambeth,7.48,6-10 km
+vb9abea89e5,3.2,51.455,0.04,Independent,,Cafe & coffee,Greenwich,13.03,10 km+
+vb9ae914178,3.75,51.505,-0.095,Independent,,Cafe & coffee,Southwark,2.3,0-3 km
+vb9b0a907e9,3.9,51.571,-0.01,Independent,,Cafe & coffee,Waltham Forest,10.81,10 km+
+vb9b917b9ee,3.55,51.514,-0.303,Chain,Blank Street Coffee,Cafe & coffee,Ealing,12.2,10 km+
+vb9c3edca2c,4.0,51.512,-0.188,Independent,,Cafe & coffee,Westminster,4.21,3-6 km
+vb9d069c580,3.8,51.405,-0.342,Independent,,Cafe & coffee,Richmond upon Thames,18.73,10 km+
+vb9d2679a3c,3.675,51.547,-0.055,Independent,,Cafe & coffee,Hackney,6.7,6-10 km
+vb9e408c452,3.8,51.538,-0.045,Independent,,Bakery & dessert,Hackney,6.68,6-10 km
+vba213e5f25,3.35,51.511,-0.075,Independent,,Cafe & coffee,City of London,3.69,3-6 km
+vba2903269c,4.2,51.507,-0.207,Independent,,Cafe & coffee,Kensington and Chelsea,5.5,3-6 km
+vba5655c1aa,3.0,51.563,-0.198,Independent,,Cafe & coffee,Barnet,7.87,6-10 km
+vba6b8bad30,3.95,51.551,0.075,Independent,,Bakery & dessert,Redbridge,14.9,10 km+
+vba6feb6dde,3.6,51.468,-0.069,Independent,,Cafe & coffee,Southwark,5.99,3-6 km
+vba7b25b38b,4.0,51.494,-0.182,Chain,GAIL's Bakery,Bakery & dessert,Kensington and Chelsea,4.05,3-6 km
+vba99483d99,4.2,51.532,-0.059,Independent,,Cafe & coffee,Tower Hamlets,5.51,3-6 km
+vbab7a97ee2,3.0,51.586,-0.095,Independent,,Cafe & coffee,Haringey,9.02,6-10 km
+vbb441548b5,5.25,51.535,-0.182,Independent,,Cafe & coffee,Westminster,4.86,3-6 km
+vbb6bc43e32,4.0,51.539,-0.057,Independent,,Cafe & coffee,Hackney,6.04,6-10 km
+vbbc84e05f7,3.65,51.401,0.117,Independent,,Cafe & coffee,Bromley,20.71,10 km+
+vbbc8de82c2,3.0,51.606,-0.34,Independent,,Cafe & coffee,Harrow,18.37,10 km+
+vbbf8be9174,3.6,51.44,-0.332,Independent,,Cafe & coffee,Richmond upon Thames,16.04,10 km+
+vbc1995cc24,5.45,51.487,-0.095,Independent,,Bakery & dessert,Southwark,3.21,3-6 km
+vbc33fd19b8,3.5,51.515,-0.13,Chain,Blank Street Coffee,Cafe & coffee,Westminster,0.86,0-3 km
+vbc613c97c1,4.3,51.525,-0.073,Independent,,Cafe & coffee,Tower Hamlets,4.28,3-6 km
+vbcab48d27d,4.75,51.537,-0.062,Independent,,Cafe & coffee,Hackney,5.63,3-6 km
+vbd09ef4cc9,4.0,51.482,-0.214,Independent,,Cafe & coffee,Hammersmith and Fulham,6.62,6-10 km
+vbda9824806,3.0,51.505,-0.093,Independent,,Cafe & coffee,Southwark,2.43,0-3 km
+vbdcb25bfe7,5.25,51.518,-0.122,Independent,,Bakery & dessert,Camden,1.24,0-3 km
+vbde47401d2,4.5,51.465,-0.014,Independent,,Cafe & coffee,Lewisham,9.2,6-10 km
+vbe79296a0d,4.0,51.52,-0.075,Chain,Grind,Cafe & coffee,Tower Hamlets,3.93,3-6 km
+vbe9e231ae4,2.5,51.507,-0.357,Independent,,Cafe & coffee,Ealing,15.93,10 km+
+vbea980cff2,4.4,51.498,-0.143,Chain,Notes,Cafe & coffee,Westminster,1.48,0-3 km
+vbed5b63169,3.8,51.478,-0.149,Independent,,Cafe & coffee,Wandsworth,3.58,3-6 km
+vbeeda5acbb,4.35,51.542,-0.18,Independent,,Cafe & coffee,Camden,5.28,3-6 km
+vbf2c2e6934,2.8,51.465,0.133,Independent,,Cafe & coffee,Bexley,18.73,10 km+
+vbf9c911dfe,3.9,51.514,-0.15,Independent,,Bakery & dessert,Westminster,1.71,0-3 km
+vc00e3d1bde,4.875,51.52,-0.168,Chain,Caffè Nero,Cafe & coffee,Westminster,3.12,3-6 km
+vc023abeb7b,3.8,51.478,-0.012,Independent,,Cafe & coffee,Greenwich,8.68,6-10 km
+vc0438fc2b5,4.050000000000001,51.482,-0.011,Chain,Ole & Steen,Bakery & dessert,Greenwich,8.59,6-10 km
+vc0ad51205a,3.75,51.561,0.147,Independent,,Bakery & dessert,Barking and Dagenham,20.0,10 km+
+vc0db2f1a57,3.15,51.593,0.181,Independent,,Cafe & coffee,Havering,23.47,10 km+
+vc0f8fbafee,3.35,51.58,-0.337,Independent,,Cafe & coffee,Harrow,16.62,10 km+
+vc100726ee2,3.9,51.486,0.007,Independent,,Cafe & coffee,Greenwich,9.67,6-10 km
+vc12ad8eea0,3.9,51.508,-0.109,Independent,,Bakery & dessert,Lambeth,1.31,0-3 km
+vc151800be6,3.95,51.594,-0.38,Independent,,Cafe & coffee,Harrow,19.99,10 km+
+vc1776c9e2b,3.85,51.385,-0.263,Independent,,Cafe & coffee,Kingston upon Thames,16.52,10 km+
+vc1c35a9b8c,4.5,51.515,-0.151,Independent,,Cafe & coffee,Westminster,1.82,0-3 km
+vc20e2a04cc,3.75,51.534,-0.105,Independent,,Cafe & coffee,Islington,3.35,3-6 km
+vc213be0926,1.69,51.516,-0.478,Independent,,Cafe & coffee,Hillingdon,24.36,10 km+
+vc2332c0fd7,4.15,51.597,-0.335,Chain,Costa Coffee,Cafe & coffee,Harrow,17.5,10 km+
+vc26706c9c7,4.2,51.425,-0.164,Independent,,Cafe & coffee,Wandsworth,9.49,6-10 km
+vc27155bdb0,4.5,51.495,-0.075,Independent,,Cafe & coffee,Southwark,3.92,3-6 km
+vc278345b57,4.0,51.524,-0.076,Independent,,Cafe & coffee,Tower Hamlets,4.04,3-6 km
+vc29911434f,3.8,51.501,-0.193,Independent,,Cafe & coffee,Kensington and Chelsea,4.59,3-6 km
+vc30d15bcd6,3.4,51.632,-0.128,Independent,,Cafe & coffee,Enfield,13.83,10 km+
+vc343524887,2.19,51.486,-0.435,Independent,,Cafe & coffee,Hillingdon,21.48,10 km+
+vc343f0ca0b,4.0,51.525,0.125,Independent,,Cafe & coffee,Barking and Dagenham,17.68,10 km+
+vc386eb707b,3.8,51.554,-0.113,Independent,,Cafe & coffee,Islington,5.27,3-6 km
+vc392dc15ed,3.15,51.501,-0.333,Independent,,Cafe & coffee,Ealing,14.28,10 km+
+vc39f49ca67,4.25,51.568,-0.185,Independent,,Cafe & coffee,Barnet,7.81,6-10 km
+vc3aa8fd993,4.225,51.509,-0.136,Independent,,Cafe & coffee,Westminster,0.6,0-3 km
+vc3d3342abe,3.5,51.507,-0.096,Independent,,Cafe & coffee,Southwark,2.21,0-3 km
+vc3e61cb30c,3.2,51.473,-0.162,Independent,,Cafe & coffee,Wandsworth,4.5,3-6 km
+vc41827fd93,5.050000000000001,51.526,-0.129,Chain,Caffè Nero,Cafe & coffee,Camden,2.07,0-3 km
+vc41b7bdb87,3.6,51.4,-0.163,Independent,,Cafe & coffee,Merton,12.17,10 km+
+vc42f928252,3.45,51.511,-0.305,Independent,,Cafe & coffee,Ealing,12.32,10 km+
+vc43f5e44a8,3.95,51.652,-0.077,Chain,Creams,Bakery & dessert,Enfield,16.43,10 km+
+vc44b90e68c,4.25,51.517,-0.141,Independent,,Cafe & coffee,Westminster,1.41,0-3 km
+vc4bade09a8,4.0,51.506,-0.091,Independent,,Cafe & coffee,Southwark,2.56,0-3 km
+vc4c78cfc3b,4.95,51.494,-0.169,Independent,,Cafe & coffee,Kensington and Chelsea,3.23,3-6 km
+vc50434c19b,3.45,51.488,-0.141,Independent,,Cafe & coffee,Westminster,2.34,0-3 km
+vc50fb512bf,4.39,51.536,-0.104,Independent,,Bakery & dessert,Islington,3.58,3-6 km
+vc58a7d3873,3.6,51.559,0.114,Independent,,Cafe & coffee,Redbridge,17.75,10 km+
+vc593121951,5.3,51.493,-0.14,Independent,,Cafe & coffee,Westminster,1.81,0-3 km
+vc5ad882547,2.75,51.537,-0.117,Independent,,Cafe & coffee,Islington,3.37,3-6 km
+vc5df768b1b,3.5,51.606,-0.187,Independent,,Cafe & coffee,Barnet,11.69,10 km+
+vc6088e8f9a,5.65,51.514,-0.087,Independent,,Cafe & coffee,City of London,2.93,0-3 km
+vc627d3152a,4.4,51.516,-0.109,Independent,,Cafe & coffee,City of London,1.62,0-3 km
+vc65cdd941a,2.95,51.555,0.073,Independent,,Cafe & coffee,Redbridge,14.92,10 km+
+vc674760d89,3.4,51.49,-0.213,Independent,,Cafe & coffee,Hammersmith and Fulham,6.23,6-10 km
+vc6857aee5d,4.45,51.509,-0.134,Chain,Costa Coffee,Cafe & coffee,Westminster,0.47,0-3 km
+vc6a2e44b46,3.6,51.515,-0.136,Chain,Blank Street Coffee,Cafe & coffee,Westminster,1.02,0-3 km
+vc6e29d4657,6.8,51.499,-0.157,Independent,,Cafe & coffee,Westminster,2.23,0-3 km
+vc6f6d4b52e,4.25,51.601,-0.318,Chain,Costa Coffee,Cafe & coffee,Harrow,16.81,10 km+
+vc7255dbeee,3.9,51.541,-0.158,Independent,,Cafe & coffee,Camden,4.28,3-6 km
+vc7597204fe,5.45,51.507,-0.123,Chain,Starbucks,Cafe & coffee,Westminster,0.34,0-3 km
+vc771661a57,3.625,51.58,0.182,Independent,,Cafe & coffee,Havering,22.99,10 km+
+vc79ae3fc89,3.7,51.445,-0.166,Independent,,Cafe & coffee,Wandsworth,7.42,6-10 km
+vc82e65a23f,3.95,51.548,-0.008,Independent,,Bakery & dessert,Newham,9.47,6-10 km
+vc8381f38ad,3.5,51.458,-0.149,Independent,,Cafe & coffee,Wandsworth,5.68,3-6 km
+vc884842b72,4.6,51.422,-0.052,Independent,,Cafe & coffee,Bromley,10.84,10 km+
+vc894b49209,4.4,51.513,-0.103,Independent,,Cafe & coffee,City of London,1.83,0-3 km
+vc8c167a86b,4.25,51.559,-0.143,Independent,,Cafe & coffee,Camden,5.82,3-6 km
+vc8c1b07406,4.0,51.559,-0.382,Independent,,Cafe & coffee,Hillingdon,18.57,10 km+
+vc91fe6e4b9,3.9,51.511,-0.127,Independent,,Bakery & dessert,Westminster,0.4,0-3 km
+vc92062732a,4.2,51.51,-0.195,Chain,dom:badiani1932.com,Bakery & dessert,Kensington and Chelsea,4.68,3-6 km
+vc920cc70cd,3.35,51.456,-0.003,Independent,,Cafe & coffee,Lewisham,10.38,10 km+
+vc92f5f3620,3.4,51.492,-0.256,Independent,,Bakery & dessert,Hounslow,9.07,6-10 km
+vc93311942a,2.45,51.512,-0.098,Independent,,Cafe & coffee,City of London,2.13,0-3 km
+vc94a447e13,3.9,51.581,-0.336,Chain,Muffin Break,Cafe & coffee,Harrow,16.62,10 km+
+vc997ed74f1,3.95,51.487,0.091,Independent,,Cafe & coffee,Greenwich,15.37,10 km+
+vc9a2702153,4.35,51.549,-0.171,Independent,,Bakery & dessert,Camden,5.51,3-6 km
+vc9ab36bce0,3.4,51.576,-0.397,Independent,,Cafe & coffee,Hillingdon,20.2,10 km+
+vc9aee6b1ac,3.9749999999999996,51.456,0.146,Chain,Starbucks,Cafe & coffee,Bexley,19.87,10 km+
+vc9b82acdc3,4.75,51.512,-0.124,Independent,,Cafe & coffee,Westminster,0.57,0-3 km
+vca429449b0,3.3,51.403,0.015,Chain,GAIL's Bakery,Bakery & dessert,Bromley,15.26,10 km+
+vca4dfa343d,4.0,51.522,-0.114,Independent,,Bakery & dessert,Camden,1.88,0-3 km
+vca6a8fa2f9,4.25,51.53,-0.186,Independent,,Cafe & coffee,Westminster,4.76,3-6 km
+vca6d33c80f,3.8,51.446,-0.086,Independent,,Cafe & coffee,Southwark,7.41,6-10 km
+vca76a76b11,3.5,51.574,0.161,Independent,,Cafe & coffee,Havering,21.39,10 km+
+vca8ab7fcf3,3.0,51.344,-0.062,Independent,,Cafe & coffee,Croydon,18.71,10 km+
+vca8bb5e92a,4.7,51.374,-0.1,Chain,CoCo,Cafe & coffee,Croydon,14.93,10 km+
+vcab2c22cd5,2.8,51.576,-0.37,Independent,,Cafe & coffee,Harrow,18.48,10 km+
+vcb0f51af4b,3.6,51.462,-0.113,Independent,,Bakery & dessert,Lambeth,5.14,3-6 km
+vcb6eccc5cd,2.2,51.432,0.03,Independent,,Cafe & coffee,Lewisham,13.8,10 km+
+vcbb79a6081,3.8,51.53,-0.116,Independent,,Cafe & coffee,Islington,2.64,0-3 km
+vcbd48ee296,4.25,51.495,-0.173,Independent,,Bakery & dessert,Kensington and Chelsea,3.43,3-6 km
+vcbd9fab29f,3.95,51.515,-0.163,Chain,Creams,Bakery & dessert,Westminster,2.59,0-3 km
+vcbe9b57ec1,4.8,51.527,-0.081,Independent,,Cafe & coffee,Hackney,3.91,3-6 km
+vcbf629ab0d,5.5,51.495,-0.173,Independent,,Cafe & coffee,Kensington and Chelsea,3.43,3-6 km
+vcc20bb01d9,3.95,51.45,-0.239,Independent,,Cafe & coffee,Wandsworth,10.02,10 km+
+vcc330d6b74,2.0,51.513,-0.057,Independent,,Cafe & coffee,Tower Hamlets,4.96,3-6 km
+vcc7afc1ca4,3.25,51.51,-0.187,Independent,,Cafe & coffee,Westminster,4.12,3-6 km
+vcc8f0efc1b,3.125,51.44,-0.387,Independent,,Cafe & coffee,Hounslow,19.51,10 km+
+vccdfc09f9f,4.0,51.524,-0.072,Independent,,Cafe & coffee,Tower Hamlets,4.29,3-6 km
+vcd0441d082,3.8,51.501,-0.023,Chain,dom:accor.com,Cafe & coffee,Tower Hamlets,7.32,6-10 km
+vcd1c877fac,4.2,51.526,-0.125,Independent,,Cafe & coffee,Camden,2.07,0-3 km
+vcd4582ee88,3.85,51.583,-0.022,Independent,,Cafe & coffee,Waltham Forest,11.16,10 km+
+vcd66cbee8b,4.75,51.512,-0.382,Independent,,Cafe & coffee,Ealing,17.67,10 km+
+vcd68a3db5d,4.525,51.524,-0.072,Independent,,Cafe & coffee,Tower Hamlets,4.29,3-6 km
+vcd799b9f30,4.225,51.581,-0.334,Independent,,Bakery & dessert,Harrow,16.5,10 km+
+vcd824664fa,4.4,51.425,-0.357,Independent,,Cafe & coffee,Richmond upon Thames,18.37,10 km+
+vcd8cd404b4,4.5,51.514,-0.204,Independent,,Cafe & coffee,Kensington and Chelsea,5.35,3-6 km
+vcd9bee65d3,3.8,51.5,-0.107,Independent,,Cafe & coffee,Southwark,1.66,0-3 km
+vcda995d4dd,3.9,51.481,-0.144,Chain,Blank Street Coffee,Cafe & coffee,Wandsworth,3.14,3-6 km
+vcdd1609084,3.645,51.36,-0.15,Independent,,Cafe & coffee,Sutton,16.43,10 km+
+vce0df11c79,4.8,51.499,-0.157,Independent,,Cafe & coffee,Westminster,2.23,0-3 km
+vce20a5a8c7,3.5,51.536,-0.311,Independent,,Cafe & coffee,Ealing,13.12,10 km+
+vce271df826,3.2,51.494,-0.242,Independent,,Cafe & coffee,Hammersmith and Fulham,8.08,6-10 km
+vce6d787e7f,3.2,51.57,0.128,Independent,,Bakery & dessert,Redbridge,19.09,10 km+
+vce900caaf1,3.65,51.471,-0.329,Independent,,Cafe & coffee,Hounslow,14.56,10 km+
+vcea5e2b168,2.7,51.582,-0.09,Independent,,Cafe & coffee,Haringey,8.69,6-10 km
+vced4a03680,3.3,51.605,-0.185,Independent,,Cafe & coffee,Barnet,11.54,10 km+
+vcee4db8d53,2.4,51.582,-0.42,Independent,,Cafe & coffee,Hillingdon,21.93,10 km+
+vcf55b64c3a,3.49,51.561,0.098,Independent,,Cafe & coffee,Redbridge,16.78,10 km+
+vcf5e97e48a,4.3,51.518,-0.078,Independent,,Cafe & coffee,City of London,3.66,3-6 km
+vcf9098293e,4.6,51.511,-0.319,Independent,,Cafe & coffee,Ealing,13.29,10 km+
+vcf964aae8b,4.65,51.565,-0.106,Independent,,Cafe & coffee,Islington,6.57,6-10 km
+vcf9cbbad2e,4.0,51.541,-0.004,Independent,,Cafe & coffee,Newham,9.38,6-10 km
+vcf9e303b60,5.5,51.518,-0.116,Chain,Heytea,Bakery & dessert,Camden,1.43,0-3 km
+vcf9e841703,3.45,51.524,-0.105,Independent,,Cafe & coffee,Islington,2.43,0-3 km
+vcfc3a2d293,3.175,51.504,-0.088,Independent,,Cafe & coffee,Southwark,2.79,0-3 km
+vcfe838b190,3.75,51.493,-0.177,Independent,,Bakery & dessert,Kensington and Chelsea,3.77,3-6 km
+vd0293bf388,5.95,51.469,-0.361,Chain,dom:heavenlydesserts.co.uk,Bakery & dessert,Hounslow,16.76,10 km+
+vd0335b9636,5.5,51.488,-0.01,Independent,,Cafe & coffee,Tower Hamlets,8.47,6-10 km
+vd075b9b980,3.25,51.525,-0.071,Independent,,Bakery & dessert,Tower Hamlets,4.4,3-6 km
+vd082560f85,3.9,51.498,-0.217,Independent,,Bakery & dessert,Hammersmith and Fulham,6.29,6-10 km
+vd0f5a61de3,4.6,51.501,-0.193,Independent,,Bakery & dessert,Kensington and Chelsea,4.59,3-6 km
+vd10cc66d66,3.95,51.433,-0.104,Independent,,Cafe & coffee,Lambeth,8.42,6-10 km
+vd15953894e,5.35,51.49,-0.213,Independent,,Cafe & coffee,Hammersmith and Fulham,6.23,6-10 km
+vd15b7844d9,3.75,51.582,-0.033,Independent,,Cafe & coffee,Waltham Forest,10.58,10 km+
+vd19c0f3543,3.8,51.582,-0.018,Independent,,Cafe & coffee,Waltham Forest,11.26,10 km+
+vd1b3f44f06,3.6,51.517,-0.12,Chain,Blank Street Coffee,Cafe & coffee,Camden,1.2,0-3 km
+vd1cf3693d4,3.0,51.533,-0.08,Independent,,Cafe & coffee,Hackney,4.37,3-6 km
+vd1dc04daeb,3.5,51.461,-0.175,Independent,,Cafe & coffee,Wandsworth,6.11,6-10 km
+vd1dfc24cbd,4.4,51.482,-0.009,Chain,Crosstown,Bakery & dessert,Greenwich,8.72,6-10 km
+vd1e2e82066,3.0,51.576,0.182,Independent,,Cafe & coffee,Havering,22.84,10 km+
+vd20332e4a3,4.74,51.505,-0.1,Chain,Black Sheep Coffee,Cafe & coffee,Southwark,1.95,0-3 km
+vd25c8a7fdd,3.5,51.48,-0.199,Independent,,Cafe & coffee,Hammersmith and Fulham,5.81,3-6 km
+vd25dcdb5da,3.2,51.444,-0.345,Independent,,Cafe & coffee,Richmond upon Thames,16.66,10 km+
+vd2b479b3e4,4.2,51.476,-0.037,Independent,,Cafe & coffee,Lewisham,7.21,6-10 km
+vd2fcfda52e,3.8,51.526,-0.123,Independent,,Cafe & coffee,Camden,2.09,0-3 km
+vd301cb1394,4.3,51.544,-0.023,Independent,,Cafe & coffee,Hackney,8.34,6-10 km
+vd345a1c841,4.7,51.519,-0.15,Chain,WatchHouse,Cafe & coffee,Westminster,2.01,0-3 km
+vd351d0f0ef,4.1,51.598,-0.257,Independent,,Cafe & coffee,Barnet,13.48,10 km+
+vd351fd71f7,3.5,51.501,-0.082,Independent,,Cafe & coffee,Southwark,3.26,3-6 km
+vd367dabd30,3.4,51.527,-0.084,Independent,,Cafe & coffee,Hackney,3.74,3-6 km
+vd3efb218a4,3.8,51.374,-0.093,Independent,,Cafe & coffee,Croydon,15.0,10 km+
+vd439771ad0,3.6,51.5,-0.193,Independent,,Cafe & coffee,Kensington and Chelsea,4.61,3-6 km
+vd474cbedfb,3.95,51.518,-0.102,Independent,,Cafe & coffee,City of London,2.14,0-3 km
+vd48bed2c1b,3.6,51.506,-0.017,Chain,Blank Street Coffee,Cafe & coffee,Tower Hamlets,7.7,6-10 km
+vd4bb50ddfa,3.0,51.553,0.054,Independent,,Bakery & dessert,Newham,13.61,10 km+
+vd4ff207517,3.55,51.595,-0.384,Independent,,Cafe & coffee,Harrow,20.29,10 km+
+vd4ff8fe8ad,3.6,51.537,-0.044,Independent,,Cafe & coffee,Tower Hamlets,6.69,6-10 km
+vd50f7caab3,3.95,51.5,-0.2,Independent,,Cafe & coffee,Kensington and Chelsea,5.08,3-6 km
+vd5486613d5,4.0,51.524,-0.03,Independent,,Cafe & coffee,Tower Hamlets,7.04,6-10 km
+vd553e93801,3.9,51.507,-0.206,Independent,,Bakery & dessert,Kensington and Chelsea,5.44,3-6 km
+vd5705a521e,5.0,51.511,-0.119,Independent,,Bakery & dessert,Westminster,0.73,0-3 km
+vd58ac4eb51,3.8,51.522,-0.21,Independent,,Bakery & dessert,Kensington and Chelsea,5.94,3-6 km
+vd5a212e4ee,3.15,51.529,-0.049,Independent,,Cafe & coffee,Tower Hamlets,5.98,3-6 km
+vd5c6bce41b,3.75,51.369,-0.296,Independent,,Cafe & coffee,Kingston upon Thames,19.3,10 km+
+vd5ddd5f4e4,4.4,51.518,-0.074,Independent,,Cafe & coffee,Tower Hamlets,3.92,3-6 km
+vd62b5549d5,3.2,51.53,-0.133,Independent,,Cafe & coffee,Camden,2.53,0-3 km
+vd6593ab0c0,3.9,51.517,-0.129,Chain,Blank Street Coffee,Cafe & coffee,Camden,1.07,0-3 km
+vd67597756f,4.25,51.468,-0.09,Independent,,Cafe & coffee,Southwark,5.1,3-6 km
+vd6aa748c11,4.0,51.413,-0.184,Independent,,Cafe & coffee,Merton,11.18,10 km+
+vd6b4c6a674,3.25,51.511,0.011,Independent,,Cafe & coffee,Newham,9.65,6-10 km
+vd6c074d058,4.9,51.569,-0.124,Independent,,Cafe & coffee,Islington,6.84,6-10 km
+vd6cef1f183,3.0,51.471,-0.354,Independent,,Cafe & coffee,Hounslow,16.23,10 km+
+vd708e3fb80,3.58,51.52,-0.07,Independent,,Cafe & coffee,Tower Hamlets,4.25,3-6 km
+vd73e5c97ab,2.8,51.591,-0.07,Independent,,Cafe & coffee,Haringey,10.11,10 km+
+vd751bdd393,4.3,51.525,-0.214,Independent,,Bakery & dessert,Kensington and Chelsea,6.3,6-10 km
+vd756da1c57,2.0,51.512,-0.127,Independent,,Cafe & coffee,Westminster,0.51,0-3 km
+vd7663b363a,3.45,51.541,-0.197,Chain,Creams,Bakery & dessert,Brent,6.09,6-10 km
+vd76861a6b8,4.9,51.493,-0.252,Independent,,Cafe & coffee,Hounslow,8.78,6-10 km
+vd79e9970b4,4.0,51.463,-0.303,Independent,,Cafe & coffee,Richmond upon Thames,13.14,10 km+
+vd80a06f550,4.75,51.507,-0.108,Independent,,Cafe & coffee,Southwark,1.38,0-3 km
+vd88eb5f2fe,3.35,51.49,-0.206,Independent,,Cafe & coffee,Hammersmith and Fulham,5.77,3-6 km
+vd890cec3f2,3.5,51.498,-0.025,Independent,,Cafe & coffee,Tower Hamlets,7.22,6-10 km
+vd8a932c35d,4.5,51.516,-0.151,Independent,,Cafe & coffee,Westminster,1.87,0-3 km
+vd8cb3d5ae0,4.5,51.578,0.207,Independent,,Cafe & coffee,Havering,24.55,10 km+
+vd8eada6f26,3.85,51.521,-0.21,Independent,,Cafe & coffee,Kensington and Chelsea,5.91,3-6 km
+vd8f005c8b2,3.6,51.493,-0.159,Independent,,Cafe & coffee,Kensington and Chelsea,2.69,0-3 km
+vd94b1e7585,3.6,51.546,-0.102,Independent,,Cafe & coffee,Islington,4.64,3-6 km
+vd94da7f697,4.35,51.54,-0.143,Independent,,Cafe & coffee,Camden,3.77,3-6 km
+vd960310ff0,2.5,51.429,-0.167,Independent,,Bakery & dessert,Wandsworth,9.12,6-10 km
+vd97ce9bedb,4.2,51.411,-0.301,Independent,,Cafe & coffee,Kingston upon Thames,16.11,10 km+
+vd9b32508c6,4.5,51.517,-0.126,Independent,,Bakery & dessert,Camden,1.07,0-3 km
+vd9c764ea71,4.2,51.525,-0.176,Independent,,Cafe & coffee,Westminster,3.88,3-6 km
+vd9cbdd52bc,4.0,51.487,-0.179,Chain,dom:badiani1932.com,Bakery & dessert,Kensington and Chelsea,4.22,3-6 km
+vd9e3321fba,2.6,51.485,-0.093,Independent,,Cafe & coffee,Southwark,3.47,3-6 km
+vd9e7708989,3.9,51.441,-0.345,Independent,,Cafe & coffee,Richmond upon Thames,16.8,10 km+
+vda6297a672,4.2,51.493,-0.15,Independent,,Cafe & coffee,Westminster,2.22,0-3 km
+vda7c6fc8cf,2.8,51.538,0.081,Independent,,Bakery & dessert,Barking and Dagenham,14.9,10 km+
+vdaefe3459b,4.1,51.537,0.036,Chain,dom:cuppbubbletea.co.uk,Cafe & coffee,Newham,11.85,10 km+
+vdb560b6ad7,4.45,51.517,-0.074,Independent,,Bakery & dessert,Tower Hamlets,3.89,3-6 km
+vdb6c95094c,3.5,51.519,-0.071,Independent,,Cafe & coffee,Tower Hamlets,4.15,3-6 km
+vdb80db8f2b,3.9400000000000004,51.526,-0.1,Independent,,Cafe & coffee,Islington,2.83,0-3 km
+vdb81e5ed5a,3.9,51.514,-0.227,Independent,,Cafe & coffee,Hammersmith and Fulham,6.93,6-10 km
+vdb906f082a,5.5,51.508,-0.145,Independent,,Cafe & coffee,Westminster,1.2,0-3 km
+vdb99071e11,3.9,51.526,-0.08,Independent,,Cafe & coffee,Hackney,3.91,3-6 km
+vdbc3e90844,4.65,51.554,-0.098,Independent,,Cafe & coffee,Islington,5.57,3-6 km
+vdbd6f1a089,3.495,51.401,0.017,Independent,,Bakery & dessert,Bromley,15.52,10 km+
+vdc05c9a909,4.199999999999999,51.59,-0.146,Independent,,Cafe & coffee,Haringey,9.26,6-10 km
+vdc0d978528,3.59,51.46,0.162,Independent,,Cafe & coffee,Bexley,20.82,10 km+
+vdc361d073e,4.0,51.495,-0.175,Independent,,Cafe & coffee,Kensington and Chelsea,3.56,3-6 km
+vdc389b6fa6,3.9,51.491,-0.224,Independent,,Cafe & coffee,Hammersmith and Fulham,6.93,6-10 km
+vdc4862fdf0,3.5,51.32,-0.14,Independent,,Cafe & coffee,Croydon,20.82,10 km+
+vdc4da394f6,3.95,51.576,0.028,Independent,,Cafe & coffee,Redbridge,13.24,10 km+
+vdc57d9b428,3.15,51.379,-0.126,Chain,Pausa,Cafe & coffee,Croydon,14.25,10 km+
+vdc6c035f8a,4.3,51.533,-0.119,Independent,,Cafe & coffee,Islington,2.91,0-3 km
+vdce2a6bf1e,4.05,51.541,-0.058,Independent,,Bakery & dessert,Hackney,6.12,6-10 km
+vdcf720c28a,4.0,51.547,-0.147,Independent,,Cafe & coffee,Camden,4.59,3-6 km
+vdd199ecacd,4.1,51.486,-0.215,Independent,,Cafe & coffee,Hammersmith and Fulham,6.51,6-10 km
+vdd530b441d,3.95,51.535,0.035,Independent,,Cafe & coffee,Newham,11.72,10 km+
+vdd5b1d54be,3.5,51.506,0.075,Independent,,Cafe & coffee,Newham,14.1,10 km+
+vdd75355bbd,4.225,51.535,-0.103,Independent,,Bakery & dessert,Islington,3.52,3-6 km
+vdd7ccd93e7,3.5,51.543,-0.151,Independent,,Cafe & coffee,Camden,4.27,3-6 km
+vddd2a2ad9a,4.35,51.513,-0.1,Independent,,Cafe & coffee,City of London,2.03,0-3 km
+vde0e23b6ac,4.2,51.492,-0.276,Independent,,Cafe & coffee,Hounslow,10.44,10 km+
+vde0ff83e8c,2.8,51.376,-0.222,Independent,,Cafe & coffee,Sutton,15.99,10 km+
+vde1ed3c965,7.0,51.47,-0.449,Independent,,Cafe & coffee,Hillingdon,22.71,10 km+
+vde1fa2173f,3.8,51.528,-0.019,Independent,,Cafe & coffee,Tower Hamlets,7.9,6-10 km
+vdeb7492c43,4.175000000000001,51.515,-0.199,Chain,dom:thehagenproject.com,Cafe & coffee,Kensington and Chelsea,5.02,3-6 km
+vded75148b3,4.65,51.519,-0.036,Independent,,Cafe & coffee,Tower Hamlets,6.51,6-10 km
+vdf12344294,4.0,51.509,-0.14,Independent,,Cafe & coffee,Westminster,0.87,0-3 km
+vdf97069de8,4.475,51.516,-0.129,Independent,,Cafe & coffee,Westminster,0.96,0-3 km
+vdf9d583d00,3.2,51.553,-0.053,Independent,,Cafe & coffee,Hackney,7.26,6-10 km
+vdfafc94f41,3.0,51.416,-0.192,Independent,,Cafe & coffee,Merton,11.08,10 km+
+vdfb7ac9211,2.5,51.653,-0.081,Independent,,Bakery & dessert,Enfield,16.49,10 km+
+vdfc87ffea9,4.55,51.531,-0.125,Independent,,Cafe & coffee,Camden,2.63,0-3 km
+vdfea4eebe0,4.1,51.53,-0.111,Independent,,Cafe & coffee,Islington,2.77,0-3 km
+vdff8ee36a0,3.25,51.592,0.028,Independent,,Cafe & coffee,Redbridge,14.33,10 km+
+ve04685bca9,4.175000000000001,51.498,-0.202,Chain,dom:thehagenproject.com,Cafe & coffee,Kensington and Chelsea,5.26,3-6 km
+ve06d7b4672,3.1,51.523,-0.166,Independent,,Cafe & coffee,Westminster,3.17,3-6 km
+ve0b167e70f,3.9,51.516,-0.205,Independent,,Cafe & coffee,Kensington and Chelsea,5.45,3-6 km
+ve0c5a5a151,6.85,51.499,-0.162,Independent,,Cafe & coffee,Westminster,2.55,0-3 km
+ve0dd812240,2.2,51.533,-0.241,Independent,,Cafe & coffee,Brent,8.36,6-10 km
+ve12cc49fb5,4.0,51.514,-0.124,Independent,,Bakery & dessert,Westminster,0.78,0-3 km
+ve12e32c628,4.05,51.541,-0.24,Independent,,Cafe & coffee,Brent,8.64,6-10 km
+ve13e6ecb17,3.8,51.492,0.07,Independent,,Cafe & coffee,Greenwich,13.85,10 km+
+ve1451023fe,3.49,51.517,-0.009,Independent,,Cafe & coffee,Tower Hamlets,8.33,6-10 km
+ve145161d73,2.7,51.46,-0.076,Chain,GAIL's Bakery,Bakery & dessert,Southwark,6.38,6-10 km
+ve147a3f6ea,3.25,51.577,-0.015,Independent,,Cafe & coffee,Waltham Forest,11.01,10 km+
+ve14de592ed,3.8499999999999996,51.531,-0.01,Independent,,Cafe & coffee,Newham,8.6,6-10 km
+ve1a54c9120,4.65,51.594,-0.381,Independent,,Bakery & dessert,Harrow,20.05,10 km+
+ve200f5247a,3.0,51.55,0.005,Independent,,Cafe & coffee,Newham,10.37,10 km+
+ve21b6b3c66,4.0,51.512,-0.097,Independent,,Cafe & coffee,City of London,2.2,0-3 km
+ve221cc42e8,4.175,51.612,-0.425,Independent,,Cafe & coffee,Hillingdon,23.69,10 km+
+ve222cbfb55,4.3,51.391,-0.309,Independent,,Cafe & coffee,Kingston upon Thames,18.04,10 km+
+ve229233e36,3.3,51.445,-0.151,Independent,,Cafe & coffee,Wandsworth,7.11,6-10 km
+ve23e4652ca,4.5,51.535,-0.104,Independent,,Cafe & coffee,Islington,3.48,3-6 km
+ve29ddb1c70,2.9,51.558,0.134,Independent,,Cafe & coffee,Barking and Dagenham,19.04,10 km+
+ve2a5982318,2.9,51.595,-0.199,Independent,,Cafe & coffee,Barnet,10.91,10 km+
+ve2af137def,4.1,51.517,-0.075,Independent,,Bakery & dessert,Tower Hamlets,3.82,3-6 km
+ve2e2be188e,5.0,51.511,-0.223,Independent,,Cafe & coffee,Hammersmith and Fulham,6.63,6-10 km
+ve36dc7a41e,3.5,51.507,-0.305,Independent,,Cafe & coffee,Ealing,12.32,10 km+
+ve37172e4cf,3.9,51.453,-0.102,Independent,,Cafe & coffee,Lambeth,6.3,6-10 km
+ve3ab90ef97,3.7,51.524,-0.076,Independent,,Bakery & dessert,Tower Hamlets,4.04,3-6 km
+ve3bbded626,2.8,51.517,-0.173,Independent,,Bakery & dessert,Westminster,3.32,3-6 km
+ve3c5d9d606,3.0,51.407,-0.282,Independent,,Cafe & coffee,Kingston upon Thames,15.46,10 km+
+ve3fd0d0f60,3.375,51.504,-0.192,Independent,,Cafe & coffee,Kensington and Chelsea,4.48,3-6 km
+ve419ab008c,3.5,51.619,-0.107,Independent,,Cafe & coffee,Enfield,12.47,10 km+
+ve447359f59,3.65,51.455,-0.113,Independent,,Cafe & coffee,Lambeth,5.91,3-6 km
+ve4625e4d32,4.1,51.579,-0.099,Independent,,Cafe & coffee,Haringey,8.2,6-10 km
+ve4f8770519,3.5250000000000004,51.471,-0.367,Independent,,Cafe & coffee,Hounslow,17.11,10 km+
+ve50c38d04d,4.65,51.508,-0.14,Independent,,Bakery & dessert,Westminster,0.85,0-3 km
+ve531133d90,3.025,51.547,-0.01,Independent,,Bakery & dessert,Newham,9.29,6-10 km
+ve5b6a83971,3.3,51.49,0.121,Independent,,Cafe & coffee,Greenwich,17.4,10 km+
+ve5d4679fd6,4.475,51.52,-0.059,Independent,,Cafe & coffee,Tower Hamlets,4.98,3-6 km
+ve603ac09d6,2.75,51.569,-0.027,Independent,,Cafe & coffee,Waltham Forest,9.79,6-10 km
+ve624efeb27,4.3,51.476,-0.037,Chain,Urban Baristas,Cafe & coffee,Lewisham,7.21,6-10 km
+ve6419857d5,3.45,51.463,-0.216,Chain,Creams,Bakery & dessert,Wandsworth,7.87,6-10 km
+ve6558133fe,4.65,51.539,-0.058,Independent,,Cafe & coffee,Hackney,5.99,3-6 km
+ve65f697fc1,3.6,51.503,-0.316,Independent,,Cafe & coffee,Ealing,13.09,10 km+
+ve664cb15ed,3.6,51.577,0.028,Independent,,Cafe & coffee,Redbridge,13.3,10 km+
+ve67106e391,3.0,51.611,-0.257,Independent,,Cafe & coffee,Barnet,14.59,10 km+
+ve67db7afaa,2.8,51.486,0.111,Independent,,Cafe & coffee,Greenwich,16.77,10 km+
+ve6b5509141,4.2,51.474,-0.213,Independent,,Cafe & coffee,Hammersmith and Fulham,6.99,6-10 km
+ve6cb72367c,4.3,51.517,-0.074,Independent,,Cafe & coffee,Tower Hamlets,3.89,3-6 km
+ve6d2c10b3d,3.0,51.532,-0.106,Independent,,Cafe & coffee,Islington,3.12,3-6 km
+ve73c1dc799,3.6,51.505,-0.017,Chain,Buns From Home,Bakery & dessert,Tower Hamlets,7.71,6-10 km
+ve773f65f0c,2.5,51.401,-0.295,Independent,,Cafe & coffee,Kingston upon Thames,16.57,10 km+
+ve7c1d0bd53,3.7,51.438,-0.126,Independent,,Cafe & coffee,Lambeth,7.7,6-10 km
+ve7ef3cc38b,3.95,51.505,-0.335,Independent,,Cafe & coffee,Ealing,14.4,10 km+
+ve80ef7f316,3.35,51.544,-0.091,Independent,,Cafe & coffee,Islington,4.8,3-6 km
+ve81c8412b8,4.45,51.526,-0.135,Chain,Caravan,Cafe & coffee,Camden,2.12,0-3 km
+ve823edf0d4,3.6,51.588,-0.064,Independent,,Cafe & coffee,Haringey,9.99,6-10 km
+ve83880779f,3.2,51.49,-0.287,Independent,,Cafe & coffee,Hounslow,11.23,10 km+
+ve83ced212a,4.5,51.559,-0.281,Independent,,Bakery & dessert,Brent,12.09,10 km+
+ve85991d759,3.9250000000000003,51.486,-0.33,Chain,Tesco Café,Cafe & coffee,Hounslow,14.25,10 km+
+ve8c1a85e90,3.5,51.56,-0.115,Independent,,Cafe & coffee,Islington,5.91,3-6 km
+ve8c7903c79,4.95,51.418,0.068,Independent,,Cafe & coffee,Bromley,16.84,10 km+
+ve8e079e4f8,4.475,51.561,-0.086,Independent,,Cafe & coffee,Hackney,6.62,6-10 km
+ve93fe18073,5.525,51.505,-0.15,Independent,,Cafe & coffee,Westminster,1.57,0-3 km
+ve990b7dae2,3.5,51.42,-0.018,Independent,,Cafe & coffee,Lewisham,12.34,10 km+
+ve9a2d451c7,3.3499999999999996,51.491,0.068,Independent,,Bakery & dessert,Greenwich,13.73,10 km+
+ve9ef35aedb,3.2,51.492,-0.068,Independent,,Cafe & coffee,Southwark,4.49,3-6 km
+ve9f079a709,2.95,51.485,-0.183,Independent,,Cafe & coffee,Kensington and Chelsea,4.57,3-6 km
+vea1ed80978,3.4000000000000004,51.457,-0.163,Independent,,Bakery & dessert,Wandsworth,6.11,6-10 km
+vea20d51bb0,3.9,51.504,-0.076,Independent,,Cafe & coffee,Southwark,3.62,3-6 km
+vea4cc09c9f,3.5,51.511,-0.305,Chain,Amorino,Bakery & dessert,Ealing,12.32,10 km+
+vea8d18bd57,3.95,51.615,-0.275,Independent,,Cafe & coffee,Barnet,15.73,10 km+
+veaa64c24a9,3.7,51.459,-0.166,Independent,,Cafe & coffee,Wandsworth,5.99,3-6 km
+veab6869194,4.2,51.535,-0.048,Independent,,Cafe & coffee,Tower Hamlets,6.34,6-10 km
+veae6e40752,3.95,51.518,-0.131,Chain,Ole & Steen,Bakery & dessert,Camden,1.2,0-3 km
+veb34a24fc9,3.85,51.514,-0.105,Chain,Coco di Mama,Cafe & coffee,City of London,1.75,0-3 km
+veb8b241d23,3.5,51.517,-0.196,Independent,,Cafe & coffee,Westminster,4.86,3-6 km
+vebbc88f330,4.9,51.532,-0.12,Independent,,Cafe & coffee,Islington,2.78,0-3 km
+vebbc9d8e27,4.3,51.518,-0.125,Independent,,Cafe & coffee,Camden,1.19,0-3 km
+vebc131185f,4.05,51.416,-0.195,Independent,,Cafe & coffee,Merton,11.17,10 km+
+vec86174a7a,4.1,51.513,-0.094,Chain,Caffè Nero,Cafe & coffee,City of London,2.43,0-3 km
+vecc54298a0,4.2,51.513,-0.093,Independent,,Cafe & coffee,City of London,2.5,0-3 km
+veccd6f9d5f,4.1,51.506,-0.136,Independent,,Cafe & coffee,Westminster,0.59,0-3 km
+ved34fff2d2,4.5,51.48,-0.144,Chain,WatchHouse,Cafe & coffee,Wandsworth,3.24,3-6 km
+ved50084cb2,2.5,51.504,-0.476,Independent,,Bakery & dessert,Hillingdon,24.2,10 km+
+ved72d21b7c,3.0,51.578,-0.399,Independent,,Cafe & coffee,Hillingdon,20.41,10 km+
+ved88d0e824,3.99,51.4,-0.118,Independent,,Cafe & coffee,Croydon,11.94,10 km+
+vedd4bc0775,3.3,51.532,-0.034,Independent,,Bakery & dessert,Tower Hamlets,7.07,6-10 km
+vedf626522d,3.5,51.489,0.068,Independent,,Cafe & coffee,Greenwich,13.76,10 km+
+vedfda94c23,3.9,51.499,-0.075,Independent,,Bakery & dessert,Southwark,3.79,3-6 km
+vee10860570,3.5,51.558,-0.12,Independent,,Cafe & coffee,Islington,5.64,3-6 km
+vee181d7f27,4.95,51.413,-0.052,Independent,,Cafe & coffee,Bromley,11.73,10 km+
+vee1a95710b,3.9,51.583,-0.1,Independent,,Bakery & dessert,Haringey,8.61,6-10 km
+vee3dc04e69,3.5,51.6,-0.147,Independent,,Cafe & coffee,Haringey,10.36,10 km+
+vee5da051f0,6.95,51.507,-0.22,Chain,Caffè Concerto,Cafe & coffee,Hammersmith and Fulham,6.41,6-10 km
+vee60e62cfc,4.45,51.456,-0.321,Chain,Harris + Hoole,Cafe & coffee,Richmond upon Thames,14.59,10 km+
+vee751cbc19,4.5,51.516,-0.075,Independent,,Cafe & coffee,Tower Hamlets,3.79,3-6 km
+vee76355992,3.95,51.652,-0.081,Independent,,Bakery & dessert,Enfield,16.38,10 km+
+veea5083efe,4.5,51.493,-0.219,Independent,,Cafe & coffee,Hammersmith and Fulham,6.54,6-10 km
+veebdacf5cf,3.3,51.523,-0.151,Independent,,Cafe & coffee,Westminster,2.37,0-3 km
+veee57b9a73,2.6,51.536,0.036,Independent,,Cafe & coffee,Newham,11.82,10 km+
+veeea1e4734,4.0,51.421,-0.204,Independent,,Cafe & coffee,Merton,10.96,10 km+
+vef546a1126,2.8,51.472,-0.168,Independent,,Cafe & coffee,Wandsworth,4.82,3-6 km
+vef6c30270c,6.0,51.511,-0.146,Independent,,Cafe & coffee,Westminster,1.33,0-3 km
+vef73f68761,4.0,51.493,-0.26,Independent,,Cafe & coffee,Hounslow,9.33,6-10 km
+vefc1b83d28,3.0,51.574,0.171,Independent,,Cafe & coffee,Havering,22.04,10 km+
+vefcabdc4ef,3.25,51.601,-0.41,Independent,,Cafe & coffee,Hillingdon,22.19,10 km+
+vefd4c8b00c,4.5,51.528,-0.09,Independent,,Cafe & coffee,Hackney,3.48,3-6 km
+vefe72d1b20,3.95,51.5,-0.072,Independent,,Cafe & coffee,Southwark,3.96,3-6 km
+vf01b307800,4.25,51.545,-0.02,Independent,,Cafe & coffee,Hackney,8.58,6-10 km
+vf0ae5a78ac,5.5,51.508,-0.138,Independent,,Cafe & coffee,Westminster,0.71,0-3 km
+vf0d0d10a4b,5.5,51.512,-0.132,Independent,,Bakery & dessert,Westminster,0.59,0-3 km
+vf181730213,5.5,51.494,-0.176,Independent,,Cafe & coffee,Kensington and Chelsea,3.67,3-6 km
+vf190d64b59,3.5,51.45,-0.407,Independent,,Cafe & coffee,Hounslow,20.42,10 km+
+vf19cbe61a2,4.5,51.505,-0.017,Independent,,Bakery & dessert,Tower Hamlets,7.71,6-10 km
+vf1c07cf7a4,3.75,51.508,-0.275,Independent,,Cafe & coffee,Ealing,10.23,10 km+
+vf20cb93f5f,3.25,51.553,0.073,Independent,,Cafe & coffee,Redbridge,14.85,10 km+
+vf22f712a3d,4.1,51.498,-0.048,Independent,,Cafe & coffee,Southwark,5.64,3-6 km
+vf283e6b25a,4.5,51.546,-0.478,Independent,,Bakery & dessert,Hillingdon,24.71,10 km+
+vf2856af25d,4.4,51.445,0.103,Independent,,Cafe & coffee,Bexley,17.47,10 km+
+vf2c57bcc05,3.95,51.55,-0.087,Independent,,Cafe & coffee,Islington,5.51,3-6 km
+vf32c542742,5.9,51.471,-0.487,Chain,Starbucks,Cafe & coffee,Hillingdon,25.29,10 km+
+vf3364ab51f,4.0,51.564,-0.135,Independent,,Cafe & coffee,Islington,6.3,6-10 km
+vf3ae98d80a,4.15,51.499,-0.045,Independent,,Cafe & coffee,Southwark,5.83,3-6 km
+vf3af559e23,4.74,51.536,-0.126,Chain,Redemption Roasters,Cafe & coffee,Camden,3.18,3-6 km
+vf47868860c,5.5,51.512,-0.201,Independent,,Cafe & coffee,Kensington and Chelsea,5.11,3-6 km
+vf49a5823ae,3.6,51.564,-0.135,Independent,,Cafe & coffee,Islington,6.3,6-10 km
+vf4a37379f8,4.15,51.417,-0.081,Independent,,Cafe & coffee,Croydon,10.55,10 km+
+vf4a9ad315a,3.8499999999999996,51.593,-0.347,Independent,,Cafe & coffee,Harrow,17.95,10 km+
+vf4ed5f01fb,5.2,51.514,-0.068,Independent,,Bakery & dessert,Tower Hamlets,4.22,3-6 km
+vf4f2dafcf0,3.6,51.501,-0.023,Independent,,Cafe & coffee,Tower Hamlets,7.32,6-10 km
+vf50d14f1a4,6.49,51.512,-0.133,Independent,,Bakery & dessert,Westminster,0.63,0-3 km
+vf52357d839,4.45,51.511,-0.083,Chain,WatchHouse,Cafe & coffee,City of London,3.14,3-6 km
+vf53c9523df,4.1,51.522,-0.132,Independent,,Cafe & coffee,Camden,1.65,0-3 km
+vf55e4256bf,3.3,51.457,-0.069,Independent,,Cafe & coffee,Southwark,6.93,6-10 km
+vf59f948578,5.4,51.505,-0.022,Independent,,Bakery & dessert,Tower Hamlets,7.36,6-10 km
+vf5a7c71fc7,3.95,51.541,-0.144,Independent,,Cafe & coffee,Camden,3.9,3-6 km
+vf61d3ea7d8,3.2,51.495,-0.212,Independent,,Cafe & coffee,Hammersmith and Fulham,6.01,6-10 km
+vf621638185,3.65,51.498,0.012,Independent,,Bakery & dessert,Greenwich,9.77,6-10 km
+vf68b9ed1cb,4.875,51.512,-0.126,Independent,,Cafe & coffee,Westminster,0.53,0-3 km
+vf6b4ca9a44,6.5,51.494,-0.174,Independent,,Bakery & dessert,Kensington and Chelsea,3.54,3-6 km
+vf6ec699a90,3.8,51.481,-0.026,Independent,,Cafe & coffee,Lewisham,7.66,6-10 km
+vf712ea6a48,5.0,51.521,-0.14,Independent,,Cafe & coffee,Camden,1.73,0-3 km
+vf71c225638,3.9,51.449,-0.106,Independent,,Cafe & coffee,Lambeth,6.66,6-10 km
+vf726a7b804,3.9,51.406,0.016,Independent,,Cafe & coffee,Bromley,15.05,10 km+
+vf74a61fba4,3.5,51.441,0.087,Independent,,Cafe & coffee,Bexley,16.65,10 km+
+vf793af6b1a,3.8,51.566,-0.011,Independent,,Cafe & coffee,Waltham Forest,10.4,10 km+
+vf7e8d5ac7f,5.0,51.493,-0.15,Independent,,Cafe & coffee,Westminster,2.22,0-3 km
+vf85a5aebe6,4.0,51.614,-0.177,Independent,,Cafe & coffee,Barnet,12.32,10 km+
+vf86239a106,3.5,51.501,-0.113,Independent,,Cafe & coffee,Lambeth,1.25,0-3 km
+vf8d7c25001,3.5,51.578,-0.241,Independent,,Bakery & dessert,Barnet,11.1,10 km+
+vf9ac05138a,3.95,51.471,-0.38,Independent,,Bakery & dessert,Hounslow,17.99,10 km+
+vf9e8e43704,2.0,51.504,-0.11,Independent,,Cafe & coffee,Lambeth,1.29,0-3 km
+vf9f8f2bacd,4.35,51.493,-0.177,Chain,Caffè Nero,Cafe & coffee,Kensington and Chelsea,3.77,3-6 km
+vfa3dfb58c7,4.5,51.51,-0.19,Independent,,Cafe & coffee,Kensington and Chelsea,4.33,3-6 km
+vfa6af02b24,2.99,51.571,0.059,Independent,,Bakery & dessert,Redbridge,14.78,10 km+
+vfb0094ced1,2.6,51.541,0.193,Independent,,Cafe & coffee,Havering,22.61,10 km+
+vfb09497142,4.5,51.541,-0.278,Independent,,Cafe & coffee,Brent,11.09,10 km+
+vfb0b16678a,3.7,51.446,-0.328,Chain,dom:cuppbubbletea.co.uk,Cafe & coffee,Richmond upon Thames,15.49,10 km+
+vfb1d28c533,3.8,51.47,-0.07,Independent,,Bakery & dessert,Southwark,5.78,3-6 km
+vfb22eaf0e2,3.65,51.495,-0.232,Independent,,Cafe & coffee,Hammersmith and Fulham,7.37,6-10 km
+vfb5e8b611c,4.725,51.51,-0.127,Chain,Caffè Nero,Cafe & coffee,Westminster,0.29,0-3 km
+vfb6f0e3dcf,4.5,51.507,-0.237,Independent,,Cafe & coffee,Hammersmith and Fulham,7.59,6-10 km
+vfb6f5b2489,3.5,51.562,0.268,Independent,,Cafe & coffee,Havering,28.17,10 km+
+vfbb3023339,3.45,51.513,-0.142,Independent,,Cafe & coffee,Westminster,1.17,0-3 km
+vfbc082c503,3.2,51.436,0.046,Independent,,Cafe & coffee,Greenwich,14.45,10 km+
+vfc174c0b19,3.8,51.562,-0.099,Independent,,Cafe & coffee,Hackney,6.38,6-10 km
+vfc3a83bec2,3.3,51.474,-0.344,Independent,,Cafe & coffee,Hounslow,15.48,10 km+
+vfc71891d9a,3.5,51.545,-0.175,Independent,,Cafe & coffee,Camden,5.31,3-6 km
+vfc78ad8784,2.4,51.568,0.009,Independent,,Cafe & coffee,Waltham Forest,11.65,10 km+
+vfcc76c6fbd,3.8499999999999996,51.538,-0.139,Independent,,Cafe & coffee,Camden,3.48,3-6 km
+vfcc9d74a4e,3.0,51.599,0.232,Independent,,Bakery & dessert,Havering,26.99,10 km+
+vfcfe24e5bd,4.12,51.463,-0.302,Chain,Costa Coffee,Cafe & coffee,Richmond upon Thames,13.07,10 km+
+vfd17dd174e,4.975,51.559,0.007,Independent,,Bakery & dessert,Waltham Forest,10.98,10 km+
+vfd2c942635,4.0,51.528,-0.053,Independent,,Cafe & coffee,Tower Hamlets,5.68,3-6 km
+vfd50f40c0b,4.35,51.556,-0.082,Independent,,Bakery & dessert,Hackney,6.26,6-10 km
+vfd733e353f,2.99,51.56,-0.01,Independent,,Bakery & dessert,Waltham Forest,10.06,10 km+
+vfd828d5f0e,4.0,51.528,-0.266,Independent,,Bakery & dessert,Ealing,9.87,6-10 km
+vfd84880045,3.925,51.508,-0.195,Independent,,Cafe & coffee,Kensington and Chelsea,4.67,3-6 km
+vfdc09034ed,3.2,51.444,-0.347,Independent,,Cafe & coffee,Richmond upon Thames,16.78,10 km+
+vfdd4184be7,4.0,51.498,-0.208,Independent,,Cafe & coffee,Kensington and Chelsea,5.67,3-6 km
+vfdef79a575,3.7,51.402,-0.256,Independent,,Cafe & coffee,Kingston upon Thames,14.71,10 km+
+vfe23f334c1,4.8,51.518,-0.171,Independent,,Bakery & dessert,Westminster,3.22,3-6 km
+vfe5e014baa,6.45,51.421,-0.208,Chain,Starbucks,Cafe & coffee,Merton,11.09,10 km+
+vfe7120e2cd,3.9000000000000004,51.44,-0.054,Independent,,Cafe & coffee,Lewisham,9.07,6-10 km
+vfe9e745bea,3.25,51.524,-0.169,Independent,,Cafe & coffee,Westminster,3.41,3-6 km
+vfea2607bcb,3.5,51.484,-0.092,Independent,,Cafe & coffee,Southwark,3.6,3-6 km
+vfea2894b67,3.9,51.548,-0.225,Independent,,Cafe & coffee,Brent,8.12,6-10 km
+vfeb005d0a4,3.9,51.512,-0.084,Independent,,Cafe & coffee,City of London,3.09,3-6 km
+vfedb1731ff,3.1,51.553,-0.105,Independent,,Cafe & coffee,Islington,5.3,3-6 km
+vfeddedbeaf,3.7,51.462,0.028,Independent,,Cafe & coffee,Greenwich,11.94,10 km+
+vfef01e1b26,4.5,51.525,-0.087,Independent,,Cafe & coffee,Islington,3.44,3-6 km
+vfefbbfb210,4.2,51.545,-0.021,Independent,,Cafe & coffee,Hackney,8.52,6-10 km
+vff01dbad96,4.5,51.516,-0.206,Independent,,Bakery & dessert,Kensington and Chelsea,5.52,3-6 km
+vff4dfd8e81,3.49,51.573,-0.424,Independent,,Cafe & coffee,Hillingdon,21.84,10 km+
+vff6b299b4f,3.6500000000000004,51.514,-0.134,Chain,GAIL's Bakery,Bakery & dessert,Westminster,0.85,0-3 km
+vffa5f45c29,3.9,51.591,-0.164,Independent,,Cafe & coffee,Barnet,9.61,6-10 km
+vffb68ee6c8,2.5,51.504,-0.421,Independent,,Cafe & coffee,Hillingdon,20.38,10 km+
+vfff6992f0a,2.8,51.465,-0.181,Independent,,Cafe & coffee,Wandsworth,5.99,3-6 km
+vfffeb372a3,3.4,51.512,-0.183,Independent,,Cafe & coffee,Westminster,3.87,3-6 km

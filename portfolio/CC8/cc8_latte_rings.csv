@@ -1,0 +1,9 @@
+ring,order,kind,median,low,high,cafes,gap_pence
+0-3 km,0,Chain,4.2,3.98,4.3,68,10.0
+0-3 km,0,Independent,4.1,4.0,4.2,288,10.0
+3-6 km,1,Chain,4.1,3.95,4.18,55,20.0
+3-6 km,1,Independent,3.9,3.9,3.95,380,20.0
+6-10 km,2,Chain,4.21,3.9,4.53,34,41.0
+6-10 km,2,Independent,3.8,3.8,3.85,309,41.0
+10 km+,3,Chain,4.15,3.95,4.35,52,55.0
+10 km+,3,Independent,3.6,3.53,3.65,501,55.0
