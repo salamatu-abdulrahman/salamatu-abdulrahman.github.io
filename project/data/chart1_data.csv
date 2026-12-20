@@ -412,6 +412,7 @@ period,date,series,value
 2026 JUN,2026-06-01,16–24,16.4
 2026 JUL,2026-07-01,16–24,15.6
 2026 AUG,2026-08-01,16–24,15.1
+2026 SEP,2026-09-01,16–24,14.9
 1992 APR,1992-04-01,25–49,8.6
 1992 MAY,1992-05-01,25–49,8.5
 1992 JUN,1992-06-01,25–49,8.6
@@ -825,6 +826,7 @@ period,date,series,value
 2026 JUN,2026-06-01,25–49,3.5
 2026 JUL,2026-07-01,25–49,3.4
 2026 AUG,2026-08-01,25–49,3.4
+2026 SEP,2026-09-01,25–49,3.4
 1992 APR,1992-04-01,50+,7.7
 1992 MAY,1992-05-01,50+,7.7
 1992 JUN,1992-06-01,50+,7.8
@@ -1238,6 +1240,7 @@ period,date,series,value
 2026 JUN,2026-06-01,50+,2.7
 2026 JUL,2026-07-01,50+,2.6
 2026 AUG,2026-08-01,50+,2.6
+2026 SEP,2026-09-01,50+,2.8
 1971 FEB,1971-02-01,All aged 16+,3.8
 1971 MAR,1971-03-01,All aged 16+,3.9
 1971 APR,1971-04-01,All aged 16+,4.0
@@ -1905,6 +1908,7 @@ period,date,series,value
 2026 JUN,2026-06-01,All aged 16+,4.9
 2026 JUL,2026-07-01,All aged 16+,4.7
 2026 AUG,2026-08-01,All aged 16+,4.6
+2026 SEP,2026-09-01,All aged 16+,4.7
 1971 FEB,1971-02-01,Unemployed 16+ (thousands),980.0
 1971 MAR,1971-03-01,Unemployed 16+ (thousands),998.0
 1971 APR,1971-04-01,Unemployed 16+ (thousands),1023.0
@@ -2572,6 +2576,7 @@ period,date,series,value
 2026 JUN,2026-06-01,Unemployed 16+ (thousands),1778.0
 2026 JUL,2026-07-01,Unemployed 16+ (thousands),1712.0
 2026 AUG,2026-08-01,Unemployed 16+ (thousands),1684.0
+2026 SEP,2026-09-01,Unemployed 16+ (thousands),1687.0
 2001 MAY,2001-05-01,Vacancies (thousands),680.0
 2001 JUN,2001-06-01,Vacancies (thousands),674.0
 2001 JUL,2001-07-01,Vacancies (thousands),663.0
@@ -2865,7 +2870,7 @@ period,date,series,value
 2025 JUL,2025-07-01,Vacancies (thousands),738.0
 2025 AUG,2025-08-01,Vacancies (thousands),728.0
 2025 SEP,2025-09-01,Vacancies (thousands),726.0
-2025 OCT,2025-10-01,Vacancies (thousands),730.0
+2025 OCT,2025-10-01,Vacancies (thousands),732.0
 2025 NOV,2025-11-01,Vacancies (thousands),739.0
 2025 DEC,2025-12-01,Vacancies (thousands),734.0
 2026 JAN,2026-01-01,Vacancies (thousands),725.0
@@ -2874,9 +2879,10 @@ period,date,series,value
 2026 APR,2026-04-01,Vacancies (thousands),710.0
 2026 MAY,2026-05-01,Vacancies (thousands),711.0
 2026 JUN,2026-06-01,Vacancies (thousands),711.0
-2026 JUL,2026-07-01,Vacancies (thousands),708.0
-2026 AUG,2026-08-01,Vacancies (thousands),697.0
-2026 SEP,2026-09-01,Vacancies (thousands),690.0
+2026 JUL,2026-07-01,Vacancies (thousands),707.0
+2026 AUG,2026-08-01,Vacancies (thousands),700.0
+2026 SEP,2026-09-01,Vacancies (thousands),695.0
+2026 OCT,2026-10-01,Vacancies (thousands),704.0
 2001 MAY,2001-05-01,Vacancies per unemployed person,0.46321525885558584
 2001 JUN,2001-06-01,Vacancies per unemployed person,0.4578804347826087
 2001 JUL,2001-07-01,Vacancies per unemployed person,0.4470667565745111
@@ -3170,7 +3176,7 @@ period,date,series,value
 2025 JUL,2025-07-01,Vacancies per unemployed person,0.42462600690448793
 2025 AUG,2025-08-01,Vacancies per unemployed person,0.40738668158925573
 2025 SEP,2025-09-01,Vacancies per unemployed person,0.3971553610503282
-2025 OCT,2025-10-01,Vacancies per unemployed person,0.3982542280414621
+2025 OCT,2025-10-01,Vacancies per unemployed person,0.3993453355155483
 2025 NOV,2025-11-01,Vacancies per unemployed person,0.39413333333333334
 2025 DEC,2025-12-01,Vacancies per unemployed person,0.3935656836461126
 2026 JAN,2026-01-01,Vacancies per unemployed person,0.4079909960607766
@@ -3179,5 +3185,6 @@ period,date,series,value
 2026 APR,2026-04-01,Vacancies per unemployed person,0.4034090909090909
 2026 MAY,2026-05-01,Vacancies per unemployed person,0.40124153498871334
 2026 JUN,2026-06-01,Vacancies per unemployed person,0.3998875140607424
-2026 JUL,2026-07-01,Vacancies per unemployed person,0.4135514018691589
-2026 AUG,2026-08-01,Vacancies per unemployed person,0.413895486935867
+2026 JUL,2026-07-01,Vacancies per unemployed person,0.41296728971962615
+2026 AUG,2026-08-01,Vacancies per unemployed person,0.4156769596199525
+2026 SEP,2026-09-01,Vacancies per unemployed person,0.41197391819798457
