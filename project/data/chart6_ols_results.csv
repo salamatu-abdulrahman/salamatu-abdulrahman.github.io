@@ -1,0 +1,5 @@
+indicator,n,slope,unit,ci_low,ci_high,p_value,r_squared
+"Business sites per 1,000 residents",359,-0.243,"per extra 10 sites per 1,000 residents",-0.385,-0.101,0.00077,0.18
+Median weekly pay (£),348,-0.427,per extra £100 a week,-0.628,-0.226,3.2e-05,0.056
+Share of sites in retail & hospitality (%),359,0.213,per extra percentage point,0.169,0.258,8.4e-21,0.201
+Young claimants with no work requirements (%),348,-0.045,per extra percentage point,-0.08,-0.011,0.0098,0.018
