@@ -1,17 +1,26 @@
-cohort,start,stage,years,rate,all_ages,all_ages_rate,start_type
-Aged 18–24 in 1993–95,1993,At 18–24,1993–95,16.3,1.71,9.5,Hard start (youth unemployment above average)
-Aged 18–24 in 1993–95,1993,"Ten years later, at 25–34",2003–05,4.6,0.94,4.9,Hard start (youth unemployment above average)
-Aged 18–24 in 1996–98,1996,At 18–24,1996–98,13.1,1.84,7.1,Good start (youth unemployment below average)
-Aged 18–24 in 1996–98,1996,"Ten years later, at 25–34",2006–08,5.0,0.91,5.5,Good start (youth unemployment below average)
-Aged 18–24 in 1999–01,1999,At 18–24,1999–01,10.8,1.95,5.5,Good start (youth unemployment below average)
-Aged 18–24 in 1999–01,1999,"Ten years later, at 25–34",2009–11,7.7,0.98,7.9,Good start (youth unemployment below average)
-Aged 18–24 in 2002–04,2002,At 18–24,2002–04,10.4,2.09,5.0,Good start (youth unemployment below average)
-Aged 18–24 in 2002–04,2002,"Ten years later, at 25–34",2012–14,6.8,0.93,7.2,Good start (youth unemployment below average)
-Aged 18–24 in 2005–07,2005,At 18–24,2005–07,11.8,2.27,5.2,Good start (youth unemployment below average)
-Aged 18–24 in 2005–07,2005,"Ten years later, at 25–34",2015–17,4.6,0.93,4.9,Good start (youth unemployment below average)
-Aged 18–24 in 2008–10,2008,At 18–24,2008–10,16.1,2.28,7.1,Hard start (youth unemployment above average)
-Aged 18–24 in 2008–10,2008,"Ten years later, at 25–34",2018–20,3.6,0.87,4.2,Hard start (youth unemployment above average)
-Aged 18–24 in 2011–13,2011,At 18–24,2011–13,19.0,2.41,7.9,Hard start (youth unemployment above average)
-Aged 18–24 in 2011–13,2011,"Ten years later, at 25–34",2021–23,3.7,0.89,4.1,Hard start (youth unemployment above average)
-Aged 18–24 in 2014–16,2014,At 18–24,2014–16,13.4,2.45,5.5,Good start (youth unemployment below average)
-Aged 18–24 in 2014–16,2014,"Ten years later, at 25–34",2024–26,4.2,0.9,4.7,Good start (youth unemployment below average)
+year,later_year,rate_18_24,all_ages_then,rate_25_34_later,all_ages_later,later_vs_all,start
+1992,2002,16.4,10.0,4.9,5.2,0.953,Hard start
+1993,2003,17.5,10.4,4.8,5.0,0.958,Hard start
+1994,2004,16.3,9.5,4.5,4.8,0.953,Hard start
+1995,2005,15.0,8.7,4.4,4.8,0.905,Hard start
+1996,2006,14.4,8.1,5.0,5.4,0.932,Hard start
+1997,2007,12.9,7.0,4.7,5.3,0.877,Good start
+1998,2008,12.0,6.3,5.2,5.7,0.909,Good start
+1999,2009,11.3,6.0,7.6,7.6,0.992,Good start
+2000,2010,10.6,5.4,7.7,7.9,0.97,Good start
+2001,2011,10.4,5.1,7.9,8.1,0.976,Good start
+2002,2012,10.4,5.2,7.6,8.0,0.953,Good start
+2003,2013,10.5,5.0,7.0,7.6,0.923,Good start
+2004,2014,10.3,4.8,5.7,6.2,0.924,Good start
+2005,2015,11.0,4.8,5.0,5.4,0.935,Good start
+2006,2016,12.2,5.4,4.6,4.9,0.94,Good start
+2007,2017,12.2,5.3,4.0,4.4,0.92,Good start
+2008,2018,13.2,5.7,3.7,4.1,0.91,Good start
+2009,2019,17.3,7.6,3.3,3.8,0.859,Hard start
+2010,2020,17.9,7.9,3.9,4.6,0.839,Hard start
+2011,2021,19.0,8.1,3.9,4.5,0.862,Hard start
+2012,2022,19.3,8.0,3.5,3.8,0.936,Hard start
+2013,2023,18.7,7.6,3.6,4.1,0.892,Hard start
+2014,2024,15.2,6.2,3.9,4.3,0.917,Hard start
+2015,2025,13.3,5.4,4.3,4.9,0.89,Good start
+2016,2026,11.7,4.9,4.3,4.8,0.894,Good start
