@@ -1,0 +1,9 @@
+indicator,model,coef,ci_low,ci_high,p_value,r_squared,n
+"Business sites per 1,000 residents",On its own,-0.67,-1.066,-0.274,0.00091,0.178,348
+"Business sites per 1,000 residents",With the other three held constant,-0.364,-0.681,-0.047,0.024,0.318,348
+Median weekly pay (£),On its own,-0.376,-0.553,-0.199,3.2e-05,0.056,348
+Median weekly pay (£),With the other three held constant,-0.283,-0.456,-0.111,0.0013,0.318,348
+Share of sites in retail & hospitality (%),On its own,0.697,0.545,0.849,3e-19,0.192,348
+Share of sites in retail & hospitality (%),With the other three held constant,0.526,0.332,0.719,9.9e-08,0.318,348
+Young claimants with no work requirements (%),On its own,-0.212,-0.373,-0.051,0.0098,0.018,348
+Young claimants with no work requirements (%),With the other three held constant,-0.402,-0.556,-0.249,2.8e-07,0.318,348
