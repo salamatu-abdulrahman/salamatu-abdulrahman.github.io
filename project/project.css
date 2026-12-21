@@ -163,11 +163,6 @@ h3 {
   margin-bottom: 0;
 }
 
-.tint-blue  { background: #edf1f7; }   /* pale navy */
-.tint-white { background: #ffffff; }   /* findings: lets the charts stand out */
-.tint-blush { background: #f6ece8; }   /* pale version of the accent red */
-.tint-sand  { background: #f2eee5; }
-
 /* First sub-heading sits close to the section title */
 .project section h2 + h3 {
   margin-top: 16px;
@@ -181,6 +176,18 @@ h3 {
   gap: 16px;
   align-items: start;             /* each box keeps its own height */
   margin: 24px 0 8px;
+}
+
+/* One chart per row (for wide charts read in order, e.g. chart 3a then 3b) */
+.charts.stacked {
+  grid-template-columns: 1fr;
+}
+
+.charts.stacked .vega-embed {
+  display: block;                 /* Vega-Embed makes it inline-block, where auto margins don't centre */
+  width: fit-content;             /* centre each chart (and its dropdown) in its panel */
+  max-width: 100%;
+  margin: 0 auto;
 }
 
 figure {
@@ -238,48 +245,6 @@ figcaption {
   border-radius: 4px;
   background: #fff;
   max-width: 100%;
-}
-
-/* ---------- Data sources ---------- */
-
-.data-list {
-  margin: 0;
-  padding-left: 20px;
-  font-weight: 300;
-}
-
-.data-list li {
-  margin-bottom: 8px;
-}
-
-.data-list a {
-  font-weight: 600;
-}
-
-/* ---------- Tools: icons with small names underneath ---------- */
-
-.stack-list {
-  list-style: none;
-  margin: 0 0 20px;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 28px;
-}
-
-.stack-list li {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: var(--muted);
-}
-
-.stack-list i {
-  font-size: 1.9rem;
-  color: var(--navy);
 }
 
 /* ---------- Button: View GitHub repository ---------- */
@@ -417,4 +382,331 @@ figcaption {
   .project section {
     padding: 20px 16px;
   }
+}
+/* ---------- Chart 5: button and two maps side by side ---------- */
+
+.map-toggle-row {
+  display: flex;
+  justify-content: flex-end;     /* on the right, where the second map appears */
+  margin: 16px 0 -4px;
+}
+
+.map-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  font: inherit;
+  font-size: 0.82em;
+  font-weight: 400;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.map-toggle::after {             /* arrow pointing right, towards where the map appears */
+  content: "→";
+  transition: transform 0.15s ease;
+}
+
+.map-toggle[aria-expanded="true"]::after {
+  content: none;
+}
+
+.map-toggle[aria-expanded="true"]::before {
+  content: "←";
+}
+
+.map-toggle:hover {
+  color: var(--navy);
+  border-color: var(--navy);
+}
+
+.map-toggle:hover::after {
+  transform: translateX(3px);
+}
+
+.map-toggle:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 2px;
+}
+
+.map-pair {
+  display: flex;
+  flex-wrap: wrap;                /* the second map goes underneath on narrow screens */
+  gap: 16px;
+  align-items: flex-start;
+  margin: 16px 0 8px;
+}
+
+.map-pair figure {
+  flex: 1 1 460px;
+  min-width: 0;
+}
+
+.map-pair figure[hidden] {
+  display: none;
+}
+
+.map-pair .vega-embed {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* ---------- Highlighted findings (pull quotes) ---------- */
+
+.highlight {
+  position: relative;
+  margin: 48px auto;
+  max-width: 760px;
+  padding: 28px 32px 24px 36px;
+  background: transparent;
+  border-left: 5px solid #A0461F;
+}
+
+.highlight::before {               /* large opening quote mark */
+  content: "\201C";
+  position: absolute;
+  top: -18px;
+  left: 22px;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 88px;
+  line-height: 1;
+  color: #A0461F;
+  opacity: 0.25;
+}
+
+.highlight-number {
+  margin: 0 0 4px;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 3.2rem;
+  font-weight: 600;
+  line-height: 1;
+  color: #A0461F;
+}
+
+.highlight-text {
+  margin: 0 0 12px;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 1.55rem;
+  font-weight: 400;              /* EB Garamond's regular weight (400 and 600 are loaded) */
+  line-height: 1.3;
+  color: var(--navy, #14213D);
+}
+
+.highlight-source {
+  margin: 0;
+  font-size: 0.85em;
+  color: var(--muted, #5A6475);
+}
+
+@media (max-width: 700px) {
+  .highlight {
+    padding: 22px 20px 18px 24px;
+  }
+  .highlight-number {
+    font-size: 2.4rem;
+  }
+  .highlight-text {
+    font-size: 1.25rem;
+  }
+}
+
+.section-label {
+  color: #A0461F;                /* the rust used in the charts and highlights */
+  font-weight: 600;              /* keep the label itself bold */
+  margin-right: 4px;
+}
+
+/* A paragraph that follows a chart inside a finding */
+.finding .after-chart {
+  margin-top: 20px;
+}
+
+/* A toggle that opens a chart underneath (arrow down, then up) */
+.map-toggle.toggle-down::after {
+  content: "↓";
+}
+
+.map-toggle.toggle-down[aria-expanded="true"]::before {
+  content: none;
+}
+
+.map-toggle.toggle-down[aria-expanded="true"]::after {
+  content: "↑";
+}
+
+.map-toggle.toggle-down:hover::after {
+  transform: translateY(2px);
+}
+
+.charts[hidden] {
+  display: none;
+}
+
+/* ---------- Conclusion: three gap cards and a policy list ---------- */
+
+.conclusion-lead {
+  font-size: 1.1em;
+  max-width: 900px;
+  margin-bottom: 24px;
+}
+
+.conclusion-lead strong {
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.gap-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 8px 0 32px;
+}
+
+.gap-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0;                              /* plain: no box, no top line */
+  background: transparent;
+  border: none;
+}
+
+.gap-label {
+  margin: 0 0 6px;
+  font-size: 0.8em;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.gap-number {
+  margin: 0 0 8px;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 2.6rem;
+  font-weight: 600;
+  line-height: 1;
+  color: #A0461F;
+}
+
+.gap-text {
+  flex-grow: 1;                            /* keeps the section references lined up at the bottom */
+  font-size: 0.95em;
+  margin-bottom: 12px;
+}
+
+.gap-source {
+  margin: 0;
+  font-size: 0.8em;
+  color: var(--muted);
+}
+
+.conclusion-sub {
+  margin: 0 0 12px;
+}
+
+.policy-list {
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+}
+
+.policy-list li {
+  position: relative;
+  padding: 10px 0 10px 30px;
+  border-bottom: 1px solid var(--line);
+  font-weight: 300;
+}
+
+.policy-list li:last-child {
+  border-bottom: none;
+}
+
+.policy-list li::before {                  /* rust arrow marker */
+  content: "→";
+  position: absolute;
+  left: 4px;
+  top: 10px;
+  font-weight: 600;
+  color: #A0461F;
+}
+
+.conclusion-note {
+  font-size: 0.88em;
+  font-style: italic;
+  color: var(--muted);
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .gap-cards {
+    grid-template-columns: 1fr;            /* cards stack on small screens */
+  }
+}
+
+/* ---------- Data and methods ---------- */
+
+.data-methods p {
+  max-width: 900px;
+}
+
+/* ---------- Links to other sections ("Section IV") ---------- */
+
+.section-link {
+  color: #A0461F;                          /* the rust of the section labels */
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  border-radius: 3px;
+  padding: 0 2px;
+  margin: 0 -2px;                          /* the padding doesn't shift the text */
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.section-link:hover,
+.section-link:focus-visible {
+  color: var(--navy);
+  text-decoration-style: solid;
+  background-color: rgba(160, 70, 31, 0.10);
+}
+
+/* Arriving at a section: leave a little room above, and flash its heading briefly */
+.finding {
+  scroll-margin-top: 16px;
+}
+
+.finding:target h3 {
+  animation: arrive 1.8s ease;
+  border-radius: 4px;
+}
+
+@keyframes arrive {
+  0%, 35% { background-color: rgba(160, 70, 31, 0.14); }
+  100%    { background-color: transparent; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .finding:target h3 { animation: none; }
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  border-top: 1px solid var();
+  padding-top: 18px;
+  text-align: center;
+}
+
+.site-footer p {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin: 0;
 }

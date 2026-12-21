@@ -1,0 +1,257 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Share of unemployed people who have been out of work for over 12 months, aged 18-24 and 25-49, UK, since 1992.",
+  "title": {
+    "anchor": "start",
+    "font": "EB Garamond, Georgia, serif",
+    "fontSize": 20,
+    "color": "#14213D",
+    "subtitleFont": "Public Sans, Helvetica, Arial, sans-serif",
+    "subtitleColor": "#5A6475",
+    "subtitleFontSize": 11.5,
+    "text": "Are young people getting stuck in unemployment?",
+    "subtitle": [
+      "Of the people who are unemployed, the share who have been out of work for more than 12 months, UK, seasonally adjusted.",
+      "Long spells when young are what the scarring research links to lower pay later. Click the legend to highlight a group; hover for values.",
+      "Source: ONS Labour Force Survey (rolling three-month averages)."
+    ]
+  },
+  "width": 640,
+  "height": 320,
+  "data": {
+    "url": "https://raw.githubusercontent.com/salamatu-abdulrahman/salamatu-abdulrahman.github.io/main/project/data/chart7_longterm.csv",
+    "format": {"type": "csv", "parse": {"date": "date", "value": "number"}}
+  },
+  "layer": [
+    {
+      "data": {
+        "values": [
+          {"date": "2008-09-01", "label": "Financial crisis"},
+          {"date": "2020-03-01", "label": "COVID"}
+        ]
+      },
+      "transform": [{"calculate": "toDate(datum.date)", "as": "date"}],
+      "layer": [
+        {
+          "mark": {"type": "rule", "color": "#5A6475", "strokeDash": [2, 3]},
+          "encoding": {"x": {"field": "date", "type": "temporal"}}
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "top",
+            "dx": 4,
+            "dy": 4,
+            "fontSize": 11,
+            "color": "#5A6475"
+          },
+          "encoding": {
+            "x": {"field": "date", "type": "temporal"},
+            "y": {"value": 0},
+            "text": {"field": "label"}
+          }
+        }
+      ]
+    },
+    {
+      "params": [
+        {
+          "name": "pick",
+          "select": {"type": "point", "fields": ["group"]},
+          "bind": "legend"
+        }
+      ],
+      "mark": {"type": "line", "strokeWidth": 2.5},
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "title": null,
+          "axis": {"format": "%Y", "tickCount": 10, "grid": false}
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "title": null,
+          "scale": {"domain": [0, 50], "nice": false},
+          "axis": {
+            "values": [0, 10, 20, 30, 40, 50],
+            "tickCount": 6,
+            "labelExpr": "datum.label + '%'",
+            "gridColor": "#dfe3ea",
+            "gridDash": [4, 4]
+          }
+        },
+        "color": {
+          "field": "group",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": ["Aged 18–24", "Aged 25–49"],
+            "range": ["#A0461F", "#14213D"]
+          },
+          "legend": {
+            "orient": "top",
+            "direction": "horizontal",
+            "symbolType": "stroke",
+            "symbolStrokeWidth": 3,
+            "labelFontSize": 12
+          }
+        },
+        "opacity": {
+          "condition": {"param": "pick", "empty": true, "value": 1},
+          "value": 0.15
+        }
+      }
+    },
+    {
+      "mark": {"type": "circle", "size": 60, "opacity": 0},
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "title": null,
+          "axis": {"format": "%Y", "tickCount": 10, "grid": false}
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "title": null,
+          "scale": {"domain": [0, 50], "nice": false},
+          "axis": {
+            "values": [0, 10, 20, 30, 40, 50],
+            "tickCount": 6,
+            "labelExpr": "datum.label + '%'",
+            "gridColor": "#dfe3ea",
+            "gridDash": [4, 4]
+          }
+        },
+        "tooltip": [
+          {"field": "group", "title": "Group"},
+          {"field": "period", "title": "Three months to"},
+          {
+            "field": "value",
+            "type": "quantitative",
+            "title": "Unemployed over 12 months (%)",
+            "format": ".1f"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "joinaggregate": [{"op": "max", "field": "date", "as": "last"}],
+          "groupby": ["group"]
+        },
+        {"filter": "datum.date == datum.last"},
+        {
+          "calculate": "replace(datum.group, 'Aged ', '') + ': ' + format(datum.value, '.0f') + '%'",
+          "as": "t"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {"type": "circle", "size": 55, "opacity": 1},
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {"format": "%Y", "tickCount": 10, "grid": false}
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 50], "nice": false},
+              "axis": {
+                "values": [0, 10, 20, 30, 40, 50],
+                "tickCount": 6,
+                "labelExpr": "datum.label + '%'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4]
+              }
+            },
+            "color": {
+              "field": "group",
+              "type": "nominal",
+              "title": null,
+              "scale": {
+                "domain": ["Aged 18–24", "Aged 25–49"],
+                "range": ["#A0461F", "#14213D"]
+              },
+              "legend": {
+                "orient": "top",
+                "direction": "horizontal",
+                "symbolType": "stroke",
+                "symbolStrokeWidth": 3,
+                "labelFontSize": 12
+              }
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 8,
+            "fontSize": 11.5,
+            "fontWeight": 700
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {"format": "%Y", "tickCount": 10, "grid": false}
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 50], "nice": false},
+              "axis": {
+                "values": [0, 10, 20, 30, 40, 50],
+                "tickCount": 6,
+                "labelExpr": "datum.label + '%'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4]
+              }
+            },
+            "text": {"field": "t"},
+            "color": {
+              "field": "group",
+              "type": "nominal",
+              "title": null,
+              "scale": {
+                "domain": ["Aged 18–24", "Aged 25–49"],
+                "range": ["#A0461F", "#14213D"]
+              },
+              "legend": {
+                "orient": "top",
+                "direction": "horizontal",
+                "symbolType": "stroke",
+                "symbolStrokeWidth": 3,
+                "labelFontSize": 12
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "config": {
+    "font": "Public Sans, Helvetica, Arial, sans-serif",
+    "background": "transparent",
+    "view": {"stroke": null},
+    "axis": {
+      "labelColor": "#14213D",
+      "domainColor": "#5A6475",
+      "tickColor": "#5A6475",
+      "labelFontSize": 11
+    },
+    "legend": {"labelColor": "#14213D"}
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Bar chart comparing the size of youth unemployment and NEET (a snapshot) with the number of young people the Youth Guarantee schemes and the Milburn review's proposal aim to help.",
+  "title": {
+    "anchor": "start",
+    "font": "EB Garamond, Georgia, serif",
+    "fontSize": 20,
+    "color": "#14213D",
+    "subtitleFont": "Public Sans, Helvetica, Arial, sans-serif",
+    "subtitleColor": "#5A6475",
+    "subtitleFontSize": 11.5,
+    "text": "How big are the plans compared with the problem?",
+    "subtitle": [
+      "Numbers of young people, on the same scale. The schemes are for 18–24s on Universal Credit who are looking for work;",
+      "most NEET young people are not looking. Not like-for-like: the problem is a snapshot, the plans count people helped over several years.",
+      "Sources: ONS (NEET, Labour Force Survey); Hansard and DWP (Jobs Guarantee); House of Commons Library; Milburn review (2026). Hover for details."
+    ]
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/salamatu-abdulrahman/salamatu-abdulrahman.github.io/refs/heads/main/project/data/chart8_scale.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "people": "number",
+        "order": "number",
+        "scar_per_person": "number"
+      }
+    }
+  },
+  "vconcat": [
+    {
+      "title": {
+        "text": "The problem now (a snapshot)",
+        "anchor": "start",
+        "fontSize": 13,
+        "font": "EB Garamond, Georgia, serif",
+        "color": "#14213D"
+      },
+      "transform": [
+        {"filter": "datum.group == 'The problem now'"},
+        {
+          "calculate": "format(datum.people, ',') + '  ·  ' + datum.period",
+          "as": "t"
+        }
+      ],
+      "width": 640,
+      "height": {"step": 30},
+      "layer": [
+        {
+          "mark": {"type": "bar", "height": {"band": 0.66}},
+          "encoding": {
+            "y": {
+              "field": "label",
+              "type": "nominal",
+              "title": null,
+              "sort": {"field": "order"},
+              "axis": {
+                "labelFontSize": 11.5,
+                "labelLimit": 300,
+                "domain": false,
+                "ticks": false,
+                "labelPadding": 8,
+                "minExtent": 290,
+                "maxExtent": 290
+              }
+            },
+            "x": {
+              "field": "people",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 1000000]},
+              "axis": {
+                "values": [0, 200000, 400000, 600000, 800000, 1000000],
+                "labelExpr": "datum.value == 0 ? '0' : format(datum.value / 1000, ',') + 'k'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4]
+              }
+            },
+            "color": {
+              "condition": {
+                "test": "indexof(datum.label, 'not looking') >= 0",
+                "value": "#6e2a10"
+              },
+              "value": "#A0461F"
+            },
+            "tooltip": [
+              {"field": "label", "title": "What"},
+              {
+                "field": "people",
+                "type": "quantitative",
+                "title": "Young people",
+                "format": ","
+              },
+              {"field": "period", "title": "When"},
+              {"field": "source", "title": "Source"}
+            ]
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 6,
+            "fontSize": 11,
+            "color": "#14213D"
+          },
+          "encoding": {
+            "y": {
+              "field": "label",
+              "type": "nominal",
+              "title": null,
+              "sort": {"field": "order"},
+              "axis": {
+                "labelFontSize": 11.5,
+                "labelLimit": 300,
+                "domain": false,
+                "ticks": false,
+                "labelPadding": 8,
+                "minExtent": 290,
+                "maxExtent": 290
+              }
+            },
+            "x": {
+              "field": "people",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 1000000]},
+              "axis": {
+                "values": [0, 200000, 400000, 600000, 800000, 1000000],
+                "labelExpr": "datum.value == 0 ? '0' : format(datum.value / 1000, ',') + 'k'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4]
+              }
+            },
+            "text": {"field": "t"}
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "text": "The plans (young people helped, over several years)",
+        "anchor": "start",
+        "fontSize": 13,
+        "font": "EB Garamond, Georgia, serif",
+        "color": "#14213D"
+      },
+      "transform": [
+        {"filter": "datum.group == 'The plans'"},
+        {
+          "calculate": "format(datum.people, ',') + '  ·  ' + datum.period",
+          "as": "t"
+        }
+      ],
+      "width": 640,
+      "height": {"step": 30},
+      "layer": [
+        {
+          "mark": {"type": "bar", "height": {"band": 0.66}},
+          "encoding": {
+            "y": {
+              "field": "label",
+              "type": "nominal",
+              "title": null,
+              "sort": {"field": "order"},
+              "axis": {
+                "labelFontSize": 11.5,
+                "labelLimit": 300,
+                "domain": false,
+                "ticks": false,
+                "labelPadding": 8,
+                "minExtent": 290,
+                "maxExtent": 290
+              }
+            },
+            "x": {
+              "field": "people",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 1000000]},
+              "axis": {
+                "values": [0, 200000, 400000, 600000, 800000, 1000000],
+                "labelExpr": "datum.value == 0 ? '0' : format(datum.value / 1000, ',') + 'k'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4]
+              }
+            },
+            "color": {"value": "#14213D"},
+            "tooltip": [
+              {"field": "label", "title": "What"},
+              {
+                "field": "people",
+                "type": "quantitative",
+                "title": "Young people",
+                "format": ","
+              },
+              {"field": "period", "title": "When"},
+              {"field": "source", "title": "Source"}
+            ]
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 6,
+            "fontSize": 11,
+            "color": "#14213D"
+          },
+          "encoding": {
+            "y": {
+              "field": "label",
+              "type": "nominal",
+              "title": null,
+              "sort": {"field": "order"},
+              "axis": {
+                "labelFontSize": 11.5,
+                "labelLimit": 300,
+                "domain": false,
+                "ticks": false,
+                "labelPadding": 8,
+                "minExtent": 290,
+                "maxExtent": 290
+              }
+            },
+            "x": {
+              "field": "people",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 1000000]},
+              "axis": {
+                "values": [0, 200000, 400000, 600000, 800000, 1000000],
+                "labelExpr": "datum.value == 0 ? '0' : format(datum.value / 1000, ',') + 'k'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4]
+              }
+            },
+            "text": {"field": "t"}
+          }
+        },
+        {
+          "transform": [
+            {
+              "aggregate": [
+                {"op": "max", "field": "scar_per_person", "as": "s"}
+              ]
+            },
+            {
+              "calculate": "'Scarring (illustrative): each young person helped out of long-term unemployment avoids about £' + format(datum.s, ',') + ' of lost earnings'",
+              "as": "a"
+            },
+            {
+              "calculate": "'(median full-time pay £40,911 × 12% wage scar × 20 years; Gregg and Tominey, 2005)'",
+              "as": "b"
+            }
+          ],
+          "layer": [
+            {
+              "mark": {
+                "type": "text",
+                "align": "left",
+                "baseline": "top",
+                "x": 0,
+                "y": 124,
+                "fontSize": 10.5,
+                "fontWeight": 600,
+                "color": "#A0461F"
+              },
+              "encoding": {"text": {"field": "a"}}
+            },
+            {
+              "mark": {
+                "type": "text",
+                "align": "left",
+                "baseline": "top",
+                "x": 0,
+                "y": 139,
+                "fontSize": 10,
+                "color": "#5A6475"
+              },
+              "encoding": {"text": {"field": "b"}}
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "spacing": 20,
+  "config": {
+    "font": "Public Sans, Helvetica, Arial, sans-serif",
+    "background": "transparent",
+    "view": {"stroke": null},
+    "axis": {
+      "labelColor": "#14213D",
+      "domainColor": "#5A6475",
+      "tickColor": "#5A6475",
+      "labelFontSize": 11
+    },
+    "legend": {"labelColor": "#14213D"}
+  }
+}

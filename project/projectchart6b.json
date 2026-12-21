@@ -1,0 +1,328 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Coefficient chart: each indicator's standardised link with the youth claimant rate, on its own and with the other three held constant, with 95% confidence intervals.",
+  "title": {
+    "anchor": "start",
+    "font": "EB Garamond, Georgia, serif",
+    "fontSize": 20,
+    "color": "#14213D",
+    "subtitleFont": "Public Sans, Helvetica, Arial, sans-serif",
+    "subtitleColor": "#5A6475",
+    "subtitleFontSize": 11.5,
+    "text": "Which links hold when the four indicators are considered together?",
+    "subtitle": [
+      "Change in youth claimant rate (percentage points) for a one standard deviation rise in each indicator, with 95% confidence intervals.",
+      "Grey: the indicator on its own (as in the panels above). Navy: holding the other three constant (multiple regression).",
+      "Great Britain, the same 348 local authorities in both. Hover for details."
+    ]
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/salamatu-abdulrahman/salamatu-abdulrahman.github.io/main/project/data/chart6_coefficients.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "coef": "number",
+        "ci_low": "number",
+        "ci_high": "number",
+        "p_value": "number",
+        "r_squared": "number",
+        "n": "number"
+      }
+    }
+  },
+  "transform": [
+    {
+      "calculate": "indexof(datum.indicator, 'retail') >= 0 ? 'Retail & hospitality share' : indexof(datum.indicator, 'Business sites') >= 0 ? 'Business sites per resident' : indexof(datum.indicator, 'pay') >= 0 ? 'Median weekly pay' : 'No work requirements (young claimants)'",
+      "as": "label"
+    }
+  ],
+  "width": 560,
+  "height": {"step": 46},
+  "layer": [
+    {
+      "mark": {"type": "rule", "color": "#5A6475", "strokeWidth": 1},
+      "encoding": {"x": {"datum": 0}}
+    },
+    {
+      "data": {
+        "values": [
+          {"x": -1.15, "t": "← lower youth claims", "a": "left"},
+          {"x": 1.15, "t": "higher youth claims →", "a": "right"}
+        ]
+      },
+      "mark": {
+        "type": "text",
+        "baseline": "bottom",
+        "y": -6,
+        "fontSize": 10.5,
+        "color": "#5A6475",
+        "align": {"expr": "datum.a"}
+      },
+      "encoding": {
+        "x": {"field": "x", "type": "quantitative"},
+        "text": {"field": "t"}
+      }
+    },
+    {
+      "mark": {"type": "rule", "strokeWidth": 2.2},
+      "encoding": {
+        "y": {
+          "field": "label",
+          "type": "nominal",
+          "title": null,
+          "sort": [
+            "Retail & hospitality share",
+            "Business sites per resident",
+            "Median weekly pay",
+            "No work requirements (young claimants)"
+          ],
+          "axis": {
+            "labelFontSize": 11.5,
+            "labelLimit": 260,
+            "domain": false,
+            "ticks": false,
+            "labelPadding": 8
+          }
+        },
+        "yOffset": {
+          "field": "model",
+          "type": "nominal",
+          "sort": ["On its own", "With the other three held constant"],
+          "scale": {"paddingInner": 0.25}
+        },
+        "x": {
+          "field": "ci_low",
+          "type": "quantitative",
+          "title": "Points of youth claimant rate per one standard deviation of the indicator",
+          "scale": {"domain": [-1.2, 1.2], "nice": false},
+          "axis": {
+            "values": [-1, -0.5, 0, 0.5, 1],
+            "labelExpr": "datum.value > 0 ? '+' + datum.label : datum.label",
+            "gridColor": "#dfe3ea",
+            "gridDash": [4, 4],
+            "titleColor": "#5A6475",
+            "titleFontWeight": 500
+          }
+        },
+        "x2": {"field": "ci_high"},
+        "color": {
+          "field": "model",
+          "type": "nominal",
+          "title": null,
+          "sort": ["On its own", "With the other three held constant"],
+          "scale": {
+            "domain": ["On its own", "With the other three held constant"],
+            "range": ["#9aa3b2", "#14213D"]
+          },
+          "legend": {
+            "orient": "top",
+            "direction": "horizontal",
+            "symbolType": "circle",
+            "labelFontSize": 11.5,
+            "labelLimit": 300
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "circle",
+        "size": 110,
+        "opacity": 1,
+        "stroke": "white",
+        "strokeWidth": 1
+      },
+      "encoding": {
+        "y": {
+          "field": "label",
+          "type": "nominal",
+          "title": null,
+          "sort": [
+            "Retail & hospitality share",
+            "Business sites per resident",
+            "Median weekly pay",
+            "No work requirements (young claimants)"
+          ],
+          "axis": {
+            "labelFontSize": 11.5,
+            "labelLimit": 260,
+            "domain": false,
+            "ticks": false,
+            "labelPadding": 8
+          }
+        },
+        "yOffset": {
+          "field": "model",
+          "type": "nominal",
+          "sort": ["On its own", "With the other three held constant"],
+          "scale": {"paddingInner": 0.25}
+        },
+        "x": {
+          "field": "coef",
+          "type": "quantitative",
+          "title": "Points of youth claimant rate per one standard deviation of the indicator",
+          "scale": {"domain": [-1.2, 1.2], "nice": false},
+          "axis": {
+            "values": [-1, -0.5, 0, 0.5, 1],
+            "labelExpr": "datum.value > 0 ? '+' + datum.label : datum.label",
+            "gridColor": "#dfe3ea",
+            "gridDash": [4, 4],
+            "titleColor": "#5A6475",
+            "titleFontWeight": 500
+          }
+        },
+        "color": {
+          "field": "model",
+          "type": "nominal",
+          "title": null,
+          "sort": ["On its own", "With the other three held constant"],
+          "scale": {
+            "domain": ["On its own", "With the other three held constant"],
+            "range": ["#9aa3b2", "#14213D"]
+          },
+          "legend": {
+            "orient": "top",
+            "direction": "horizontal",
+            "symbolType": "circle",
+            "labelFontSize": 11.5,
+            "labelLimit": 300
+          }
+        },
+        "tooltip": [
+          {"field": "indicator", "title": "Indicator"},
+          {"field": "model", "title": "Model"},
+          {
+            "field": "coef",
+            "type": "quantitative",
+            "title": "Points per 1 s.d.",
+            "format": "+.2f"
+          },
+          {
+            "field": "ci_low",
+            "type": "quantitative",
+            "title": "95% CI from",
+            "format": "+.2f"
+          },
+          {
+            "field": "ci_high",
+            "type": "quantitative",
+            "title": "95% CI to",
+            "format": "+.2f"
+          },
+          {
+            "field": "p_value",
+            "type": "quantitative",
+            "title": "p-value",
+            "format": ".2g"
+          },
+          {
+            "field": "r_squared",
+            "type": "quantitative",
+            "title": "Model R²",
+            "format": ".2f"
+          },
+          {"field": "n", "type": "quantitative", "title": "Areas"}
+        ]
+      }
+    },
+    {
+      "mark": {"type": "text", "fontSize": 10.5, "fontWeight": 600, "dy": -11},
+      "encoding": {
+        "y": {
+          "field": "label",
+          "type": "nominal",
+          "title": null,
+          "sort": [
+            "Retail & hospitality share",
+            "Business sites per resident",
+            "Median weekly pay",
+            "No work requirements (young claimants)"
+          ],
+          "axis": {
+            "labelFontSize": 11.5,
+            "labelLimit": 260,
+            "domain": false,
+            "ticks": false,
+            "labelPadding": 8
+          }
+        },
+        "yOffset": {
+          "field": "model",
+          "type": "nominal",
+          "sort": ["On its own", "With the other three held constant"],
+          "scale": {"paddingInner": 0.25}
+        },
+        "x": {
+          "field": "coef",
+          "type": "quantitative",
+          "title": "Points of youth claimant rate per one standard deviation of the indicator",
+          "scale": {"domain": [-1.2, 1.2], "nice": false},
+          "axis": {
+            "values": [-1, -0.5, 0, 0.5, 1],
+            "labelExpr": "datum.value > 0 ? '+' + datum.label : datum.label",
+            "gridColor": "#dfe3ea",
+            "gridDash": [4, 4],
+            "titleColor": "#5A6475",
+            "titleFontWeight": 500
+          }
+        },
+        "text": {"field": "coef", "type": "quantitative", "format": "+.2f"},
+        "color": {
+          "field": "model",
+          "type": "nominal",
+          "title": null,
+          "sort": ["On its own", "With the other three held constant"],
+          "scale": {
+            "domain": ["On its own", "With the other three held constant"],
+            "range": ["#9aa3b2", "#14213D"]
+          },
+          "legend": {
+            "orient": "top",
+            "direction": "horizontal",
+            "symbolType": "circle",
+            "labelFontSize": 11.5,
+            "labelLimit": 300
+          }
+        }
+      }
+    },
+    {
+      "transform": [
+        {"filter": "datum.model == 'With the other three held constant'"},
+        {
+          "aggregate": [
+            {"op": "max", "field": "r_squared", "as": "r2"},
+            {"op": "max", "field": "n", "as": "n"}
+          ]
+        },
+        {
+          "calculate": "'All four together: R² ' + format(datum.r2, '.2f') + ', n ' + datum.n",
+          "as": "t"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "baseline": "bottom",
+        "x": {"expr": "width"},
+        "y": {"expr": "height"},
+        "dy": -4,
+        "fontSize": 10.5,
+        "color": "#5A6475"
+      },
+      "encoding": {"text": {"field": "t"}}
+    }
+  ],
+  "config": {
+    "font": "Public Sans, Helvetica, Arial, sans-serif",
+    "background": "transparent",
+    "view": {"stroke": null},
+    "axis": {
+      "labelColor": "#14213D",
+      "domainColor": "#5A6475",
+      "tickColor": "#5A6475",
+      "labelFontSize": 11
+    },
+    "legend": {"labelColor": "#14213D"}
+  }
+}

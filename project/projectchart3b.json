@@ -1,0 +1,321 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Share of Universal Credit claimants searching for work and with no work requirements, aged 16-24, monthly from 2019, with a selectable older comparison group.",
+  "title": {
+    "text": "What Universal Credit expects of young claimants, over time",
+    "subtitle": [
+      "Share of people on Universal Credit in each conditionality regime, Great Britain, monthly from January 2019.",
+      "Source: DWP Stat-Xplore, People on Universal Credit."
+    ],
+    "anchor": "start",
+    "font": "EB Garamond, Georgia, serif",
+    "fontSize": 20,
+    "color": "#14213D",
+    "subtitleFont": "Public Sans, Helvetica, Arial, sans-serif",
+    "subtitleColor": "#5A6475",
+    "subtitleFontSize": 11.5
+  },
+  "params": [
+    {
+      "name": "compare",
+      "value": "Aged 25 and over",
+      "bind": {
+        "input": "select",
+        "options": [
+          "Aged 25 and over",
+          "Aged 25–49",
+          "Aged 50 and over",
+          "No comparison"
+        ],
+        "name": "Compare with: "
+      }
+    }
+  ],
+  "width": 640,
+  "height": 320,
+  "data": {
+    "url": "https://raw.githubusercontent.com/salamatu-abdulrahman/salamatu-abdulrahman.github.io/refs/heads/main/project/data/chart3b_data.json"
+  },
+  "transform": [
+    {"calculate": "toDate(datum.date)", "as": "date"},
+    {"filter": "datum.date >= datetime(2019, 0, 1)"},
+    {
+      "filter": {
+        "field": "regime",
+        "oneOf": ["Searching for work", "No work requirements"]
+      }
+    },
+    {"filter": "datum.group == 'Aged 16–24' || datum.group == compare"},
+    {
+      "calculate": "datum.group == 'Aged 16–24' ? '16–24' : datum.group == 'Aged 25 and over' ? '25+' : datum.group == 'Aged 25–49' ? '25–49' : '50+'",
+      "as": "short"
+    }
+  ],
+  "layer": [
+    {
+      "params": [
+        {
+          "name": "pick",
+          "select": {"type": "point", "fields": ["regime"]},
+          "bind": "legend"
+        }
+      ],
+      "mark": {"type": "line", "strokeWidth": 2.4, "interpolate": "monotone"},
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "title": null,
+          "axis": {"format": "%Y", "tickCount": 8, "grid": false}
+        },
+        "y": {
+          "field": "share",
+          "type": "quantitative",
+          "title": null,
+          "scale": {"domain": [0, 70]},
+          "axis": {
+            "labelExpr": "datum.label + '%'",
+            "gridColor": "#dfe3ea",
+            "gridDash": [4, 4],
+            "tickCount": 7
+          }
+        },
+        "color": {
+          "field": "regime",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": ["Searching for work", "No work requirements"],
+            "range": ["#1F5FAD", "#A0461F"]
+          },
+          "legend": {
+            "orient": "top",
+            "direction": "horizontal",
+            "symbolType": "stroke",
+            "symbolStrokeWidth": 3,
+            "labelFontSize": 12,
+            "labelLimit": 0
+          }
+        },
+        "strokeDash": {
+          "field": "group",
+          "type": "nominal",
+          "legend": null,
+          "scale": {
+            "domain": [
+              "Aged 16–24",
+              "Aged 25 and over",
+              "Aged 25–49",
+              "Aged 50 and over"
+            ],
+            "range": [[1, 0], [6, 4], [6, 4], [6, 4]]
+          }
+        },
+        "detail": {"field": "group"},
+        "opacity": {
+          "condition": {"param": "pick", "value": 1, "empty": true},
+          "value": 0.15
+        },
+        "tooltip": [
+          {"field": "month", "title": "Month"},
+          {"field": "group", "title": "Age group"},
+          {"field": "regime", "title": "Regime"},
+          {
+            "field": "share",
+            "type": "quantitative",
+            "title": "Share of claimants (%)",
+            "format": ".1f"
+          },
+          {
+            "field": "people",
+            "type": "quantitative",
+            "title": "People",
+            "format": ","
+          },
+          {"field": "meaning", "title": "What it means"}
+        ]
+      }
+    },
+    {
+      "transform": [
+        {"joinaggregate": [{"op": "max", "field": "date", "as": "last"}]},
+        {"filter": "datum.date == datum.last"},
+        {
+          "calculate": "datum.short + ': ' + format(datum.share, '.0f') + '%'",
+          "as": "lab"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {"type": "circle", "size": 40},
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {"format": "%Y", "tickCount": 8, "grid": false}
+            },
+            "y": {
+              "field": "share",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 70]},
+              "axis": {
+                "labelExpr": "datum.label + '%'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4],
+                "tickCount": 7
+              }
+            },
+            "color": {
+              "field": "regime",
+              "type": "nominal",
+              "title": null,
+              "scale": {
+                "domain": ["Searching for work", "No work requirements"],
+                "range": ["#1F5FAD", "#A0461F"]
+              },
+              "legend": {
+                "orient": "top",
+                "direction": "horizontal",
+                "symbolType": "stroke",
+                "symbolStrokeWidth": 3,
+                "labelFontSize": 12,
+                "labelLimit": 0
+              }
+            },
+            "tooltip": [
+              {"field": "month", "title": "Month"},
+              {"field": "group", "title": "Age group"},
+              {"field": "regime", "title": "Regime"},
+              {
+                "field": "share",
+                "type": "quantitative",
+                "title": "Share of claimants (%)",
+                "format": ".1f"
+              },
+              {
+                "field": "people",
+                "type": "quantitative",
+                "title": "People",
+                "format": ","
+              },
+              {"field": "meaning", "title": "What it means"}
+            ]
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 7,
+            "fontSize": 11,
+            "fontWeight": 700,
+            "dy": -7
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {"format": "%Y", "tickCount": 8, "grid": false}
+            },
+            "y": {
+              "field": "share",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 70]},
+              "axis": {
+                "labelExpr": "datum.label + '%'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4],
+                "tickCount": 7
+              }
+            },
+            "color": {
+              "field": "regime",
+              "type": "nominal",
+              "title": null,
+              "scale": {
+                "domain": ["Searching for work", "No work requirements"],
+                "range": ["#1F5FAD", "#A0461F"]
+              },
+              "legend": {
+                "orient": "top",
+                "direction": "horizontal",
+                "symbolType": "stroke",
+                "symbolStrokeWidth": 3,
+                "labelFontSize": 12,
+                "labelLimit": 0
+              }
+            },
+            "text": {"field": "lab"}
+          },
+          "transform": [{"filter": "datum.regime == 'Searching for work'"}]
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 7,
+            "fontSize": 11,
+            "fontWeight": 700,
+            "dy": 7
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {"format": "%Y", "tickCount": 8, "grid": false}
+            },
+            "y": {
+              "field": "share",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 70]},
+              "axis": {
+                "labelExpr": "datum.label + '%'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4],
+                "tickCount": 7
+              }
+            },
+            "color": {
+              "field": "regime",
+              "type": "nominal",
+              "title": null,
+              "scale": {
+                "domain": ["Searching for work", "No work requirements"],
+                "range": ["#1F5FAD", "#A0461F"]
+              },
+              "legend": {
+                "orient": "top",
+                "direction": "horizontal",
+                "symbolType": "stroke",
+                "symbolStrokeWidth": 3,
+                "labelFontSize": 12,
+                "labelLimit": 0
+              }
+            },
+            "text": {"field": "lab"}
+          },
+          "transform": [{"filter": "datum.regime == 'No work requirements'"}]
+        }
+      ]
+    }
+  ],
+  "config": {
+    "font": "Public Sans, Helvetica, Arial, sans-serif",
+    "background": "transparent",
+    "view": {"stroke": null},
+    "axis": {
+      "labelColor": "#14213D",
+      "domainColor": "#5A6475",
+      "tickColor": "#5A6475",
+      "labelFontSize": 11
+    },
+    "legend": {"labelColor": "#14213D"},
+    "padding": {"left": 5, "right": 70, "top": 5, "bottom": 5}
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Young people aged 16-24 not in education, employment or training (NEET), unemployed or economically inactive, UK, quarterly since 2001.",
+  "title": {
+    "anchor": "start",
+    "font": "EB Garamond, Georgia, serif",
+    "fontSize": 20,
+    "color": "#14213D",
+    "subtitleFont": "Public Sans, Helvetica, Arial, sans-serif",
+    "subtitleColor": "#5A6475",
+    "subtitleFontSize": 11.5,
+    "text": "Most young people not in education, employment or training are not looking for work",
+    "subtitle": [
+      "16–24s, UK, seasonally adjusted, quarterly.",
+      "Source: ONS, Young people not in education, employment or training (NEET)."
+    ]
+  },
+  "params": [
+    {
+      "name": "measure",
+      "value": "Number of young people",
+      "bind": {
+        "input": "select",
+        "options": ["Number of young people", "Share of all 16–24s (%)"],
+        "name": "Show: "
+      }
+    }
+  ],
+  "width": 640,
+  "height": 300,
+  "data": {
+    "url": "https://raw.githubusercontent.com/salamatu-abdulrahman/salamatu-abdulrahman.github.io/refs/heads/main/project/data/chart3a_data.json"
+  },
+  "transform": [
+    {"calculate": "toDate(datum.date)", "as": "date"},
+    {
+      "calculate": "measure == 'Number of young people' ? datum.thousands : datum.share_of_all_16_24",
+      "as": "value"
+    }
+  ],
+  "layer": [
+    {
+      "params": [
+        {
+          "name": "pick",
+          "select": {"type": "point", "fields": ["status"]},
+          "bind": "legend"
+        }
+      ],
+      "mark": {
+        "type": "area",
+        "line": {"strokeWidth": 1.2},
+        "interpolate": "monotone"
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "title": null,
+          "axis": {"format": "%Y", "tickCount": 8, "grid": false},
+          "scale": {
+            "domain": [{"expr": "datetime(2001, 9, 1)"}, {"expr": "now()"}]
+          }
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "stack": "zero",
+          "title": null,
+          "axis": {
+            "labelExpr": "measure == 'Share of all 16–24s (%)' ? datum.label + '%' : datum.label + 'k'",
+            "gridColor": "#dfe3ea",
+            "gridDash": [4, 4],
+            "tickCount": 6
+          }
+        },
+        "color": {
+          "field": "status",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "Unemployed (looking for work)",
+              "Economically inactive (not looking)"
+            ],
+            "range": ["#1F5FAD", "#A0461F"]
+          },
+          "legend": {
+            "orient": "top",
+            "direction": "horizontal",
+            "symbolType": "square",
+            "labelFontSize": 12,
+            "labelLimit": 0
+          }
+        },
+        "order": {"field": "status", "sort": "descending"},
+        "opacity": {
+          "condition": {"param": "pick", "value": 0.85, "empty": true},
+          "value": 0.15
+        },
+        "tooltip": [
+          {"field": "quarter", "title": "Quarter"},
+          {"field": "status", "title": "Group"},
+          {
+            "field": "thousands",
+            "type": "quantitative",
+            "title": "People (thousands)",
+            "format": ",.0f"
+          },
+          {
+            "field": "share_of_all_16_24",
+            "type": "quantitative",
+            "title": "Share of all 16–24s (%)",
+            "format": ".1f"
+          },
+          {
+            "field": "inactive_share_of_neet",
+            "type": "quantitative",
+            "title": "Inactive share of NEET (%)",
+            "format": ".0f"
+          }
+        ]
+      }
+    },
+    {
+      "data": {"values": [{"d": "2019-01-01", "t": "2019: series reweighted"}]},
+      "transform": [{"calculate": "toDate(datum.d)", "as": "date"}],
+      "layer": [
+        {
+          "mark": {"type": "rule", "color": "#5A6475", "strokeDash": [3, 3]},
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {"format": "%Y", "tickCount": 8, "grid": false}
+            }
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "bottom",
+            "dx": 4,
+            "dy": -5,
+            "fontSize": 10,
+            "color": "white",
+            "fontWeight": 600
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {"format": "%Y", "tickCount": 8, "grid": false}
+            },
+            "y": {"value": {"expr": "height"}},
+            "text": {"field": "t"}
+          }
+        }
+      ]
+    },
+    {
+      "transform": [
+        {"joinaggregate": [{"op": "max", "field": "date", "as": "latest"}]},
+        {
+          "filter": "datum.date == datum.latest && datum.status == 'Economically inactive (not looking)'"
+        },
+        {
+          "calculate": "datum.quarter + ': ' + format(datum.inactive_share_of_neet, '.0f') + '% of NEET 16–24s not looking for work'",
+          "as": "note"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "baseline": "top",
+        "dy": 6,
+        "dx": -2,
+        "fontSize": 11,
+        "fontWeight": 600,
+        "color": "#A0461F"
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "title": null,
+          "axis": {"format": "%Y", "tickCount": 8, "grid": false}
+        },
+        "y": {"value": 0},
+        "text": {"field": "note"}
+      }
+    }
+  ],
+  "config": {
+    "font": "Public Sans, Helvetica, Arial, sans-serif",
+    "background": "transparent",
+    "view": {"stroke": null},
+    "axis": {
+      "labelColor": "#14213D",
+      "domainColor": "#5A6475",
+      "tickColor": "#5A6475",
+      "labelFontSize": 11
+    },
+    "legend": {"labelColor": "#14213D"}
+  }
+}

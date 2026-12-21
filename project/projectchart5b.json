@@ -1,0 +1,143 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Heat map of the k-means area types: each type's average on each indicator, coloured by standardised score.",
+  "title": {
+    "anchor": "start",
+    "font": "EB Garamond, Georgia, serif",
+    "fontSize": 20,
+    "color": "#14213D",
+    "subtitleFont": "Public Sans, Helvetica, Arial, sans-serif",
+    "subtitleColor": "#5A6475",
+    "subtitleFontSize": 11.5,
+    "text": "What defines each area type",
+    "subtitle": [
+      "Each type's average on the six indicators; the UK council average is shown under each column."
+    ]
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/salamatu-abdulrahman/salamatu-abdulrahman.github.io/main/portfolio/CC10/cc10b_cluster_profiles.csv",
+    "format": {
+      "type": "csv",
+      "parse": {"z": "number", "average": "number", "type": "number"}
+    }
+  },
+  "transform": [
+    {
+      "calculate": "datum.indicator == 'youth_claim_rate' || datum.indicator == 'youth_sector_share' || datum.indicator == 'youth_nwr_share' ? format(datum.average, '.1f') + '%' : datum.indicator == 'youth_claim_change' ? format(datum.average, '+.1f') + ' pts' : datum.indicator == 'median_pay' ? '£' + format(datum.average, ',.0f') : format(datum.average, ',.0f')",
+      "as": "shown"
+    },
+    {"calculate": "datum.type == 0 ? datum.average : null", "as": "uk_val"},
+    {
+      "joinaggregate": [{"op": "max", "field": "uk_val", "as": "uk_avg"}],
+      "groupby": ["indicator"]
+    },
+    {"filter": "datum.type != 0"},
+    {
+      "calculate": "datum.indicator == 'youth_claim_rate' || datum.indicator == 'youth_sector_share' || datum.indicator == 'youth_nwr_share' ? format(datum.uk_avg, '.1f') + '%' : datum.indicator == 'youth_claim_change' ? format(datum.uk_avg, '+.1f') + ' pts' : datum.indicator == 'median_pay' ? '£' + format(datum.uk_avg, ',.0f') : format(datum.uk_avg, ',.0f')",
+      "as": "uk_txt"
+    },
+    {
+      "calculate": "(datum.indicator_name == 'Youth claimant rate' ? 'Youth~claimant rate' : datum.indicator_name == 'Change since 2019' ? 'Change~since 2019' : datum.indicator_name == 'Median weekly pay' ? 'Median~weekly pay' : datum.indicator_name == 'Business sites per 1,000 residents' ? 'Business sites~per 1,000 residents' : datum.indicator_name == 'Share of sites in retail & hospitality' ? 'Share of sites in~retail & hospitality' : 'Young claimants with~no work requirements') + '~UK average: ' + datum.uk_txt",
+      "as": "column"
+    },
+    {
+      "calculate": "indexof([\"Youth claimant rate\", \"Change since 2019\", \"Median weekly pay\", \"Business sites per 1,000 residents\", \"Share of sites in retail & hospitality\", \"Young claimants with no work requirements\"], datum.indicator_name)",
+      "as": "col_order"
+    },
+    {"calculate": "datum.type_label", "as": "type_name"}
+  ],
+  "width": {"step": 122},
+  "height": {"step": 46},
+  "encoding": {
+    "x": {
+      "field": "column",
+      "type": "nominal",
+      "sort": {"field": "col_order", "op": "min"},
+      "title": null,
+      "axis": {
+        "orient": "bottom",
+        "labelAngle": 0,
+        "labelLimit": 160,
+        "labelFontSize": 10.5,
+        "domain": false,
+        "ticks": false,
+        "labelExpr": "split(datum.label, '~')",
+        "labelBaseline": "top",
+        "labelPadding": 6
+      }
+    },
+    "y": {
+      "field": "type_name",
+      "type": "nominal",
+      "title": null,
+      "axis": {
+        "domain": false,
+        "ticks": false,
+        "labelFontWeight": 700,
+        "labelLimit": 260
+      },
+      "sort": "ascending"
+    }
+  },
+  "layer": [
+    {
+      "mark": {"type": "rect", "stroke": "white", "strokeWidth": 2},
+      "encoding": {
+        "color": {
+          "field": "z",
+          "type": "quantitative",
+          "title": "Compared with the UK council average",
+          "scale": {
+            "scheme": "redblue",
+            "domain": [-2, 2],
+            "domainMid": 0,
+            "clamp": true
+          },
+          "legend": {
+            "orient": "bottom",
+            "direction": "horizontal",
+            "gradientLength": 220,
+            "values": [-2, -1, 0, 1, 2],
+            "labelExpr": "datum.value == -2 ? 'well below' : datum.value == 0 ? 'average' : datum.value == 2 ? 'well above' : ''",
+            "titleLimit": 300
+          }
+        },
+        "tooltip": [
+          {"field": "type_label", "title": "Area type"},
+          {"field": "type_features", "title": "What stands out"},
+          {"field": "indicator_name", "title": "Indicator"},
+          {"field": "shown", "title": "Average"},
+          {"field": "uk_txt", "title": "UK council average"},
+          {
+            "field": "z",
+            "type": "quantitative",
+            "title": "Standardised",
+            "format": "+.2f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {"type": "text", "fontSize": 12, "fontWeight": 600},
+      "encoding": {
+        "text": {"field": "shown"},
+        "color": {
+          "condition": {"test": "abs(datum.z) > 1.1", "value": "white"},
+          "value": "#1d3d63"
+        }
+      }
+    }
+  ],
+  "config": {
+    "font": "Public Sans, Helvetica, Arial, sans-serif",
+    "background": "transparent",
+    "view": {"stroke": null},
+    "axis": {
+      "labelColor": "#14213D",
+      "domainColor": "#5A6475",
+      "tickColor": "#5A6475",
+      "labelFontSize": 11
+    },
+    "legend": {"labelColor": "#14213D"}
+  }
+}

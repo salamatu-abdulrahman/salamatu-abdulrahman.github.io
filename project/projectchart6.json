@@ -1,0 +1,967 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Dashboard of four scatter panels: youth claimant rate by UK local authority against four local indicators, each with a simple OLS line, slope, R² and n; linked selection.",
+  "title": {
+    "anchor": "start",
+    "font": "EB Garamond, Georgia, serif",
+    "fontSize": 20,
+    "color": "#14213D",
+    "subtitleFont": "Public Sans, Helvetica, Arial, sans-serif",
+    "subtitleColor": "#5A6475",
+    "subtitleFontSize": 11.5,
+    "text": "What do areas with more young claimants have in common?",
+    "subtitle": [
+      "Each dot is a local authority: its youth claimant rate (up) against a local indicator (across), with a simple least-squares line.",
+      "Panels are ordered by R², strongest first. City of London and Isles of Scilly left out (see notes)."
+    ]
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/salamatu-abdulrahman/salamatu-abdulrahman.github.io/main/portfolio/CC10/cc10b_la_clusters.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "youth_claim_rate": "number",
+        "median_pay": "number",
+        "sites_per_1000": "number",
+        "youth_sector_share": "number",
+        "youth_nwr_share": "number"
+      }
+    }
+  },
+  "transform": [
+    {
+      "filter": "datum.name != 'City of London' && datum.name != 'Isles of Scilly'"
+    }
+  ],
+  "params": [
+    {
+      "name": "area",
+      "select": {
+        "type": "point",
+        "fields": ["geo_id"],
+        "on": "click",
+        "clear": "dblclick"
+      },
+      "views": ["dots1", "dots2", "dots3", "dots4"]
+    },
+    {
+      "name": "type_pick",
+      "select": {"type": "point", "fields": ["type_label"]},
+      "bind": "legend",
+      "views": ["dots1"]
+    }
+  ],
+  "concat": [
+    {
+      "title": {
+        "text": "1. Share of business sites in retail & hospitality",
+        "anchor": "start",
+        "fontSize": 12.5,
+        "font": "EB Garamond, Georgia, serif",
+        "color": "#14213D"
+      },
+      "width": 300,
+      "height": 220,
+      "transform": [
+        {"calculate": "datum['youth_sector_share']", "as": "x"},
+        {"filter": "isValid(datum.x) && isValid(datum.youth_claim_rate)"},
+        {
+          "joinaggregate": [
+            {"op": "mean", "field": "x", "as": "mx"},
+            {"op": "mean", "field": "youth_claim_rate", "as": "my"},
+            {"op": "count", "as": "n"}
+          ]
+        },
+        {
+          "calculate": "(datum.x - datum.mx) * (datum.youth_claim_rate - datum.my)",
+          "as": "dxdy"
+        },
+        {"calculate": "pow(datum.x - datum.mx, 2)", "as": "dx2"},
+        {"calculate": "pow(datum.youth_claim_rate - datum.my, 2)", "as": "dy2"},
+        {
+          "joinaggregate": [
+            {"op": "sum", "field": "dxdy", "as": "sxy"},
+            {"op": "sum", "field": "dx2", "as": "sxx"},
+            {"op": "sum", "field": "dy2", "as": "syy"}
+          ]
+        },
+        {"calculate": "datum.sxy / datum.sxx", "as": "slope"},
+        {"calculate": "datum.my - datum.slope * datum.mx", "as": "intercept"},
+        {
+          "calculate": "datum.intercept + datum.slope * datum.x",
+          "as": "fitted"
+        },
+        {
+          "calculate": "datum.youth_claim_rate - datum.fitted",
+          "as": "residual"
+        },
+        {"calculate": "pow(datum.sxy, 2) / (datum.sxx * datum.syy)", "as": "r2"}
+      ],
+      "layer": [
+        {
+          "name": "dots1",
+          "mark": {
+            "type": "circle",
+            "size": 26,
+            "stroke": "white",
+            "strokeWidth": 0.4,
+            "cursor": "pointer"
+          },
+          "encoding": {
+            "x": {
+              "field": "x",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"zero": false, "nice": true},
+              "axis": {
+                "labelExpr": "datum.value + '%'",
+                "grid": false,
+                "tickCount": 5,
+                "labelFontSize": 10
+              }
+            },
+            "y": {
+              "field": "youth_claim_rate",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 12], "nice": false},
+              "axis": {
+                "values": [0, 2, 4, 6, 8, 10],
+                "tickCount": 6,
+                "labelExpr": "datum.label + '%'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4],
+                "labelFontSize": 10
+              }
+            },
+            "color": {
+              "field": "type_label",
+              "type": "nominal",
+              "title": null,
+              "scale": {"range": ["#A0461F", "#D9A441", "#7FA6CF"]},
+              "legend": {
+                "orient": "top",
+                "direction": "horizontal",
+                "symbolType": "circle",
+                "labelFontSize": 11.5,
+                "labelLimit": 260
+              }
+            },
+            "opacity": {
+              "condition": [
+                {"param": "area", "empty": false, "value": 1},
+                {"test": "length(data('area_store')) > 0", "value": 0.1},
+                {"param": "type_pick", "empty": true, "value": 0.75}
+              ],
+              "value": 0.1
+            },
+            "size": {
+              "condition": {"param": "area", "empty": false, "value": 110},
+              "value": 26
+            },
+            "tooltip": [
+              {"field": "name", "title": "Area"},
+              {"field": "type_label", "title": "Area type"},
+              {
+                "field": "youth_claim_rate",
+                "type": "quantitative",
+                "title": "Youth claimant rate (%)",
+                "format": ".1f"
+              },
+              {
+                "field": "x",
+                "type": "quantitative",
+                "title": "Share of business sites in retail & hospitality",
+                "format": ",.1f"
+              },
+              {
+                "field": "residual",
+                "type": "quantitative",
+                "title": "Above (+) or below (−) the line",
+                "format": "+.1f"
+              }
+            ]
+          }
+        },
+        {
+          "mark": {
+            "type": "line",
+            "color": "#14213D",
+            "strokeWidth": 2,
+            "clip": true
+          },
+          "encoding": {
+            "x": {
+              "field": "x",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"zero": false, "nice": true},
+              "axis": {
+                "labelExpr": "datum.value + '%'",
+                "grid": false,
+                "tickCount": 5,
+                "labelFontSize": 10
+              }
+            },
+            "y": {"field": "fitted", "type": "quantitative"},
+            "order": {"field": "x", "type": "quantitative"}
+          }
+        },
+        {
+          "transform": [{"filter": {"param": "area", "empty": false}}],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 8,
+            "dy": -6,
+            "fontSize": 11,
+            "fontWeight": 700,
+            "color": "#14213D"
+          },
+          "encoding": {
+            "x": {
+              "field": "x",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"zero": false, "nice": true},
+              "axis": {
+                "labelExpr": "datum.value + '%'",
+                "grid": false,
+                "tickCount": 5,
+                "labelFontSize": 10
+              }
+            },
+            "y": {
+              "field": "youth_claim_rate",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 12], "nice": false},
+              "axis": {
+                "values": [0, 2, 4, 6, 8, 10],
+                "tickCount": 6,
+                "labelExpr": "datum.label + '%'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4],
+                "labelFontSize": 10
+              }
+            },
+            "text": {"field": "name"}
+          }
+        },
+        {
+          "transform": [
+            {
+              "aggregate": [
+                {"op": "max", "field": "slope", "as": "slope"},
+                {"op": "max", "field": "r2", "as": "r2"},
+                {"op": "max", "field": "n", "as": "n"}
+              ]
+            },
+            {
+              "calculate": "format(datum.slope * 1, '+.2f') + ' points per percentage point  ·  R² ' + format(datum.r2, '.2f') + '  ·  n ' + datum.n",
+              "as": "t"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "top",
+            "x": 4,
+            "y": 3,
+            "fontSize": 10.5,
+            "fontWeight": 600,
+            "color": "#14213D"
+          },
+          "encoding": {"text": {"field": "t"}}
+        }
+      ]
+    },
+    {
+      "title": {
+        "text": "2. Business sites per 1,000 residents",
+        "anchor": "start",
+        "fontSize": 12.5,
+        "font": "EB Garamond, Georgia, serif",
+        "color": "#14213D"
+      },
+      "width": 300,
+      "height": 220,
+      "transform": [
+        {"calculate": "datum['sites_per_1000']", "as": "x"},
+        {"filter": "isValid(datum.x) && isValid(datum.youth_claim_rate)"},
+        {
+          "joinaggregate": [
+            {"op": "mean", "field": "x", "as": "mx"},
+            {"op": "mean", "field": "youth_claim_rate", "as": "my"},
+            {"op": "count", "as": "n"}
+          ]
+        },
+        {
+          "calculate": "(datum.x - datum.mx) * (datum.youth_claim_rate - datum.my)",
+          "as": "dxdy"
+        },
+        {"calculate": "pow(datum.x - datum.mx, 2)", "as": "dx2"},
+        {"calculate": "pow(datum.youth_claim_rate - datum.my, 2)", "as": "dy2"},
+        {
+          "joinaggregate": [
+            {"op": "sum", "field": "dxdy", "as": "sxy"},
+            {"op": "sum", "field": "dx2", "as": "sxx"},
+            {"op": "sum", "field": "dy2", "as": "syy"}
+          ]
+        },
+        {"calculate": "datum.sxy / datum.sxx", "as": "slope"},
+        {"calculate": "datum.my - datum.slope * datum.mx", "as": "intercept"},
+        {
+          "calculate": "datum.intercept + datum.slope * datum.x",
+          "as": "fitted"
+        },
+        {
+          "calculate": "datum.youth_claim_rate - datum.fitted",
+          "as": "residual"
+        },
+        {"calculate": "pow(datum.sxy, 2) / (datum.sxx * datum.syy)", "as": "r2"}
+      ],
+      "layer": [
+        {
+          "name": "dots2",
+          "mark": {
+            "type": "circle",
+            "size": 26,
+            "stroke": "white",
+            "strokeWidth": 0.4,
+            "cursor": "pointer"
+          },
+          "encoding": {
+            "x": {
+              "field": "x",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"zero": false, "nice": true},
+              "axis": {
+                "labelExpr": "format(datum.value, ',')",
+                "grid": false,
+                "tickCount": 5,
+                "labelFontSize": 10
+              }
+            },
+            "y": {
+              "field": "youth_claim_rate",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 12], "nice": false},
+              "axis": {
+                "values": [0, 2, 4, 6, 8, 10],
+                "tickCount": 6,
+                "labelExpr": "datum.label + '%'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4],
+                "labelFontSize": 10
+              }
+            },
+            "color": {
+              "field": "type_label",
+              "type": "nominal",
+              "title": null,
+              "scale": {"range": ["#A0461F", "#D9A441", "#7FA6CF"]},
+              "legend": {
+                "orient": "top",
+                "direction": "horizontal",
+                "symbolType": "circle",
+                "labelFontSize": 11.5,
+                "labelLimit": 260
+              }
+            },
+            "opacity": {
+              "condition": [
+                {"param": "area", "empty": false, "value": 1},
+                {"test": "length(data('area_store')) > 0", "value": 0.1},
+                {"param": "type_pick", "empty": true, "value": 0.75}
+              ],
+              "value": 0.1
+            },
+            "size": {
+              "condition": {"param": "area", "empty": false, "value": 110},
+              "value": 26
+            },
+            "tooltip": [
+              {"field": "name", "title": "Area"},
+              {"field": "type_label", "title": "Area type"},
+              {
+                "field": "youth_claim_rate",
+                "type": "quantitative",
+                "title": "Youth claimant rate (%)",
+                "format": ".1f"
+              },
+              {
+                "field": "x",
+                "type": "quantitative",
+                "title": "Business sites per 1,000 residents",
+                "format": ",.1f"
+              },
+              {
+                "field": "residual",
+                "type": "quantitative",
+                "title": "Above (+) or below (−) the line",
+                "format": "+.1f"
+              }
+            ]
+          }
+        },
+        {
+          "mark": {
+            "type": "line",
+            "color": "#14213D",
+            "strokeWidth": 2,
+            "clip": true
+          },
+          "encoding": {
+            "x": {
+              "field": "x",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"zero": false, "nice": true},
+              "axis": {
+                "labelExpr": "format(datum.value, ',')",
+                "grid": false,
+                "tickCount": 5,
+                "labelFontSize": 10
+              }
+            },
+            "y": {"field": "fitted", "type": "quantitative"},
+            "order": {"field": "x", "type": "quantitative"}
+          }
+        },
+        {
+          "transform": [{"filter": {"param": "area", "empty": false}}],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 8,
+            "dy": -6,
+            "fontSize": 11,
+            "fontWeight": 700,
+            "color": "#14213D"
+          },
+          "encoding": {
+            "x": {
+              "field": "x",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"zero": false, "nice": true},
+              "axis": {
+                "labelExpr": "format(datum.value, ',')",
+                "grid": false,
+                "tickCount": 5,
+                "labelFontSize": 10
+              }
+            },
+            "y": {
+              "field": "youth_claim_rate",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 12], "nice": false},
+              "axis": {
+                "values": [0, 2, 4, 6, 8, 10],
+                "tickCount": 6,
+                "labelExpr": "datum.label + '%'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4],
+                "labelFontSize": 10
+              }
+            },
+            "text": {"field": "name"}
+          }
+        },
+        {
+          "transform": [
+            {
+              "aggregate": [
+                {"op": "max", "field": "slope", "as": "slope"},
+                {"op": "max", "field": "r2", "as": "r2"},
+                {"op": "max", "field": "n", "as": "n"}
+              ]
+            },
+            {
+              "calculate": "format(datum.slope * 10, '+.2f') + ' points per 10 sites  ·  R² ' + format(datum.r2, '.2f') + '  ·  n ' + datum.n",
+              "as": "t"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "top",
+            "x": 4,
+            "y": 3,
+            "fontSize": 10.5,
+            "fontWeight": 600,
+            "color": "#14213D"
+          },
+          "encoding": {"text": {"field": "t"}}
+        }
+      ]
+    },
+    {
+      "title": {
+        "text": "3. Median weekly pay",
+        "anchor": "start",
+        "fontSize": 12.5,
+        "font": "EB Garamond, Georgia, serif",
+        "color": "#14213D"
+      },
+      "width": 300,
+      "height": 220,
+      "transform": [
+        {"calculate": "datum['median_pay']", "as": "x"},
+        {"filter": "isValid(datum.x) && isValid(datum.youth_claim_rate)"},
+        {
+          "joinaggregate": [
+            {"op": "mean", "field": "x", "as": "mx"},
+            {"op": "mean", "field": "youth_claim_rate", "as": "my"},
+            {"op": "count", "as": "n"}
+          ]
+        },
+        {
+          "calculate": "(datum.x - datum.mx) * (datum.youth_claim_rate - datum.my)",
+          "as": "dxdy"
+        },
+        {"calculate": "pow(datum.x - datum.mx, 2)", "as": "dx2"},
+        {"calculate": "pow(datum.youth_claim_rate - datum.my, 2)", "as": "dy2"},
+        {
+          "joinaggregate": [
+            {"op": "sum", "field": "dxdy", "as": "sxy"},
+            {"op": "sum", "field": "dx2", "as": "sxx"},
+            {"op": "sum", "field": "dy2", "as": "syy"}
+          ]
+        },
+        {"calculate": "datum.sxy / datum.sxx", "as": "slope"},
+        {"calculate": "datum.my - datum.slope * datum.mx", "as": "intercept"},
+        {
+          "calculate": "datum.intercept + datum.slope * datum.x",
+          "as": "fitted"
+        },
+        {
+          "calculate": "datum.youth_claim_rate - datum.fitted",
+          "as": "residual"
+        },
+        {"calculate": "pow(datum.sxy, 2) / (datum.sxx * datum.syy)", "as": "r2"}
+      ],
+      "layer": [
+        {
+          "name": "dots3",
+          "mark": {
+            "type": "circle",
+            "size": 26,
+            "stroke": "white",
+            "strokeWidth": 0.4,
+            "cursor": "pointer"
+          },
+          "encoding": {
+            "x": {
+              "field": "x",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"zero": false, "nice": true},
+              "axis": {
+                "labelExpr": "'£' + format(datum.value, ',')",
+                "grid": false,
+                "tickCount": 5,
+                "labelFontSize": 10
+              }
+            },
+            "y": {
+              "field": "youth_claim_rate",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 12], "nice": false},
+              "axis": {
+                "values": [0, 2, 4, 6, 8, 10],
+                "tickCount": 6,
+                "labelExpr": "datum.label + '%'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4],
+                "labelFontSize": 10
+              }
+            },
+            "color": {
+              "field": "type_label",
+              "type": "nominal",
+              "title": null,
+              "scale": {"range": ["#A0461F", "#D9A441", "#7FA6CF"]},
+              "legend": {
+                "orient": "top",
+                "direction": "horizontal",
+                "symbolType": "circle",
+                "labelFontSize": 11.5,
+                "labelLimit": 260
+              }
+            },
+            "opacity": {
+              "condition": [
+                {"param": "area", "empty": false, "value": 1},
+                {"test": "length(data('area_store')) > 0", "value": 0.1},
+                {"param": "type_pick", "empty": true, "value": 0.75}
+              ],
+              "value": 0.1
+            },
+            "size": {
+              "condition": {"param": "area", "empty": false, "value": 110},
+              "value": 26
+            },
+            "tooltip": [
+              {"field": "name", "title": "Area"},
+              {"field": "type_label", "title": "Area type"},
+              {
+                "field": "youth_claim_rate",
+                "type": "quantitative",
+                "title": "Youth claimant rate (%)",
+                "format": ".1f"
+              },
+              {
+                "field": "x",
+                "type": "quantitative",
+                "title": "Median weekly pay",
+                "format": ",.1f"
+              },
+              {
+                "field": "residual",
+                "type": "quantitative",
+                "title": "Above (+) or below (−) the line",
+                "format": "+.1f"
+              }
+            ]
+          }
+        },
+        {
+          "mark": {
+            "type": "line",
+            "color": "#14213D",
+            "strokeWidth": 2,
+            "clip": true
+          },
+          "encoding": {
+            "x": {
+              "field": "x",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"zero": false, "nice": true},
+              "axis": {
+                "labelExpr": "'£' + format(datum.value, ',')",
+                "grid": false,
+                "tickCount": 5,
+                "labelFontSize": 10
+              }
+            },
+            "y": {"field": "fitted", "type": "quantitative"},
+            "order": {"field": "x", "type": "quantitative"}
+          }
+        },
+        {
+          "transform": [{"filter": {"param": "area", "empty": false}}],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 8,
+            "dy": -6,
+            "fontSize": 11,
+            "fontWeight": 700,
+            "color": "#14213D"
+          },
+          "encoding": {
+            "x": {
+              "field": "x",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"zero": false, "nice": true},
+              "axis": {
+                "labelExpr": "'£' + format(datum.value, ',')",
+                "grid": false,
+                "tickCount": 5,
+                "labelFontSize": 10
+              }
+            },
+            "y": {
+              "field": "youth_claim_rate",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 12], "nice": false},
+              "axis": {
+                "values": [0, 2, 4, 6, 8, 10],
+                "tickCount": 6,
+                "labelExpr": "datum.label + '%'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4],
+                "labelFontSize": 10
+              }
+            },
+            "text": {"field": "name"}
+          }
+        },
+        {
+          "transform": [
+            {
+              "aggregate": [
+                {"op": "max", "field": "slope", "as": "slope"},
+                {"op": "max", "field": "r2", "as": "r2"},
+                {"op": "max", "field": "n", "as": "n"}
+              ]
+            },
+            {
+              "calculate": "format(datum.slope * 100, '+.2f') + ' points per £100 a week  ·  R² ' + format(datum.r2, '.2f') + '  ·  n ' + datum.n",
+              "as": "t"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "top",
+            "x": 4,
+            "y": 3,
+            "fontSize": 10.5,
+            "fontWeight": 600,
+            "color": "#14213D"
+          },
+          "encoding": {"text": {"field": "t"}}
+        }
+      ]
+    },
+    {
+      "title": {
+        "text": "4. Young claimants with no work requirements",
+        "anchor": "start",
+        "fontSize": 12.5,
+        "font": "EB Garamond, Georgia, serif",
+        "color": "#14213D"
+      },
+      "width": 300,
+      "height": 220,
+      "transform": [
+        {"calculate": "datum['youth_nwr_share']", "as": "x"},
+        {"filter": "isValid(datum.x) && isValid(datum.youth_claim_rate)"},
+        {
+          "joinaggregate": [
+            {"op": "mean", "field": "x", "as": "mx"},
+            {"op": "mean", "field": "youth_claim_rate", "as": "my"},
+            {"op": "count", "as": "n"}
+          ]
+        },
+        {
+          "calculate": "(datum.x - datum.mx) * (datum.youth_claim_rate - datum.my)",
+          "as": "dxdy"
+        },
+        {"calculate": "pow(datum.x - datum.mx, 2)", "as": "dx2"},
+        {"calculate": "pow(datum.youth_claim_rate - datum.my, 2)", "as": "dy2"},
+        {
+          "joinaggregate": [
+            {"op": "sum", "field": "dxdy", "as": "sxy"},
+            {"op": "sum", "field": "dx2", "as": "sxx"},
+            {"op": "sum", "field": "dy2", "as": "syy"}
+          ]
+        },
+        {"calculate": "datum.sxy / datum.sxx", "as": "slope"},
+        {"calculate": "datum.my - datum.slope * datum.mx", "as": "intercept"},
+        {
+          "calculate": "datum.intercept + datum.slope * datum.x",
+          "as": "fitted"
+        },
+        {
+          "calculate": "datum.youth_claim_rate - datum.fitted",
+          "as": "residual"
+        },
+        {"calculate": "pow(datum.sxy, 2) / (datum.sxx * datum.syy)", "as": "r2"}
+      ],
+      "layer": [
+        {
+          "name": "dots4",
+          "mark": {
+            "type": "circle",
+            "size": 26,
+            "stroke": "white",
+            "strokeWidth": 0.4,
+            "cursor": "pointer"
+          },
+          "encoding": {
+            "x": {
+              "field": "x",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"zero": false, "nice": true},
+              "axis": {
+                "labelExpr": "datum.value + '%'",
+                "grid": false,
+                "tickCount": 5,
+                "labelFontSize": 10
+              }
+            },
+            "y": {
+              "field": "youth_claim_rate",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 12], "nice": false},
+              "axis": {
+                "values": [0, 2, 4, 6, 8, 10],
+                "tickCount": 6,
+                "labelExpr": "datum.label + '%'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4],
+                "labelFontSize": 10
+              }
+            },
+            "color": {
+              "field": "type_label",
+              "type": "nominal",
+              "title": null,
+              "scale": {"range": ["#A0461F", "#D9A441", "#7FA6CF"]},
+              "legend": {
+                "orient": "top",
+                "direction": "horizontal",
+                "symbolType": "circle",
+                "labelFontSize": 11.5,
+                "labelLimit": 260
+              }
+            },
+            "opacity": {
+              "condition": [
+                {"param": "area", "empty": false, "value": 1},
+                {"test": "length(data('area_store')) > 0", "value": 0.1},
+                {"param": "type_pick", "empty": true, "value": 0.75}
+              ],
+              "value": 0.1
+            },
+            "size": {
+              "condition": {"param": "area", "empty": false, "value": 110},
+              "value": 26
+            },
+            "tooltip": [
+              {"field": "name", "title": "Area"},
+              {"field": "type_label", "title": "Area type"},
+              {
+                "field": "youth_claim_rate",
+                "type": "quantitative",
+                "title": "Youth claimant rate (%)",
+                "format": ".1f"
+              },
+              {
+                "field": "x",
+                "type": "quantitative",
+                "title": "Young claimants with no work requirements",
+                "format": ",.1f"
+              },
+              {
+                "field": "residual",
+                "type": "quantitative",
+                "title": "Above (+) or below (−) the line",
+                "format": "+.1f"
+              }
+            ]
+          }
+        },
+        {
+          "mark": {
+            "type": "line",
+            "color": "#14213D",
+            "strokeWidth": 2,
+            "clip": true
+          },
+          "encoding": {
+            "x": {
+              "field": "x",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"zero": false, "nice": true},
+              "axis": {
+                "labelExpr": "datum.value + '%'",
+                "grid": false,
+                "tickCount": 5,
+                "labelFontSize": 10
+              }
+            },
+            "y": {"field": "fitted", "type": "quantitative"},
+            "order": {"field": "x", "type": "quantitative"}
+          }
+        },
+        {
+          "transform": [{"filter": {"param": "area", "empty": false}}],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 8,
+            "dy": -6,
+            "fontSize": 11,
+            "fontWeight": 700,
+            "color": "#14213D"
+          },
+          "encoding": {
+            "x": {
+              "field": "x",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"zero": false, "nice": true},
+              "axis": {
+                "labelExpr": "datum.value + '%'",
+                "grid": false,
+                "tickCount": 5,
+                "labelFontSize": 10
+              }
+            },
+            "y": {
+              "field": "youth_claim_rate",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 12], "nice": false},
+              "axis": {
+                "values": [0, 2, 4, 6, 8, 10],
+                "tickCount": 6,
+                "labelExpr": "datum.label + '%'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4],
+                "labelFontSize": 10
+              }
+            },
+            "text": {"field": "name"}
+          }
+        },
+        {
+          "transform": [
+            {
+              "aggregate": [
+                {"op": "max", "field": "slope", "as": "slope"},
+                {"op": "max", "field": "r2", "as": "r2"},
+                {"op": "max", "field": "n", "as": "n"}
+              ]
+            },
+            {
+              "calculate": "format(datum.slope * 1, '+.2f') + ' points per percentage point  ·  R² ' + format(datum.r2, '.2f') + '  ·  n ' + datum.n",
+              "as": "t"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "top",
+            "x": 4,
+            "y": 3,
+            "fontSize": 10.5,
+            "fontWeight": 600,
+            "color": "#14213D"
+          },
+          "encoding": {"text": {"field": "t"}}
+        }
+      ]
+    }
+  ],
+  "columns": 2,
+  "spacing": {"row": 26, "column": 34},
+  "resolve": {"scale": {"x": "independent"}},
+  "config": {
+    "font": "Public Sans, Helvetica, Arial, sans-serif",
+    "background": "transparent",
+    "view": {"stroke": null},
+    "axis": {
+      "labelColor": "#14213D",
+      "domainColor": "#5A6475",
+      "tickColor": "#5A6475",
+      "labelFontSize": 11
+    },
+    "legend": {"labelColor": "#14213D"}
+  }
+}

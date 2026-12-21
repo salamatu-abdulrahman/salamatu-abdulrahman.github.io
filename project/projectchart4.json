@@ -1,0 +1,349 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Dashboard: share of workers aged 16-24 by industry group (bar chart, Census 2021), linked to vacancies by industry over time (index, Oct-Dec 2019 = 100).",
+  "title": {
+    "anchor": "start",
+    "font": "EB Garamond, Georgia, serif",
+    "fontSize": 20,
+    "color": "#14213D",
+    "subtitleFont": "Public Sans, Helvetica, Arial, sans-serif",
+    "subtitleColor": "#5A6475",
+    "subtitleFontSize": 11.5,
+    "text": "Are young people in the industries where hiring has fallen most?",
+    "subtitle": [
+      "Sources: Census 2021, industry by age (England and Wales); ONS Vacancy Survey, vacancies by industry (UK)."
+    ]
+  },
+  "vconcat": [
+    {
+      "title": {
+        "text": "Who employs young people?",
+        "subtitle": "Share of workers aged 16–24 (Census 2021, England and Wales).",
+        "anchor": "start",
+        "fontSize": 13,
+        "font": "EB Garamond, Georgia, serif",
+        "color": "#14213D",
+        "subtitleFontSize": 11,
+        "subtitleColor": "#5A6475"
+      },
+      "data": {
+        "url": "https://raw.githubusercontent.com/salamatu-abdulrahman/salamatu-abdulrahman.github.io/refs/heads/main/project/data/chart4_data.csv",
+        "format": {
+          "type": "csv",
+          "parse": {
+            "youth_share": "number",
+            "workers": "number",
+            "young_workers": "number"
+          }
+        }
+      },
+      "transform": [
+        {
+          "calculate": "(replace(datum.industry, / \\([A-U ,]+\\)$/, '')) == 'Transport and communication' ? 'Transport & communication' : (replace(datum.industry, / \\([A-U ,]+\\)$/, '')) == 'Agriculture, energy and water' ? 'Agriculture, energy & water' : (replace(datum.industry, / \\([A-U ,]+\\)$/, '')) == 'Public administration, education and health' ? 'Public services, education & health' : (replace(datum.industry, / \\([A-U ,]+\\)$/, '')) == 'Financial, real estate, professional and administrative activities' ? 'Finance & business services' : (replace(datum.industry, / \\([A-U ,]+\\)$/, '')) == 'Other' ? 'Other services' : (replace(datum.industry, / \\([A-U ,]+\\)$/, '')) == 'Distribution, hotels and restaurants' ? 'Retail, hotels & restaurants' : replace(datum.industry, / \\([A-U ,]+\\)$/, '')",
+          "as": "label"
+        },
+        {
+          "joinaggregate": [
+            {"op": "mean", "field": "youth_share", "as": "avg_share"}
+          ]
+        },
+        {
+          "calculate": "format(datum.youth_share, '.0f') + '%'",
+          "as": "share_text"
+        }
+      ],
+      "width": 640,
+      "height": {"step": 22},
+      "layer": [
+        {
+          "mark": {
+            "type": "bar",
+            "cursor": "pointer",
+            "height": {"band": 0.72}
+          },
+          "encoding": {
+            "y": {
+              "field": "label",
+              "type": "nominal",
+              "title": null,
+              "sort": {"field": "youth_share", "order": "descending"},
+              "axis": {
+                "labelFontSize": 11.5,
+                "labelLimit": 260,
+                "domain": false,
+                "ticks": false,
+                "minExtent": 225,
+                "maxExtent": 225
+              }
+            },
+            "x": {
+              "field": "youth_share",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 20]},
+              "axis": {
+                "labelExpr": "datum.label + '%'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4],
+                "values": [0, 5, 10, 15, 20]
+              }
+            },
+            "color": {
+              "condition": {
+                "test": "datum.youth_share > datum.avg_share",
+                "value": "#A0461F"
+              },
+              "value": "#56627a"
+            },
+            "opacity": {
+              "condition": {"param": "pick", "empty": true, "value": 1},
+              "value": 0.15
+            },
+            "tooltip": [
+              {"field": "label", "title": "Industry"},
+              {"field": "sections", "title": "SIC sections"},
+              {
+                "field": "youth_share",
+                "type": "quantitative",
+                "title": "Workers aged 16–24 (%)",
+                "format": ".1f"
+              },
+              {
+                "field": "young_workers",
+                "type": "quantitative",
+                "title": "Workers aged 16–24",
+                "format": ","
+              },
+              {
+                "field": "workers",
+                "type": "quantitative",
+                "title": "All workers",
+                "format": ","
+              }
+            ]
+          },
+          "name": "bar_unit"
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 4,
+            "fontSize": 11,
+            "color": "#14213D"
+          },
+          "encoding": {
+            "y": {
+              "field": "label",
+              "type": "nominal",
+              "sort": {"field": "youth_share", "order": "descending"}
+            },
+            "x": {"field": "youth_share", "type": "quantitative"},
+            "text": {"field": "share_text"},
+            "opacity": {
+              "condition": {"param": "pick", "empty": true, "value": 1},
+              "value": 0.15
+            }
+          }
+        },
+        {
+          "mark": {"type": "rule", "color": "#5A6475", "strokeDash": [4, 3]},
+          "encoding": {
+            "x": {
+              "aggregate": "mean",
+              "field": "youth_share",
+              "type": "quantitative"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "text": "What happened to their vacancies?",
+        "subtitle": "Vacancies by industry, October–December 2019 = 100 (ONS Vacancy Survey, UK, rolling three months).",
+        "anchor": "start",
+        "fontSize": 13,
+        "font": "EB Garamond, Georgia, serif",
+        "color": "#14213D",
+        "subtitleFontSize": 11,
+        "subtitleColor": "#5A6475"
+      },
+      "data": {
+        "url": "https://raw.githubusercontent.com/salamatu-abdulrahman/salamatu-abdulrahman.github.io/refs/heads/main/project/data/chart4_timeseries.csv",
+        "format": {
+          "type": "csv",
+          "parse": {
+            "date": "date",
+            "vacancies": "number",
+            "index_2019": "number",
+            "youth_share": "number"
+          }
+        }
+      },
+      "transform": [
+        {
+          "calculate": "(replace(datum.industry, / \\([A-U ,]+\\)$/, '')) == 'Transport and communication' ? 'Transport & communication' : (replace(datum.industry, / \\([A-U ,]+\\)$/, '')) == 'Agriculture, energy and water' ? 'Agriculture, energy & water' : (replace(datum.industry, / \\([A-U ,]+\\)$/, '')) == 'Public administration, education and health' ? 'Public services, education & health' : (replace(datum.industry, / \\([A-U ,]+\\)$/, '')) == 'Financial, real estate, professional and administrative activities' ? 'Finance & business services' : (replace(datum.industry, / \\([A-U ,]+\\)$/, '')) == 'Other' ? 'Other services' : (replace(datum.industry, / \\([A-U ,]+\\)$/, '')) == 'Distribution, hotels and restaurants' ? 'Retail, hotels & restaurants' : replace(datum.industry, / \\([A-U ,]+\\)$/, '')",
+          "as": "label"
+        },
+        {
+          "joinaggregate": [
+            {"op": "mean", "field": "youth_share", "as": "avg_share"}
+          ]
+        }
+      ],
+      "width": 640,
+      "height": 300,
+      "layer": [
+        {
+          "mark": {"type": "rule", "color": "#5A6475", "strokeWidth": 1},
+          "encoding": {"y": {"datum": 100}}
+        },
+        {
+          "data": {"values": [{"t": "2019 level"}]},
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "middle",
+            "dx": 6,
+            "dy": 0,
+            "fontSize": 10.5,
+            "color": "#5A6475"
+          },
+          "encoding": {
+            "x": {
+              "datum": {"year": 2026, "month": 11, "date": 1},
+              "type": "temporal"
+            },
+            "y": {"datum": 100},
+            "text": {"field": "t"}
+          }
+        },
+        {
+          "mark": {
+            "type": "line",
+            "strokeWidth": 2.2,
+            "interpolate": "monotone"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {"format": "%Y", "grid": false, "tickCount": 12}
+            },
+            "y": {
+              "field": "index_2019",
+              "type": "quantitative",
+              "title": null,
+              "axis": {
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4],
+                "minExtent": 225,
+                "maxExtent": 225
+              }
+            },
+            "detail": {"field": "label"},
+            "color": {
+              "condition": {
+                "test": "datum.youth_share > datum.avg_share",
+                "value": "#A0461F"
+              },
+              "value": "#9aa3b2"
+            },
+            "opacity": {
+              "condition": {"param": "pick", "empty": true, "value": 1},
+              "value": 0.12
+            },
+            "strokeWidth": {
+              "condition": {"param": "pick", "empty": false, "value": 3.2},
+              "value": 2
+            },
+            "tooltip": [
+              {"field": "label", "title": "Industry"},
+              {"field": "period", "title": "Period"},
+              {
+                "field": "index_2019",
+                "type": "quantitative",
+                "title": "Index (Oct–Dec 2019 = 100)",
+                "format": ".0f"
+              },
+              {
+                "field": "vacancies",
+                "type": "quantitative",
+                "title": "Vacancies (thousands)",
+                "format": ",.0f"
+              }
+            ]
+          },
+          "name": "line_unit"
+        },
+        {
+          "transform": [
+            {"joinaggregate": [{"op": "max", "field": "date", "as": "last"}]},
+            {"filter": "datum.date == datum.last"},
+            {
+              "calculate": "datum.label + ': ' + format(datum.index_2019, '.0f')",
+              "as": "end_text"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "dx": 6,
+            "fontSize": 10.5,
+            "fontWeight": 600
+          },
+          "encoding": {
+            "x": {"field": "date", "type": "temporal"},
+            "y": {"field": "index_2019", "type": "quantitative"},
+            "text": {"field": "end_text"},
+            "color": {
+              "condition": {
+                "test": "datum.youth_share > datum.avg_share",
+                "value": "#A0461F"
+              },
+              "value": "#5A6475"
+            },
+            "opacity": {
+              "condition": [
+                {"param": "pick", "empty": false, "value": 1},
+                {
+                  "test": "datum.youth_share > datum.avg_share && !length(data('pick_store'))",
+                  "value": 1
+                }
+              ],
+              "value": 0
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "spacing": 28,
+  "config": {
+    "font": "Public Sans, Helvetica, Arial, sans-serif",
+    "background": "transparent",
+    "view": {"stroke": null},
+    "axis": {
+      "labelColor": "#14213D",
+      "domainColor": "#5A6475",
+      "tickColor": "#5A6475",
+      "labelFontSize": 11
+    },
+    "legend": {"labelColor": "#14213D"}
+  },
+  "params": [
+    {
+      "name": "pick",
+      "select": {
+        "type": "point",
+        "fields": ["label"],
+        "on": "click",
+        "clear": "dblclick"
+      },
+      "views": ["bar_unit", "line_unit"]
+    }
+  ],
+  "center": false
+}

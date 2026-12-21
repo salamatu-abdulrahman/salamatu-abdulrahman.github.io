@@ -1,0 +1,251 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Claimant rate (claimants as % of residents) by age group, UK, monthly from 2012.",
+  "title": {
+    "anchor": "start",
+    "font": "EB Garamond, Georgia, serif",
+    "fontSize": 20,
+    "color": "#14213D",
+    "subtitleFont": "Public Sans, Helvetica, Arial, sans-serif",
+    "subtitleColor": "#5A6475",
+    "subtitleFontSize": 11.5,
+    "text": "16-24 year olds are not always the largest claimants",
+    "subtitle": [
+      "Claimants as % of residents in each age group (50+: % of 50–64s), UK, monthly.",
+      "Source: Nomis Claimant Count by age; ONS mid-year population estimates."
+    ]
+  },
+  "width": 640,
+  "height": 320,
+  "data": {
+    "url": "https://raw.githubusercontent.com/salamatu-abdulrahman/salamatu-abdulrahman.github.io/main/project/data/chart2_data.csv",
+    "format": {"type": "csv", "parse": {"date": "date", "value": "number"}}
+  },
+  "layer": [
+    {
+      "data": {
+        "values": [
+          {
+            "start": "2013-04-01",
+            "end": "2018-12-31",
+            "label": "UC rollout (counts not fully comparable)"
+          }
+        ]
+      },
+      "transform": [
+        {"calculate": "toDate(datum.start)", "as": "start"},
+        {"calculate": "toDate(datum.end)", "as": "end"}
+      ],
+      "layer": [
+        {
+          "mark": {"type": "rect", "color": "#E4E1DA", "opacity": 0.7},
+          "encoding": {
+            "x": {"field": "start", "type": "temporal"},
+            "x2": {"field": "end"}
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "top",
+            "dx": 4,
+            "dy": 4,
+            "fontSize": 11,
+            "color": "#5A6475"
+          },
+          "encoding": {
+            "x": {"field": "start", "type": "temporal"},
+            "y": {"value": 0},
+            "text": {"field": "label"}
+          }
+        }
+      ]
+    },
+    {
+      "data": {"values": [{"date": "2020-03-01", "label": "COVID"}]},
+      "transform": [{"calculate": "toDate(datum.date)", "as": "date"}],
+      "layer": [
+        {
+          "mark": {"type": "rule", "color": "#5A6475", "strokeDash": [2, 3]},
+          "encoding": {"x": {"field": "date", "type": "temporal"}}
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "left",
+            "baseline": "top",
+            "dx": 4,
+            "dy": 4,
+            "fontSize": 11,
+            "color": "#5A6475"
+          },
+          "encoding": {
+            "x": {"field": "date", "type": "temporal"},
+            "y": {"value": 0},
+            "text": {"field": "label"}
+          }
+        }
+      ]
+    },
+    {
+      "transform": [{"filter": "datum.measure == 'Claimant rate (%)'"}],
+      "params": [
+        {
+          "name": "highlight",
+          "select": {"type": "point", "fields": ["age"]},
+          "bind": "legend"
+        }
+      ],
+      "mark": {"type": "line", "strokeWidth": 2.5},
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "title": null,
+          "axis": {"format": "%Y", "tickCount": 8, "grid": false}
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "title": null,
+          "scale": {"domain": [0, 10], "nice": false, "zero": true},
+          "axis": {
+            "labelExpr": "datum.label + '%'",
+            "gridColor": "#dfe3ea",
+            "gridDash": [4, 4],
+            "grid": true,
+            "values": [0, 2, 4, 6, 8, 10],
+            "labelOverlap": false,
+            "tickCount": 6
+          }
+        },
+        "color": {
+          "field": "age",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": ["16–24", "25–49", "50+"],
+            "range": ["#A0461F", "#14213D", "#8A94A6"]
+          },
+          "sort": ["16–24", "25–49", "50+"],
+          "legend": {
+            "orient": "top",
+            "direction": "horizontal",
+            "symbolType": "stroke",
+            "symbolStrokeWidth": 3,
+            "labelFontSize": 12,
+            "labelLimit": 0
+          }
+        },
+        "opacity": {
+          "condition": {"param": "highlight", "value": 1, "empty": true},
+          "value": 0.15
+        }
+      }
+    },
+    {
+      "transform": [{"filter": "datum.measure == 'Claimant rate (%)'"}],
+      "mark": {"type": "circle", "size": 60, "opacity": 0},
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "title": null,
+          "axis": {"format": "%Y", "tickCount": 8, "grid": false}
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "title": null,
+          "scale": {"domain": [0, 10], "nice": false, "zero": true},
+          "axis": {
+            "labelExpr": "datum.label + '%'",
+            "gridColor": "#dfe3ea",
+            "gridDash": [4, 4],
+            "grid": true,
+            "values": [0, 2, 4, 6, 8, 10],
+            "labelOverlap": false,
+            "tickCount": 6
+          }
+        },
+        "tooltip": [
+          {"field": "age", "title": "Age group"},
+          {"field": "month", "title": "Month"},
+          {
+            "field": "value",
+            "type": "quantitative",
+            "title": "Claimant rate (%)",
+            "format": ".1f"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {"filter": "datum.measure == 'Claimant rate (%)'"},
+        {"joinaggregate": [{"op": "count", "as": "n"}], "groupby": ["date"]},
+        {"filter": "datum.n == 3"},
+        {"joinaggregate": [{"op": "max", "field": "date", "as": "latest"}]},
+        {"filter": "datum.date == datum.latest"},
+        {"pivot": "age", "value": "value", "groupby": ["date"]},
+        {
+          "calculate": "'16–24: ' + format(datum['16–24'], '.1f') + '% claiming, against ' + format(datum['25–49'], '.1f') + '% of 25–49s'",
+          "as": "text"
+        }
+      ],
+      "layer": [
+        {
+          "mark": {
+            "type": "circle",
+            "size": 70,
+            "color": "#A0461F",
+            "opacity": 1
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {"format": "%Y", "tickCount": 8, "grid": false}
+            },
+            "y": {"field": "16–24", "type": "quantitative"}
+          }
+        },
+        {
+          "mark": {
+            "type": "text",
+            "align": "right",
+            "baseline": "top",
+            "dy": 22,
+            "fontSize": 12,
+            "fontWeight": 600,
+            "color": "#A0461F"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {"format": "%Y", "tickCount": 8, "grid": false}
+            },
+            "y": {"value": 0},
+            "text": {"field": "text"}
+          }
+        }
+      ]
+    }
+  ],
+  "config": {
+    "font": "Public Sans, Helvetica, Arial, sans-serif",
+    "background": "transparent",
+    "view": {"stroke": null},
+    "axis": {
+      "labelColor": "#14213D",
+      "domainColor": "#5A6475",
+      "tickColor": "#5A6475",
+      "labelFontSize": 11
+    },
+    "legend": {"labelColor": "#14213D"}
+  }
+}

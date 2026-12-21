@@ -1,0 +1,301 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "Unemployment rate by age group, UK, 2001 onwards, with an optional line for vacancies per unemployed person.",
+  "title": {
+    "anchor": "start",
+    "font": "EB Garamond, Georgia, serif",
+    "fontSize": 20,
+    "color": "#14213D",
+    "subtitleFont": "Public Sans, Helvetica, Arial, sans-serif",
+    "subtitleColor": "#5A6475",
+    "subtitleFontSize": 11.5,
+    "text": "Young people are more likely to be unemployed than older adults",
+    "subtitle": [
+      "Unemployment rate by age group, UK, seasonally adjusted, 2001–2026. Dashed grey: all aged 16+.",
+      "Source: ONS Labour Force Survey and Vacancy Survey."
+    ]
+  },
+  "width": 640,
+  "height": 320,
+  "data": {
+    "url": "https://raw.githubusercontent.com/salamatu-abdulrahman/salamatu-abdulrahman.github.io/main/project/data/chart1_data.csv",
+    "format": {"type": "csv", "parse": {"date": "date", "value": "number"}}
+  },
+  "transform": [{"filter": "datum.date >= datetime(2001, 0, 1)"}],
+  "params": [
+    {
+      "name": "show_vacancies",
+      "value": false,
+      "bind": {
+        "input": "checkbox",
+        "name": "Show vacancies per unemployed person "
+      }
+    }
+  ],
+  "layer": [
+    {
+      "layer": [
+        {
+          "data": {
+            "values": [
+              {"date": "2008-09-01", "label": "Financial crisis"},
+              {"date": "2020-03-01", "label": "COVID"}
+            ]
+          },
+          "transform": [{"calculate": "toDate(datum.date)", "as": "date"}],
+          "layer": [
+            {
+              "mark": {
+                "type": "rule",
+                "color": "#5A6475",
+                "strokeDash": [2, 3]
+              },
+              "encoding": {"x": {"field": "date", "type": "temporal"}}
+            },
+            {
+              "mark": {
+                "type": "text",
+                "align": "left",
+                "baseline": "top",
+                "dx": 4,
+                "dy": 4,
+                "fontSize": 11,
+                "color": "#5A6475"
+              },
+              "encoding": {
+                "x": {"field": "date", "type": "temporal"},
+                "y": {"value": 0},
+                "text": {"field": "label"}
+              }
+            }
+          ]
+        },
+        {
+          "transform": [
+            {
+              "filter": {
+                "field": "series",
+                "oneOf": ["16–24", "25–49", "50+", "All aged 16+"]
+              }
+            }
+          ],
+          "params": [
+            {
+              "name": "highlight",
+              "select": {"type": "point", "fields": ["series"]},
+              "bind": "legend"
+            }
+          ],
+          "mark": {"type": "line", "strokeWidth": 2.5},
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {"format": "%Y", "tickCount": 8, "grid": false}
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 24], "nice": false, "zero": true},
+              "axis": {
+                "labelExpr": "datum.label + '%'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4],
+                "grid": true,
+                "values": [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24],
+                "labelOverlap": false,
+                "tickCount": 13
+              }
+            },
+            "color": {
+              "field": "series",
+              "type": "nominal",
+              "title": null,
+              "scale": {
+                "domain": ["16–24", "25–49", "50+", "All aged 16+"],
+                "range": ["#A0461F", "#14213D", "#8A94A6", "#B9B4AA"]
+              },
+              "sort": ["16–24", "25–49", "50+", "All aged 16+"],
+              "legend": {
+                "orient": "top",
+                "direction": "horizontal",
+                "symbolType": "stroke",
+                "symbolStrokeWidth": 3,
+                "labelFontSize": 12,
+                "labelLimit": 0
+              }
+            },
+            "strokeDash": {
+              "condition": {
+                "test": "datum.series == 'All aged 16+'",
+                "value": [4, 3]
+              },
+              "value": [1, 0]
+            },
+            "opacity": {
+              "condition": {"param": "highlight", "value": 1, "empty": true},
+              "value": 0.15
+            }
+          }
+        },
+        {
+          "transform": [
+            {
+              "filter": {
+                "field": "series",
+                "oneOf": ["16–24", "25–49", "50+", "All aged 16+"]
+              }
+            }
+          ],
+          "mark": {"type": "circle", "size": 60, "opacity": 0},
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {"format": "%Y", "tickCount": 8, "grid": false}
+            },
+            "y": {
+              "field": "value",
+              "type": "quantitative",
+              "title": null,
+              "scale": {"domain": [0, 24], "nice": false, "zero": true},
+              "axis": {
+                "labelExpr": "datum.label + '%'",
+                "gridColor": "#dfe3ea",
+                "gridDash": [4, 4],
+                "grid": true,
+                "values": [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24],
+                "labelOverlap": false,
+                "tickCount": 13
+              }
+            },
+            "tooltip": [
+              {"field": "series", "title": "Age group"},
+              {"field": "period", "title": "Three months to"},
+              {
+                "field": "value",
+                "type": "quantitative",
+                "title": "Unemployment rate (%)",
+                "format": ".1f"
+              }
+            ]
+          }
+        },
+        {
+          "transform": [
+            {"filter": "datum.series == '16–24'"},
+            {"joinaggregate": [{"op": "max", "field": "date", "as": "latest"}]},
+            {"filter": "datum.date == datum.latest"}
+          ],
+          "mark": {
+            "type": "circle",
+            "size": 70,
+            "color": "#A0461F",
+            "opacity": 1
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {"format": "%Y", "tickCount": 8, "grid": false}
+            },
+            "y": {"field": "value", "type": "quantitative"}
+          }
+        },
+        {
+          "transform": [
+            {"filter": {"field": "series", "oneOf": ["16–24", "25–49"]}},
+            {"joinaggregate": [{"op": "max", "field": "date", "as": "latest"}]},
+            {"filter": "datum.date == datum.latest"},
+            {"pivot": "series", "value": "value", "groupby": ["date"]},
+            {
+              "calculate": "'16–24: ' + format(datum['16–24'], '.1f') + '%, ' + format(datum['16–24'] / datum['25–49'], '.1f') + '× the 25–49 rate'",
+              "as": "text"
+            }
+          ],
+          "mark": {
+            "type": "text",
+            "align": "right",
+            "baseline": "top",
+            "dy": 4,
+            "fontSize": 12,
+            "fontWeight": 400,
+            "color": "#A0461F"
+          },
+          "encoding": {
+            "x": {
+              "field": "date",
+              "type": "temporal",
+              "title": null,
+              "axis": {"format": "%Y", "tickCount": 8, "grid": false}
+            },
+            "y": {"value": 22},
+            "text": {"field": "text"}
+          }
+        }
+      ]
+    },
+    {
+      "transform": [
+        {"filter": "datum.series == 'Vacancies per unemployed person'"}
+      ],
+      "mark": {
+        "type": "line",
+        "color": "#1F5FAD",
+        "strokeWidth": 2,
+        "strokeDash": [6, 3]
+      },
+      "encoding": {
+        "x": {
+          "field": "date",
+          "type": "temporal",
+          "title": null,
+          "axis": {"format": "%Y", "tickCount": 8, "grid": false}
+        },
+        "y": {
+          "field": "value",
+          "type": "quantitative",
+          "title": "Vacancies per unemployed person",
+          "axis": {
+            "orient": "right",
+            "titleColor": "#1F5FAD",
+            "labelColor": "#1F5FAD",
+            "grid": false,
+            "domain": false,
+            "ticks": false
+          }
+        },
+        "opacity": {
+          "condition": {"test": "show_vacancies", "value": 0.9},
+          "value": 0
+        },
+        "tooltip": [
+          {"field": "period", "title": "Three months to"},
+          {
+            "field": "value",
+            "type": "quantitative",
+            "title": "Vacancies per unemployed",
+            "format": ".2f"
+          }
+        ]
+      }
+    }
+  ],
+  "resolve": {"scale": {"y": "independent"}},
+  "config": {
+    "font": "Public Sans, Helvetica, Arial, sans-serif",
+    "background": "transparent",
+    "view": {"stroke": null},
+    "axis": {
+      "labelColor": "#14213D",
+      "domainColor": "#5A6475",
+      "tickColor": "#5A6475",
+      "labelFontSize": 11
+    },
+    "legend": {"labelColor": "#14213D"}
+  }
+}

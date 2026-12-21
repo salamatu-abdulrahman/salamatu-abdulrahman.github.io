@@ -1,0 +1,149 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "description": "UK local authorities by youth claimant rate, in five clickable bands.",
+  "title": {
+    "anchor": "start",
+    "font": "EB Garamond, Georgia, serif",
+    "fontSize": 20,
+    "color": "#14213D",
+    "subtitleFont": "Public Sans, Helvetica, Arial, sans-serif",
+    "subtitleColor": "#5A6475",
+    "subtitleFontSize": 11.5,
+    "text": "Where are young people claiming?",
+    "subtitle": [
+      "Claimants aged 16–24 as % of residents aged 16–24, latest month.",
+      "Sources: Nomis (Claimant Count, population estimates, UK Business Counts, ASHE); DWP Stat-Xplore."
+    ]
+  },
+  "width": 430,
+  "height": 580,
+  "projection": {"type": "mercator"},
+  "data": {
+    "url": "https://raw.githubusercontent.com/jhellingsdata/map-data/refs/heads/main/gbr/LAD_UK_2026_05.json",
+    "format": {"type": "topojson", "feature": "geog"}
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "geoshape",
+        "fill": "#e3e7ec",
+        "stroke": "white",
+        "strokeWidth": 0.3
+      }
+    },
+    {
+      "transform": [
+        {
+          "lookup": "properties.id",
+          "from": {
+            "data": {
+              "url": "https://raw.githubusercontent.com/salamatu-abdulrahman/salamatu-abdulrahman.github.io/main/portfolio/CC10/cc10b_la_clusters.csv"
+            },
+            "key": "geo_id",
+            "fields": [
+              "name",
+              "type_label",
+              "type_features",
+              "youth_claim_rate",
+              "youth_claim_change",
+              "median_pay",
+              "sites_per_1000",
+              "youth_sector_share",
+              "youth_nwr_share"
+            ]
+          }
+        },
+        {"filter": "isValid(datum.youth_claim_rate)"},
+        {
+          "calculate": "datum.youth_claim_rate < 2 ? 'Under 2%' : datum.youth_claim_rate < 4 ? '2–4%' : datum.youth_claim_rate < 6 ? '4–6%' : datum.youth_claim_rate < 8 ? '6–8%' : '8% or more'",
+          "as": "band"
+        }
+      ],
+      "mark": {"type": "geoshape", "stroke": "white", "strokeWidth": 0.3},
+      "encoding": {
+        "color": {
+          "field": "band",
+          "type": "ordinal",
+          "title": "Youth claimant rate (click a band)",
+          "scale": {
+            "domain": ["Under 2%", "2–4%", "4–6%", "6–8%", "8% or more"],
+            "range": ["#f4e9e1", "#e3b596", "#c97c50", "#A0461F", "#5c2510"]
+          },
+          "legend": {
+            "orient": "bottom",
+            "direction": "horizontal",
+            "symbolType": "square",
+            "symbolStrokeWidth": 0,
+            "labelFontSize": 12,
+            "columnPadding": 14,
+            "symbolSize": 150
+          }
+        },
+        "opacity": {
+          "condition": {"param": "band_pick", "empty": true, "value": 1},
+          "value": 0.15
+        },
+        "tooltip": [
+          {"field": "name", "title": "Area"},
+          {"field": "type_label", "title": "Area type"},
+          {"field": "type_features", "title": "What stands out"},
+          {
+            "field": "youth_claim_rate",
+            "type": "quantitative",
+            "title": "Youth claimant rate (%)",
+            "format": ".1f"
+          },
+          {
+            "field": "youth_claim_change",
+            "type": "quantitative",
+            "title": "Change since 2019 (points)",
+            "format": "+.1f"
+          },
+          {
+            "field": "median_pay",
+            "type": "quantitative",
+            "title": "Median weekly pay (£)",
+            "format": ",.0f"
+          },
+          {
+            "field": "sites_per_1000",
+            "type": "quantitative",
+            "title": "Business sites per 1,000 residents",
+            "format": ".0f"
+          },
+          {
+            "field": "youth_sector_share",
+            "type": "quantitative",
+            "title": "Sites in retail & hospitality (%)",
+            "format": ".1f"
+          },
+          {
+            "field": "youth_nwr_share",
+            "type": "quantitative",
+            "title": "Young claimants with no work requirements (%)",
+            "format": ".1f"
+          }
+        ]
+      },
+      "params": [
+        {
+          "name": "band_pick",
+          "select": {"type": "point", "fields": ["band"]},
+          "bind": "legend"
+        }
+      ]
+    }
+  ],
+  "config": {
+    "font": "Public Sans, Helvetica, Arial, sans-serif",
+    "background": "transparent",
+    "view": {"stroke": null},
+    "axis": {
+      "labelColor": "#14213D",
+      "domainColor": "#5A6475",
+      "tickColor": "#5A6475",
+      "labelFontSize": 11
+    },
+    "legend": {"labelColor": "#14213D"}
+  }
+}

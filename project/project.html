@@ -9,7 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;600&display=swap" rel="stylesheet">
 
     <!-- Chart fonts (from my portfolio deck) -->
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
 
     <!-- Icons (Font Awesome) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -27,20 +27,15 @@
     <!-- Reading progress: fills as you scroll down the page -->
     <div class="progress" aria-hidden="true"></div>
 
-    <!-- Header: name with icon links underneath, page links on the right -->
+    <!-- Header -->
     <header class="site-header">
         <div class="brand">
-            <a class="site-name" href="home.html">Salamatu Abdulrahman</a>
+            <a class="site-name" href="/index.html">Salamatu Abdulrahman</a>
 
             <ul class="social">
                 <li>
                     <a href="https://www.linkedin.com/in/salamatuabdulrahman/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener">
                         <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-                    </a>
-                </li>
-                <li>
-                    <a href="resume.pdf" aria-label="Resume" title="Resume" target="_blank" rel="noopener">
-                        <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
                     </a>
                 </li>
                 <li>
@@ -52,9 +47,10 @@
         </div>
 
         <nav aria-label="Main">
-            <a href="home.html">Home</a>
-            <a href="portfolio.html">Portfolio</a>
-            <a href="project.html" aria-current="page">Main Project</a>
+            <a href="/index.html">Home</a>
+            <a href="/portfolio/portfolio.html">Portfolio</a>
+            <a href="/portfolio/CC6/devolution.html">Devolution Dashboard</a>
+            <a href="/project/project.html" aria-current="page">Main Project</a>
         </nav>
     </header>
 
@@ -62,217 +58,532 @@
 
         <!-- Title -->
         <div class="project-header">
-            <h1>Youth Welfare Claims and Unemployment in the UK</h1>
-            <p class="summary">
-                Are young people claiming benefits more than other age groups? 
-                If so, is it because they can't find work, or because they aren't 
-                expected to look for it? And where is it worst?
-            </p>
+            <div class="inner">
+                <h1>Youth Welfare Claims and Unemployment in the UK</h1>
+            </div>
         </div>
 
         <!-- Aim -->
-        <section class="tint-blue">
+        <section class="band">
+            <div class="inner">
             <h2>Aim</h2>
             <p>
-                The UK government has been debating whether to spend more on welfare benefits, in particular for
-                young people due to the high unemployment rate among them. Some argue that young people on benefits 
-                are not looking for work, while others argue that they are not getting enough support to find work. 
-                This project aims to explore the reasons behind the high unemployment rate among young people and 
-                whether they are receiving enough support to find work, and where that help falls short.
+                Welfare for young people is expected to provide support for vulnerable young people while helping them move into work or learning,
+                rather than remain dependent on benefits. The UK welfare debate centres on costs and restricting spending. With nearly one million
+                young people aged 16–24 not in education, employment or training (NEET) (Milburn, 2026), is the youth claimant rate growing, why, and where?
+                This project examines young people’s benefit claims, how they change with unemployment, and where support falls short. It asks whether young
+                people cannot find work or are not expected to look for it, whether time out of work lasts, and how current government plans respond.
+                Gregg and Tominey (2005) found that youth unemployment left men with a 13–21% wage scar at age 42, showing why preventing early unemployment matters.
+                The case for changing how welfare and employment-support spending is tested by three gaps: young people who are out of work but not claiming benefits,
+                including those not looking for work; claimants without work-search requirements; and local shortages of entry-level jobs.
+
+
             </p>
-            <p>
-                The argument for spending more depends on which gap matters most: young claimants getting
-                no work-coach support, support that is mostly compliance rather than help, or too few
-                entry-level jobs in their area.
-            </p>
+            
+            </div>
         </section>
 
         <!-- Findings -->
-        <section class="tint-white" id="findings">
+        <section class="band band-white" id="findings">
+            <div class="inner">
             <h2>Findings</h2>
 
-            <!-- Finding 1 (Brief chart 1: real-terms spending and youth programmes) -->
+            <!-- Finding 1 -->
             <article class="finding" id="finding-1">
-                <h3>1. Sub-heading for finding 1</h3>
-                <p>Explain what the charts show.</p>
+                <h3><span class="section-label">Section I.</span> 16–24-year-olds are 4.4 times as likely to be unemployed as 25–49s, up from about 3.0 times in 2001</h3>
+                <p>The youth unemployment rate since 2001 has been higher than for other age groups, rising steadily from 9.3% in mid-2022 to 14.9% in
+                    September 2026 as vacancies fell. Vacancies are measured across all ages, so the job market could be tighter still for young people
+                     looking for entry-level jobs. Further, I test whether there are other barriers beyond a shortage of jobs.</p>
 
-                <div class="charts">
+                <div class="charts stacked">
                     <figure>
-                        <div id="chart1a"></div>
-                        <figcaption>Caption for chart 1a.</figcaption>
-                    </figure>
-                    <figure>
-                        <div id="chart1b"></div>
-                        <figcaption>Caption for chart 1b.</figcaption>
+                        <div id="chart1"></div>
                     </figure>
                 </div>
-                <p class="source">Source: DWP Benefit expenditure and caseload, Spring Forecast 2026.
 
-                </p>
-             </article>
-
-            <!-- Finding 2 (Brief chart 2: young UC claimants by conditionality regime) -->
-            <article class="finding" id="finding-2">
-                <h3>2. Sub-heading for finding 2</h3>
-                <p>Explain what the charts show.</p>
-
-                <!-- When the charts are ready, uncomment this block and add two
-                     vegaEmbed lines for chart2a and chart2b at the bottom of the page.
-                <div class="charts">
-                    <figure>
-                        <div id="chart2a"></div>
-                        <figcaption>Caption for chart 2a.</figcaption>
-                    </figure>
-                    <figure>
-                        <div id="chart2b"></div>
-                        <figcaption>Caption for chart 2b.</figcaption>
-                    </figure>
-                </div>
-                <p class="source">Source: add source.</p>
-                -->
+                <details class="notes">
+                    <summary>Technical notes</summary>
+                    <div class="notes-body">
+                        <p><strong>What is measured:</strong> The ILO unemployment rate: people without a job who have looked for work in the past four
+                            weeks and can start within two weeks, as a share of everyone working or looking for work in that age group. Labour Force
+                            Survey, UK, rolling three-month averages, seasonally adjusted.</p>
+                        <p><strong>Students count as unemployed if they are looking for work</strong> Full-time students seeking part-time jobs are
+                            included in the 16–24 figures, which raises the youth rate. Young people who are not looking for work (for example because
+                            of illness or caring) are not counted at all. The NEET measure in the next chart avoids both problems.</p>
+                        <p><strong>The UK stands out internationally</strong> Among ten comparable countries, the ratio of youth (15–24) to total
+                            unemployment rose most in the UK between 2000 and 2025, from 2.1 to 3.1, the second highest of the ten after Italy (3.2).
+                            This comparison uses World Bank (ILO modelled) estimates and compares young people with all ages.</p>
+                        <p><strong>Vacancies per unemployed person</strong> is the number of job vacancies in the UK divided by the number of
+                            unemployed people aged 16 and over. Values above 1 mean more vacancies than unemployed people.</p>
+                        <p><strong>Caution.</strong> Labour Force Survey response rates have fallen in recent years, and ONS advises caution with
+                            short-term changes; longer trends are more reliable.</p>
+                        <p><strong>Sources:</strong> ONS Labour Force Survey, unemployment rates aged 16–24 (MGWY), 25–49 (MGXB), 50+ (YBVW) and 16+
+                            (MGSX); unemployed aged 16+ (MGSC); ONS vacancies (AP2Y). World Bank, unemployment aged 15–24 (SL.UEM.1524.ZS) and total
+                            (SL.UEM.TOTL.ZS), ILO modelled estimates.</p>
+                    </div>
+                </details>
             </article>
 
-            <!-- Finding 3 (Brief chart 3: 18–24 vs 25–34 unemployment and claimant rates) -->
-            <article class="finding" id="finding-3">
-                <h3>3. Sub-heading for finding 3</h3>
-                <p>Explain what the charts show.</p>
+            <!-- Finding 2 -->
+            <article class="finding" id="finding-2">
+                <h3><span class="section-label">Section II.</span> Benefit claims followed unemployment during major shocks, but has changed for young people since 2022</h3>
+                <p>Do benefit claims move with unemployment? 16–24s had the highest claimant rate from Sep 2012 to Jun 2021 (with a brief break), 
+                    before 25–49s claimed more until Sep 2025. Since Oct 2025, 16–24s have again had the highest rate, reaching 4.7% in Nov 2026, 
+                    compared with 4.1% for 25–49s. While claims and unemployment rose together during COVID-19, the two have since diverged. Between 
+                    Jun 2022 and Jun 2024, youth unemployment rose from 9.3% to 14.5%, while the youth claimant rate increased only from 3.4% to 3.8%. 
+                    This raises the question of whether young people are less likely to claim despite being unemployed, or whether more are outside the labour 
+                    market, for example as students. I explore this in the next chart.</p>
 
-                <!-- When the charts are ready, uncomment this block and add two
-                     vegaEmbed lines for chart3a and chart3b at the bottom of the page.
-                <div class="charts">
+                <div class="charts stacked">
+                    <figure>
+                        <div id="chart2"></div>
+                    </figure>
+                </div>
+
+                <details class="notes">
+                    <summary>Technical notes</summary>
+                    <div class="notes-body">
+                        <p><strong>What is measured:</strong> The Claimant Count: people claiming Jobseeker's Allowance, plus people on Universal Credit
+                            who are required to look for work. It does not include people on Universal Credit with no requirement to look for work,
+                            such as many with health conditions or caring responsibilities.</p>
+                        <p><strong>How the rate is calculated.</strong> Claimants in each age group divided by the number of residents in the same age
+                            group, times 100. Nomis does not publish this rate for the UK as a whole, so I calculated from the monthly claimant
+                            counts and ONS mid-year population estimates. Population is interpolated between mid-year points, and the latest estimate
+                            is carried forward to recent months. For the 50+ group, the population used is residents aged 50 to 64.</p>
+                        <p><strong>Why it differs from the unemployment rate.</strong> The claimant rate divides by everyone in the age group, including
+                            students and people not in the labour market. The unemployment rate divides only by people working or looking for work.
+                            The claimant rate is therefore lower, and the two can move differently. This is part of why 25–49s can have a higher
+                            claimant rate than 16–24s while 16–24s have the higher unemployment rate.</p>
+                        <p><strong>Caution: Universal Credit changed who is counted.</strong> As Universal Credit replaced older benefits, more people
+                            became required to look for work, including some low earners. So rises in the Claimant Count since the Universal Credit
+                            roll-out partly reflect benefit rules rather than changes in unemployment. Comparisons over time should be made with care;
+                            ONS treats the Claimant Count as an experimental measure for this reason.</p>
+                        <p><strong>Sources:</strong> ONS/DWP Claimant Count by sex and age (Nomis, NM_162_1); ONS mid-year population estimates
+                            (Nomis, NM_2002_1).</p>
+                    </div>
+                </details>
+            </article>
+
+            <!-- Finding 3 -->
+            <article class="finding" id="finding-3">
+                <!-- Your own words: sub-heading and explanation of charts 3a and 3b -->
+                <h3><span class="section-label">Section III.</span> 62% of young people who are NEET are not looking for work</h3>
+                <p>62.2% of 16–24-year-olds who are not in education, employment or training were also not looking for work in Jul–Sep 2026, up from 55%
+                    in 2001 and 61% in 2019. Since these young people are already outside education, this raises the question of why so many are also not
+                    looking for work. The UC data adds another layer. In Aug 2026, 38.4% had no work requirements, while 41.1% were searching. 
+                    The share with no work requirements has risen from 20.8% in Jan 2019. For 25+ it rose from 18% to 53% over the same period, although
+                    young claimants remain more likely to be searching for work (41.1% compared with 16.2%). For 25+ it could be moves from older
+                    health-related benefits, and for young claimants the rise is not explained by Move to UC (at most 0.3% came through Move to UC).
+                    The data does not tell us why claimants have no work requirements, which may relate to health conditions, caring or some education.</p>
+
+                <!-- Two wide charts, one under the other ("stacked"), read in order: 3a then 3b -->
+                <div class="charts stacked">
                     <figure>
                         <div id="chart3a"></div>
-                        <figcaption>Caption for chart 3a.</figcaption>
                     </figure>
                     <figure>
                         <div id="chart3b"></div>
-                        <figcaption>Caption for chart 3b.</figcaption>
                     </figure>
                 </div>
-                <p class="source">Source: add source.</p>
-                -->
+
+                <details class="notes">
+                    <summary>Technical notes</summary>
+                    <div class="notes-body">
+                        <p><strong>What is measured in the first chart:</strong> Young people aged 16–24 not in education, employment or training (NEET), from the
+                            Labour Force Survey, UK, seasonally adjusted, quarterly from October–December 2001. NEET young people are split into
+                            unemployed (looking for work and available to start) and economically inactive (not looking, or not available, for example
+                            because of illness or caring).</p>
+                        <p><strong>Why NEET rather than unemployment.</strong> NEET leaves out everyone in education or training, so students looking for
+                            part-time work (counted as unemployed in <a class="section-link" href="#finding-1">Section I</a>) are excluded, and it includes young people who are not looking for work,
+                            whom the unemployment rate misses.</p>
+                        <p><strong>Series break and caution.</strong> ONS reweighted the series from January–March 2019 (dashed line on the chart), and
+                            advises caution with short-term changes after the 2024 changes to the Labour Force Survey; longer trends are more reliable.</p>
+                        <p><strong>What is measured in the second chart:</strong> People on Universal Credit by conditionality regime, Great Britain, monthly from
+                            January 2019 to August 2026, for 16–24s and older age groups. The regime sets what DWP expects of a claimant: Searching for
+                            work (not working, or earning very little; must look for work, with work-coach support), No work requirements (not expected
+                            to work, for example because of a health condition, caring or some education), and four others (working with or without
+                            requirements, preparing for work, planning for work). Shares are of everyone in these six regimes.</p>
+                        <p><strong>Not a judgement.</strong> Being in No work requirements reflects DWP's assessment of a claimant's circumstances; it does
+                            not mean someone is unwilling to work, and the data does not show why each person is in the regime.</p>
+                        <p><strong>2020.</strong> The jump in young claimants searching for work in spring 2020, and the fall in no work requirements,
+                            reflect the pandemic: many young people lost jobs and claimed as jobseekers, while work-search requirements were
+                            temporarily eased. The rise in no work requirements builds from 2021 onwards.</p>
+                        <p><strong>Move to UC check:</strong> From 2024, DWP moved people from older benefits onto Universal Credit (Move to UC), which
+                            could have added claimants with health conditions. At most 0.3% of young claimants with no work requirements came through
+                            Move to UC (820 people in January 2026), and the share is 38.4% with or without them in August 2026, so the rise since 2019
+                            is not explained by people transferring from older benefits. The check is in the PC3 notebook in my repo.</p>
+                        <p><strong>Sanctions (context).</strong> Among young Universal Credit claimants searching for work, 10.4% had a sanction
+                            deduction in August 2026, about twice the rate for those aged 25 and over (5.0%); the 12-month averages are 10.8% and 5.2%.
+                            The young people's rate peaked at 15.2% in January 2023, and was close to zero in January 2021, after sanctions were paused
+                            in spring 2020 and only gradually reintroduced. Sanctions show how often the rules are enforced, not whether support helps
+                            or why young claimants are sanctioned more.</p>
+                        <p><strong>Data.</strong> The PC3 notebook downloads the latest ONS NEET spreadsheet automatically from the ONS dataset page for the first chart,
+                            and also downloaded from the Stat-Xplore Open Data API; Stat-Xplore lists only 100 months for the second chart, so the notebook finds the latest
+                            available month and requests every month in two-year chunks.</p>
+                        <p><strong>Sources:</strong> ONS, Young people not in education, employment or training (NEET), sheet "People - SA";
+                            DWP Stat-Xplore, People on Universal Credit (age, conditionality regime, Move to UC indicator, month) and UC Sanction Rates.</p>
+                    </div>
+                </details>
             </article>
 
-            <!-- Finding 4 (Brief chart 4: young claimants on UC for 12+ and 18+ months) -->
+            <!-- Finding 4 -->
             <article class="finding" id="finding-4">
-                <h3>4. Sub-heading for finding 4</h3>
-                <p>Explain what the charts show.</p>
+                <h3><span class="section-label">Section IV.</span> Vacancies have fallen to 24% below in the sectors that employ the most young people</h3>
+                <p> We know that 41.1% of young UC claimants are searching for work, while 62.2% of NEET young people are not looking for work. For those who
+                    are looking, have job opportunities become scarcer in the sectors that typically employ young people? In 2021, retail, hotels and restaurants
+                    employed about 991,000 young people, accounting for 35% of all young workers and making it the largest employing sector. However, vacancies
+                    in this sector fell from 60% above their pre-pandemic level in April–June 2022 to 24% below in September–November 2026. Other services, which
+                    employ 12% of young workers, fell even further to 32% below its pre-pandemic level. Has this made it harder for young people to find work? <a class="section-link" href="#finding-7">Section VII</a> shows that young people are staying unemployed for longer.</p>
 
-                <!-- When the charts are ready, uncomment this block and add two
-                     vegaEmbed lines for chart4a and chart4b at the bottom of the page.
-                <div class="charts">
+                <div class="charts stacked">
                     <figure>
-                        <div id="chart4a"></div>
-                        <figcaption>Caption for chart 4a.</figcaption>
-                    </figure>
-                    <figure>
-                        <div id="chart4b"></div>
-                        <figcaption>Caption for chart 4b.</figcaption>
+                        <div id="chart4"></div>
                     </figure>
                 </div>
-                <p class="source">Source: add source.</p>
-                -->
+
+                <details class="notes">
+                    <summary>Technical notes</summary>
+                    <div class="notes-body">
+                        <p><strong>How the dashboard works:</strong> The top panel shows the share of each industry group's workers who are aged
+                            16–24; the bottom panel shows each industry group's job vacancies over time.</p>
+                        <p><strong>What is measured:</strong> Top: usual residents aged 16 and over in employment, by the industry of their main job,
+                            from Census 2021 (England and Wales), in nine broad industry groups. Bottom: job vacancies by industry from the ONS Vacancy
+                            Survey (UK, rolling three-month averages), shown as an index where October–December 2019, the last full quarter before
+                            the pandemic, equals 100. Below 100 means fewer vacancies than before the pandemic.</p>
+                        <p><strong>How to read the time series:</strong> Vacancies fell sharply in 2020, rose to an unusual peak in 2022 and have fallen since.
+                            The index shows where each industry stands against its own pre-pandemic level, so industries of very different sizes
+                            can be compared.</p>
+                        <p><strong>Matching industries:</strong> The Census table gives nine broad industry groups, so the Vacancy Survey's industry
+                            sections are added up to match them (for example, wholesale and retail trade (G) plus accommodation and food services (I)
+                            make "Retail, hotels &amp; restaurants"). The Vacancy Survey does not cover agriculture (A), so the vacancies for
+                            "Agriculture, energy &amp; water" are those for mining, energy and water supply (B, D, E) only.</p>
+                        <p><strong>Small numbers:</strong> "Agriculture, energy &amp; water" has very few vacancies (about 8,000 in October–December 2019),
+                            so its large percentage changes rest on small numbers.</p>
+                        <p><strong>Limits:</strong> The youth share comes from 2021 and covers England and Wales; vacancies cover the UK and are
+                            published for all ages, not for jobs aimed at young people. Vacancies are survey estimates and recent months can be
+                            revised. The dashboard shows how hiring changed in the industries where young people work; it does not show that
+                            falling vacancies caused youth unemployment.</p>
+                        <p><strong>Sources:</strong> ONS, Census 2021, RM062 Industry by age (Nomis); ONS Vacancy Survey, VACS02 Vacancies by industry.</p>
+                    </div>
+                </details>
             </article>
 
-            <!-- Finding 5 (Brief chart 5: sanction rates for young vs older claimants) -->
+            <!-- Finding 5 -->
             <article class="finding" id="finding-5">
-                <h3>5. Sub-heading for finding 5</h3>
-                <p>Explain what the charts show.</p>
+                <h3><span class="section-label">Section V.</span> Local councils show different patterns of youth claims and employment opportunities</h3>
+                <p> Using unsupervised machine learning (k-means clustering), I grouped UK local councils based on youth claimant rates,
+                    changes since 2019, median weekly pay, business sites per 1,000 residents, the share of sites in retail and hospitality, 
+                    and the share of young UC claimants with no work requirements. The silhouette score supported three area types: Jobseekers (108 councils),
+                    High-opportunities (133) and Low-opportunities (120).</p>
 
-                <!-- When the charts are ready, uncomment this block and add two
-                     vegaEmbed lines for chart5a and chart5b at the bottom of the page.
-                <div class="charts">
+                <!-- The area-type map; the button shows the youth claimant rate map beside it -->
+                <div class="map-toggle-row">
+                    <button type="button" class="map-toggle" id="toggle5c" aria-expanded="false" aria-controls="figure5c">
+                        Show youth claimant rate map
+                    </button>
+                </div>
+                <div class="map-pair">
                     <figure>
                         <div id="chart5a"></div>
-                        <figcaption>Caption for chart 5a.</figcaption>
                     </figure>
+                    <figure id="figure5c" hidden>
+                        <div id="chart5c"></div>
+                    </figure>
+                </div>
+
+                <p class="after-chart">
+                    The maps show a clear relationship between area types and youth claimant rates. Of the 76 councils with claimant rates of 6% or higher,
+                    48 are Jobseekers areas, 27 are Low-opportunities and only one is a High-opportunities area. Similarly, 112 of the 133 High-opportunities
+                     areas have claimant rates below 4%.
+                </p>
+
+                <p>
+                    Jobseekers areas have the highest average claimant rate (5.8%), which has risen by 2.3 percentage points since 2019. 
+                    Young claimants in these areas are also least likely to have no work requirements (35.3%), meaning more are expected to look for work,
+                    with work-coach support. In contrast, Low-opportunities areas have a near-average claimant rate (4.9% against the average across UK
+                    councils, 4.5%), but the highest share of young claimants with no work requirements (43.3%) and fewer businesses. Interestingly,
+                    these areas also have the highest share of business sites in retail and hospitality (19%), compared with 13.7% in High-opportunities areas.
+                    However, High-opportunities areas have more retail and hospitality sites per 1,000 residents (approximately 15, compared with 12 in
+                    Low-opportunities and 11 in Jobseekers areas).</p>
+
+                <!-- The profile of each area type -->
+                <div class="charts stacked">
                     <figure>
                         <div id="chart5b"></div>
-                        <figcaption>Caption for chart 5b.</figcaption>
                     </figure>
                 </div>
-                <p class="source">Source: add source.</p>
-                -->
+
+                <p class="after-chart">
+                    This suggests that high youth claimant rates are concentrated in Jobseekers and Low-opportunities areas, but the challenges differ:
+                    Jobseekers areas face high and rising claims among young people more likely to be subject to job-search requirements,
+                    while Low-opportunities areas have fewer businesses and more young claimants without work requirements. This points to the need for 
+                    different forms of employment and welfare support across areas.
+                </p>
+
+                <details class="notes">
+                    <summary>Technical notes</summary>
+                    <div class="notes-body">
+                        <p><strong>How to use the maps:</strong> The first map colours the 361 UK local authorities by area type; the button shows a
+                            second map, of the youth claimant rate, beside it.</p>
+                        <p><strong>Youth claimant rate:</strong> Claimants aged 16–24 (Claimant Count) as a percentage of residents aged 16–24 (ONS
+                            mid-year population estimates), in the latest month available when the notebook ran, shown in five bands (under 2%, 2–4%, 4–6%,
+                            6–8%, and 8% or more).</p>
+                        <p><strong>The six indicators:</strong> Youth claimant rate; its change since the same month in 2019; median weekly pay of full-time
+                            workers (Annual Survey of Hours and Earnings, by workplace); business sites per 1,000 residents aged 16–64 (UK Business Counts);
+                            the share of those sites in retail, accommodation, and food and drink (SIC 47, 55 and 56); and the share of young Universal
+                            Credit claimants with no work requirements (DWP Stat-Xplore, August 2026).</p>
+                        <p><strong>Method:</strong> Each indicator was capped at its 1st and 99th percentiles, so a few extreme areas (such as the City of
+                            London) cannot form a group of their own, then standardised (mean 0, standard deviation 1), so pay in pounds does not outweigh
+                            rates in percent. k-means clustering (scikit-learn) grouped the areas; the silhouette score, which measures how well separated
+                            the groups are, was highest for three groups. Missing values were filled with the median of each indicator; Northern Ireland
+                            has no Stat-Xplore data, so its councils take the median for that indicator.</p>
+                        <p><strong>Naming the types:</strong> Types are numbered by their average youth claimant rate (Type 1 highest) and named from
+                            their profile (chart below the map): Jobseekers areas (108 councils), Low-opportunities areas (120) and High-opportunities
+                            areas (133). Names describe each type's averages; individual councils vary.</p>
+                        <p><strong>Share against number:</strong> High-opportunities areas have the lowest <em>share</em> of business sites in retail and
+                            hospitality but the most such sites per resident, because they have many more businesses of every kind.</p>
+                        <p><strong>Limits:</strong> Clusters show which local features go together, not why youth claims are high. Results depend on the
+                            indicators chosen and on the number of groups. Council boundaries are those of the course map (2026); councils whose codes
+                            changed since 2021 (Barnsley and Sheffield) were matched to their new codes.</p>
+                        <p><strong>Sources:</strong> Nomis API: Claimant Count by age (NM_162_1), population estimates (NM_2002_1), UK Business Counts
+                            (NM_141_1), ASHE workplace analysis (NM_99_1); DWP Stat-Xplore: People on Universal Credit; council boundaries from the course
+                            map-data repository (LAD_UK_2026_05). The same analysis appears in my portfolio (CC10b).</p>
+                    </div>
+                </details>
             </article>
 
-            <!-- Finding 6 (Brief chart 6: early vs late UC rollout areas) -->
+            <!-- Finding 6 -->
             <article class="finding" id="finding-6">
-                <h3>6. Sub-heading for finding 6</h3>
-                <p>Explain what the charts show.</p>
+                <h3><span class="section-label">Section VI.</span> Areas that depend on retail and hospitality have higher youth claims, and many young claimants don't show up in the figures</h3>
+                <p>The regressions show that the share of business sites in retail and hospitality has the strongest positive association with youth claimant 
+                    rates. For every 1 percentage-point increase in this share, the youth claimant rate is 0.21 percentage points higher. This suggests that areas 
+                    whose local economies rely more heavily on retail and hospitality tend to have higher youth claimant rates; this could be because jobs in these 
+                    sectors are often part-time, seasonal and low-paid, because hiring in them has fallen (<a class="section-link" href="#finding-4">Section IV</a>), or because of the kind of place, such as 
+                    coastal towns or areas with weaker local economies. Median weekly pay and the share of young claimants with no work requirements also have weaker 
+                    negative associations.</p>
 
-                <!-- When the charts are ready, uncomment this block and add two
-                     vegaEmbed lines for chart6a and chart6b at the bottom of the page.
-                <div class="charts">
+                <!-- The four panels, then the multiple regression (coefficient chart) underneath -->
+                <div class="charts stacked">
                     <figure>
-                        <div id="chart6a"></div>
-                        <figcaption>Caption for chart 6a.</figcaption>
+                        <div id="chart6"></div>
                     </figure>
+                </div>
+                <div class="map-toggle-row">
+                    <button type="button" class="map-toggle toggle-down" id="toggle6b" aria-expanded="false" aria-controls="figure6b">
+                        Show what holds when the four are considered together
+                    </button>
+                </div>
+                <div class="charts stacked" id="figure6b" hidden>
                     <figure>
                         <div id="chart6b"></div>
-                        <figcaption>Caption for chart 6b.</figcaption>
                     </figure>
                 </div>
-                <p class="source">Source: add source.</p>
-                -->
+
+                <p class="after-chart">
+                    When we examine each factor while holding the others constant, the retail and hospitality association remains the strongest (+0.53 per 
+                    standard deviation), although slightly weaker than when examined alone (+0.70). The association with business sites also weakens 
+                    (from –0.67 to –0.36), while that with young claimants who have no work requirements becomes stronger (-0.40, compared with -0.21).
+                    This is interesting, as it suggests that areas with more young claimants who are not expected to look for work
+                    tend to have lower recorded claimant rates. I refer to this as the hidden youth problem: young people who are out of work or need 
+                    support but do not appear in headline claimant figures, either because they are excluded from the Claimant Count despite receiving UC
+                    or because they do not claim benefits at all. These findings show associations between areas, not cause and effect.</p>
+
+                <details class="notes">
+                    <summary>Technical notes</summary>
+                    <div class="notes-body">
+                        <p><strong>How the dashboard works:</strong> Four panels, one per local indicator, ordered by R² (strongest first). In each, a dot is
+                            a UK local authority: its youth claimant rate (claimants aged 16–24 as % of residents aged 16–24, as in <a class="section-link" href="#finding-5">Section V</a>) against the
+                            indicator. The line is a simple ordinary least squares (OLS) regression, worked out in the chart; the line of text above each
+                            panel gives its slope, R² and number of areas. All panels share the same vertical scale.</p>
+                        <p><strong>All four together (second chart):</strong> The indicators are related to each other (for example, areas with more
+                            retail and hospitality have fewer business sites overall), so each simple line partly reflects the others. A multiple
+                            regression with all four (Great Britain, 348 areas, R² 0.32, adjusted R² 0.31) shows each indicator's link with the other
+                            three held constant. To compare them, slopes are standardised: points of youth claimant rate per one standard deviation of
+                            the indicator. Retail and hospitality share stays the strongest (+0.70 on its own, +0.53 with the others); the business
+                            sites link roughly halves (−0.67 to −0.36); pay weakens a little (−0.38 to −0.28); and the share of young claimants with
+                            no work requirements nearly doubles (−0.21 to −0.40). Areas where more young claimants are not expected to work have lower
+                            youth claimant rates once pay is held constant, consistent with the Claimant Count leaving out those claimants (<a class="section-link" href="#finding-3">Section III</a>)
+                            and with the two problems sitting in different places (<a class="section-link" href="#finding-5">Section V</a>). The indicators are not too closely related to separate
+                            (variance inflation factors 1.2–1.4). Neighbouring councils tend to be similar, so the confidence intervals may be a little
+                            too narrow.</p>
+                        <p><strong>Thanet, Birmingham and Bradford</strong> have higher youth claimant rates than every
+                            indicator predicts, which points to local factors the indicators do not capture.</p>
+                        <p><strong>The City of London and the Isles of Scilly</strong> have tiny populations and extreme values (the City has about
+                            2,000 business sites per 1,000 residents, against a median of about 70) and would dominate the lines, so both are excluded. The
+                            no-work-requirements indicator covers Great Britain only (no Stat-Xplore data for Northern Ireland).</p>
+                        <p><strong>Association, not cause:</strong> These are patterns across areas. They do not show that, for example, more retail and
+                            hospitality causes higher youth claims, and they say nothing about individual young people. Each indicator on its own accounts
+                            for at most a fifth of the differences between areas.</p>
+                        <p><strong>Sources:</strong> the CC10b council data: Nomis (Claimant Count by age, population estimates, UK Business Counts, ASHE)
+                            and DWP Stat-Xplore (People on Universal Credit). Regressions with Python statsmodels (robust standard errors, HC1); the coefficient chart reads chart6_coefficients.csv, saved by the project chart 6 notebook.</p>
+                    </div>
+                </details>
             </article>
 
-            <!-- Finding 7 (Brief chart 7: youth claimants vs starter jobs by area (map)) -->
+            <!-- Finding 7 -->
             <article class="finding" id="finding-7">
-                <h3>7. Sub-heading for finding 7</h3>
-                <p>Explain what the charts show.</p>
+                <!-- Your own words: sub-heading and explanation of chart 7 -->
+                <h3><span class="section-label">Section VII.</span> Young people are getting stuck in long-term unemployment faster than adults</h3>
+                <p> We have seen that opportunities in retail and hospitality, sectors that provide many entry-level jobs for young people, have fallen. 
+                    We have also seen that many young people are hidden from the headline claimant figures, either because they are not required to look for 
+                    work or do not claim benefits. As noted in <a class="section-link" href="#finding-1">Section I</a>, youth unemployment has also risen since mid-2022, from 9.3% to 14.9%. But is this harm 
+                    lasting, as Gregg and Tominey (2005) found? This chart shows that the share of unemployed 18–24s who have been out of work for over 12 
+                    months rose by 9.5 percentage points, from 16.2% (2019 average) to 25.7% in September 2026. For 25–49s, the increase was only 3.6 points, 
+                    from 27.6% to 31.2%. Although the share remains lower among young people, it is rising faster. Prolonged unemployment raises the risk of 
+                    the lasting wage scarring. This measure may also understate the problem, as young people who stop looking for work become economically 
+                    inactive and are no longer counted. Finally, now that the scale of the problem is clearer, I explore in <a class="section-link" href="#finding-8">Section VIII</a> whether the government's 
+                    current plans match the magnitude of the challenge.</p>
 
-                <!-- When the charts are ready, uncomment this block and add two
-                     vegaEmbed lines for chart7a and chart7b at the bottom of the page.
-                <div class="charts">
+                <div class="charts stacked">
                     <figure>
-                        <div id="chart7a"></div>
-                        <figcaption>Caption for chart 7a.</figcaption>
-                    </figure>
-                    <figure>
-                        <div id="chart7b"></div>
-                        <figcaption>Caption for chart 7b.</figcaption>
+                        <div id="chart7"></div>
                     </figure>
                 </div>
-                <p class="source">Source: add source.</p>
-                -->
+
+                <details class="notes">
+                    <summary>Technical notes</summary>
+                    <div class="notes-body">
+                        <p><strong>What is measured.</strong> Of the people who are unemployed (without a job, looking for work and able to start), the share
+                            who have been unemployed for more than 12 months: long-term unemployment. Shown for 18–24s and, for comparison, 25–49s.
+                            Labour Force Survey, UK, rolling three-month averages, seasonally adjusted, from 1992.</p>
+                        <p><strong>Why it matters.</strong> The unemployment rate (<a class="section-link" href="#finding-1">Section I</a>) shows how many young people are out of work; this shows how long
+                            they stay out of work. The same rate can hide many short spells or fewer, longer ones. The research cited in the Aim (Gregg and
+                            Tominey, 2005) finds that the lasting damage of youth unemployment, a wage scar years later, comes from long spells.</p>
+                        <p><strong>How to read it.</strong> A rising rust line means a growing share of unemployed young people are getting stuck. Long-term
+                            unemployment reacts slowly: after a downturn it keeps rising for a year or more, as those who lost jobs pass the 12-month mark.
+                            Comparing with 25–49s shows whether young people get stuck more or less than adults.</p>
+                        <p><strong>Cautions.</strong> Long-term shares for 18–24s rest on fewer survey responses than the headline rates, so short-term
+                            movements are noisy, and Labour Force Survey estimates are less reliable since 2020. Young people who stop looking for work
+                            (inactive, <a class="section-link" href="#finding-3">Section III</a>) leave the measure, which can make long-term unemployment look lower than the problem is.</p>
+                        <p><strong>Sources:</strong> ONS Labour Force Survey time series, "Unemployed over 12 months, % of unemployed", UK, all, aged 18–24
+                            and aged 25–49, seasonally adjusted. The notebook finds each series code by checking its title.</p>
+                    </div>
+                </details>
             </article>
+
+            <!-- Finding 8 (How big are the plans compared with the problem?) -->
+            <article class="finding" id="finding-8">
+                <!-- Your own words: sub-heading and explanation of chart 8 -->
+                <h3><span class="section-label">Section VIII.</span> Do current government plans match the scale of the challenge?</h3>
+                <p> The scale of the challenge remains substantial. There are 959,000 young people who are NEET, including 596,000 who are not looking for work. 
+                    A further 135,000 young people aged 18–24 have been unemployed for over a year, while the number of NEET young people is 155,000 higher than 
+                    in 2019. The Jobs Guarantee and Youth Jobs Grant aim to support 90,000 and 60,000 young people respectively over three years. Together, this 
+                    is around 150,000 places, comparable to the number of young people in long-term unemployment. However, it is much smaller than the 596,000 NEET 
+                    young people who are not looking for work. Since these schemes largely target young people on Universal Credit who are looking for work, they 
+                    do not directly reach much of this group. This is roughly one planned place for every four young people currently not looking for work, although 
+                    the figures are not directly comparable: one is a snapshot, while the other is a three-year target. Milburn's review proposes a broader 
+                    ambition, estimating that around 440,000 young people could be moved into work by 2036. However, this remains a proposal to which the 
+                    government has not yet formally responded. The schemes are also too new for their impact to be reflected in the current data. The question,
+                    therefore, is not only whether current plans create enough employment opportunities, but whether they reach the many young people who remain 
+                    outside work and the job-search (UC) system.
+                </p>
+
+                <div class="charts stacked">
+                    <figure>
+                        <div id="chart8"></div>
+                    </figure>
+                </div>
+
+                <details class="notes">
+                    <summary>Technical notes</summary>
+                    <div class="notes-body">
+                        <p><strong>What is compared:</strong> Numbers of young people, on the same scale. Above, the problem now, from the earlier charts: young
+                            people NEET and those not looking for work (<a class="section-link" href="#finding-3">Section III</a>, latest quarter); unemployed 16–24s and unemployed 18–24s out of work for over
+                            12 months (Labour Force Survey and <a class="section-link" href="#finding-7">Section VII</a>); and how many fewer would be unemployed if the youth rate returned to its 2019 level
+                            (<a class="section-link" href="#finding-1">Section I</a>, illustrative). Below, the young people the government's Youth Guarantee schemes and the Milburn review's proposal aim to
+                            help.</p>
+                        <p><strong>Who the schemes cover:</strong> The Jobs Guarantee offers a six-month paid job to 18–24s on Universal Credit who have been
+                            looking for work for 18 months (12 months from April 2027), and is expected to reach up to 90,000 young people over three years;
+                            national roll-out began at the end of November 2026. The Youth Jobs Grant pays employers £3,000 for each 18–24-year-old they take on
+                            after six months on Universal Credit looking for work; the government expects 60,000 young people over three years. Both reach
+                            young people on Universal Credit who are looking for work, whereas most NEET young people are not looking (<a class="section-link" href="#finding-3">Section III</a>).</p>
+                        <p><strong>The Milburn review.</strong> The independent review's final report (November 2026) proposes a statutory entitlement to
+                            education, training or work for all 18–24s, extended to NEET young people whether or not they claim benefits, and estimates
+                            about 440,000 young people into work by 2036. It is a proposal: the government has not yet published its response.</p>
+                        <p><strong>Not like-for-like:</strong> The problem figures are a snapshot (how many young people now); the plans count young people helped
+                            over several years, some of whom would have found work anyway, and Jobs Guarantee jobs last six months. The chart compares orders
+                            of magnitude, not exact coverage. Unemployed young people include students looking for part-time work, who are not NEET, so the
+                            unemployed and NEET bars overlap but differ. None of the data yet shows any effect of the schemes.</p>
+                        <p><strong>Scarring (illustrative).</strong> Median gross annual pay for full-time employees (£40,911, ASHE April 2026, provisional) ×
+                            a 13% wage scar × 20 years (from youth to about age 42) is about £106,000 per young person. Gregg and Tominey (2005) found a
+                            wage scar of 13–21% at age 42 from youth unemployment among men (9–11% if repeat spells are avoided); the calculation uses the
+                            lower end. Not discounted and no earnings growth: a rough illustration.</p>
+                        <p><strong>Sources:</strong> ONS, Young people not in education, employment or training (NEET); ONS Labour Force Survey; Hansard,
+                            Youth Guarantee: Jobs Guarantee national roll-out, written statement, 9 June 2026; DWP announcement, November 2026; House of Commons
+                            Library, Youth Guarantee (CBP-10827, July 2026); Milburn review, final report, 17 November 2026; ONS, Annual Survey of Hours and
+                            Earnings 2026; Gregg, P. and Tominey, E. (2005), "The wage scar from male youth unemployment", Labour Economics 12(4).</p>
+                    </div>
+                </details>
+            </article>
+
+            </div>
         </section>
 
-        <!-- Conclusion -->
-        <section class="tint-blush">
+        <!-- Conclusion: the question, three gap cards, then what it means for policy -->
+        <section class="band conclusion">
+            <div class="inner">
             <h2>Conclusion</h2>
-            <p>
-                Summarise the main results and what they mean for policy.
-            </p>
+            <p class="conclusion-lead">What I asked to support spending changes for welfare: young people who are out of work but not claiming
+                benefits, including those not looking for work; claimants without work-search requirements; and local shortages of entry-level
+                jobs. <strong>The evidence supports all three gaps we aimed to test.</strong></p>
+
+            <div class="gap-cards">
+                <article class="gap-card">
+                    <p class="gap-label">Gap 1 · Out of work, not claiming</p>
+                    <p class="gap-number">62%</p>
+                    <p class="gap-text">62% of NEET young people were not looking for work. Between June 2022 and June 2024, youth unemployment rose
+                        from 9.3% to 14.5%, while the claimant rate edged up only from 3.4% to 3.8%, suggesting that many young people out of work are
+                        missing from headline claim figures.</p>
+                    <p class="gap-source">Sections <a class="section-link" href="#finding-2">II</a>, <a class="section-link" href="#finding-3">III</a></p>
+                </article>
+                <article class="gap-card">
+                    <p class="gap-label">Gap 2 · No work-search requirements</p>
+                    <p class="gap-number">38%</p>
+                    <p class="gap-text">The share of young UC claimants with no work requirements rose from 21% in January 2019 to 38% in August
+                        2026, reaching 43.3% in Low-opportunities areas.</p>
+                    <p class="gap-source">Sections <a class="section-link" href="#finding-3">III</a>, <a class="section-link" href="#finding-5">V</a></p>
+                </article>
+                <article class="gap-card">
+                    <p class="gap-label">Gap 3 · Fewer entry-level jobs</p>
+                    <p class="gap-number">−24%</p>
+                    <p class="gap-text">Vacancies in retail and hospitality, sectors employing 35% of young workers, were 24% below their 2019 level,
+                        while the share of unemployed 18–24s out of work for over a year rose from 16.2% to 25.7%.</p>
+                    <p class="gap-source">Sections <a class="section-link" href="#finding-4">IV</a>, <a class="section-link" href="#finding-7">VII</a></p>
+                </article>
+            </div>
+
+            <h3 class="conclusion-sub">What this means for policy</h3>
+            <ul class="policy-list">
+                <li>Current government plans address the jobs gap more directly than the wider support gap as we saw in <a class="section-link" href="#finding-8">Section VIII</a>.</li>
+                <li>So, policy should reflect local differences by increasing job opportunities and intervene earlier in Jobseekers areas, while
+                    offering tailored outreach and support in Low-opportunities areas.</li>
+                <li>DWP should publish reasons for no-work requirements by age and monitor young people outside the Claimant Count.</li>
+                <li>Employers targeted should be broadened beyond retail and hospitality, with training and progression beyond six-month placements.</li>
+            </ul>
+            <p class="conclusion-note">These findings are associations, not causes, and the national rollout is too recent for outcomes to be assessed.</p>
+            </div>
         </section>
 
-        <!-- Data -->
-        <section class="tint-sand">
-            <h2>Data</h2>
-            <p>
-                Describe your data sources, the time period covered, and any cleaning you did.
-            </p>
-        </section>
-
-        <!-- Tools and methodology -->
-        <section class="tint-sand">
-            <h2>Tools and methodology</h2>
-            
-            <p>
-                Explain how you analysed the data and built the charts.
-            </p>
-        </section>
-
-        <!-- Open data and code -->
-        <section class="tint-sand">
-            <h2>Open data and code</h2>
-            <p>
-                Say what is in the repository.
-            </p>
+                <!-- Data and methods (a factual draft: check and reword in your own words) -->
+        <section class="band data-methods">
+            <div class="inner">
+            <h2>Data and methods</h2>
+            <p>Labour market data come from the ONS Labour Force Survey (unemployment by age, long-term unemployment and young people not in
+                education, employment or training) and the ONS Vacancy Survey, with industry by age from Census 2021. Claims data come from the
+                Claimant Count and mid-year population estimates through the Nomis API, and from DWP Stat-Xplore (Universal Credit by
+                conditionality regime, Move to UC and sanction rates). Local pay and business counts come from Nomis (ASHE and UK Business
+                Counts), and council boundaries from the course map repository. Policy figures come from Hansard, DWP, the House of Commons
+                Library and the Milburn review (2026). Series run from 1992, 2001 or 2012, depending on the source, to November 2026.</p>
+            <p>Each chart has its own notebook in Python (pandas, requests, statsmodels and scikit-learn) in Google Colab, which downloads the
+                latest data through APIs or ONS download links, cleans it and saves it to the repository. The analysis uses rates calculated
+                from counts and population estimates, ordinary least squares regression (simple and multiple, with robust standard errors) and
+                k-means clustering. Charts are built in Vega-Lite, read their data directly from GitHub and are hosted on GitHub Pages, with
+                code and data publicly available.</p>
             <a class="button" href="https://github.com/salamatu-abdulrahman/salamatu-abdulrahman.github.io" target="_blank" rel="noopener">
                 <i class="fa-brands fa-github" aria-hidden="true"></i>
-                View GitHub repository
+                GitHub repository
             </a>
+            </div>
         </section>
 
     </main>
@@ -283,8 +594,45 @@
     <!-- Draw the charts. Add one line per chart. -->
     <script>
         const opts = { actions: false };
-        vegaEmbed('#chart1a', '/project/chart1a.json', opts);
-        vegaEmbed('#chart1b', '/project/chart1b.json', opts);
+        vegaEmbed('#chart1', '/project/projectchart1.json', opts);
+        vegaEmbed('#chart2', '/project/projectchart2.json', opts);
+        vegaEmbed('#chart3a', '/project/projectchart3a.json', opts);
+        vegaEmbed('#chart3b', '/project/projectchart3b.json', opts);
+        vegaEmbed('#chart4', '/project/projectchart4.json', opts);
+        vegaEmbed('#chart5a', '/project/projectchart5a.json', opts);
+        vegaEmbed('#chart5b', '/project/projectchart5b.json', opts);
+
+        // Chart 5: the button shows or hides the youth claimant rate map beside the area-type map
+        const toggle5c = document.getElementById('toggle5c');
+        const figure5c = document.getElementById('figure5c');
+        let drawn5c = false;
+        toggle5c.addEventListener('click', () => {
+            const show = figure5c.hidden;
+            figure5c.hidden = !show;
+            toggle5c.setAttribute('aria-expanded', String(show));
+            toggle5c.textContent = show ? 'Hide youth claimant rate map' : 'Show youth claimant rate map';
+            if (show && !drawn5c) {                       // draw it the first time it is shown
+                vegaEmbed('#chart5c', '/project/projectchart5c.json', opts);
+                drawn5c = true;
+            }
+        });
+        vegaEmbed('#chart6', '/project/projectchart6.json', opts);
+        // Chart 6b: the button opens the multiple regression underneath the four panels
+        const toggle6b = document.getElementById('toggle6b');
+        const figure6b = document.getElementById('figure6b');
+        let drawn6b = false;
+        toggle6b.addEventListener('click', () => {
+            const show = figure6b.hidden;
+            figure6b.hidden = !show;
+            toggle6b.setAttribute('aria-expanded', String(show));
+            toggle6b.textContent = show ? 'Hide the multiple regression' : 'Show what holds when the four are considered together';
+            if (show && !drawn6b) {                       // draw it the first time it is shown
+                vegaEmbed('#chart6b', '/project/projectchart6b.json', opts);
+                drawn6b = true;
+            }
+        });
+        vegaEmbed('#chart7', '/project/projectchart7.json', opts);
+        vegaEmbed('#chart8', '/project/projectchart8.json', opts);
     </script>
 
     <!-- Page interactions: progress bar, back-to-top button, and sections
@@ -302,7 +650,7 @@
         window.addEventListener('scroll', onScroll);
         onScroll();
 
-        // Fade sections in as they come into view
+        // Fade each section's content in as it comes into view
         document.documentElement.classList.add('js');
         const sectionWatcher = new IntersectionObserver(entries => {
             entries.forEach(entry => {
@@ -311,9 +659,38 @@
                     sectionWatcher.unobserve(entry.target);
                 }
             });
-        }, { threshold: 0.1 });
+        }, { threshold: 0, rootMargin: '0px 0px -10% 0px' });
         document.querySelectorAll('.project section').forEach(s => sectionWatcher.observe(s));
     </script>
+ <!-- ===== AI usage disclaimer (click to open) ===== -->
+        <section class="disclaimer" aria-label="AI usage disclaimer">
+            <details>
+                <summary>
+                    <i class="fa-solid fa-robot" aria-hidden="true"></i>
+                    <span>AI Usage Disclaimer</span>
+                </summary>
+                <div class="disclaimer-body">
+                    <!-- Your declaration: check and edit this wording -->
+                    <p>
+                        I used an AI assistant (Claude, by Anthropic) to support the technical side of this website and its projects:
+                    </p>
+                    <ul>
+                        <li>web development and design (HTML, CSS and page layout)</li>
+                        <li>writing and debugging more complex code, including code to download data from APIs</li>
+                    </ul>
+                    <p>
+                        The research questions, the choices about what to analyse and show, and all interpretation of the data
+                        and its policy implications are my own.
+                    </p>
+                </div>
+            </details>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Salmah Abdulrahman · Built with HTML and CSS, hosted on GitHub Pages</p>
+    </footer>
 
 </body>
 
